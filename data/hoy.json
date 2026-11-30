@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-11-29T17:14:13-05:00",
+  "actualizado": "2026-11-29T22:38:37-05:00",
   "clima": {
     "ahora": {
-      "temp": 22.7,
-      "humedad": 78,
-      "lluvia": 0,
-      "codigo": 3,
-      "viento": 2.7
+      "temp": 18.1,
+      "humedad": 95,
+      "lluvia": 0.2,
+      "codigo": 53,
+      "viento": 2.4
     },
     "dias": [
       {
         "fecha": "2026-11-29",
-        "max": 27.7,
-        "min": 17.3,
-        "lluvia": 82,
-        "codigo": 81
-      },
-      {
-        "fecha": "2026-11-30",
-        "max": 26.6,
-        "min": 16.6,
-        "lluvia": 88,
+        "max": 27.8,
+        "min": 17.5,
+        "lluvia": 76,
         "codigo": 80
       },
       {
-        "fecha": "2026-12-01",
-        "max": 24,
-        "min": 17.1,
-        "lluvia": 98,
+        "fecha": "2026-11-30",
+        "max": 26.5,
+        "min": 16.7,
+        "lluvia": 97,
         "codigo": 81
       },
       {
+        "fecha": "2026-12-01",
+        "max": 24.3,
+        "min": 17.1,
+        "lluvia": 96,
+        "codigo": 95
+      },
+      {
         "fecha": "2026-12-02",
-        "max": 22.3,
+        "max": 21.7,
         "min": 17.2,
-        "lluvia": 98,
-        "codigo": 81
+        "lluvia": 100,
+        "codigo": 53
       }
     ]
   },
@@ -61,14 +61,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU9lWnZEUFU0VTNDY1hWb1g4RmZGWEVuc2lsUXd3ODQ3UGpCRi1XT2ZBZmJPSTh5OWV4SjU3dHBVSEY5N0lKQ204TURuWUVxVUg3dUdpWHk3NURaSmJpMlppaXhUWHNERFJDVl9SVlVaZ25Oa1FVbXJPR2FoNkZYT28tSTY5bThmbkJXSExBQnZsYzhrZ3k4b0VteG5JUVA5Nk1lVW45T3N3Sk5vQUE?oc=5",
       "fuente": "Crónica del Quindio",
       "fecha": "2026-11-26T18:28:31.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El Hospital Mental de Filandia se consolida como centro de referencia en salud mental y atención post-sismo del Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdWRnZG1rNGtmTnl6b1hkRlRwMmwyRVBpQUhFSlBqMG1iN19XQThFUnR2TU0yVm9aMXpJUVNWa0NncndRZFJ0UEZUWjZGcnRYMGJZdHU0NjlVNHBNQTlydWtNRlREcWNRMUNKdW5TWEp5WE1fYWdKTVd4OXdmblh6N0kwOWZhZmRyQ2REdm1oUHc0UTRQaTRoVndRNEdkOUxkdm5SMTJOUVZpZmI4clUwMXVJR05LdGpmbXR3UFNlTWlRSjIwUEpPOFdXMUl2Q0ZhOHNyZVhQUjZGcmhIaVVkQWFYLW1LYzQyc3prcTlDWQ?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-11-26T05:02:46.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -137,6 +129,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Confamiliar te lleva al Nevado del Ruíz",
+      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjFCbWpRVThYenM4Q3c2eE9kQkdCSjhUdzNpM1otM0Nxb2xEVXU5Y2JrNmV6NlR4d0RTRkF5V2xpWkVzZ014dUs5RlpnZE9ZUEM5X3BfMzJFSjJmM3dCeWFoSG9iQU1NTFdiX1Rta2d1Q3llTGlIOS1FUVJnYVZ1MzlzLUp2aU9EVngw?oc=5",
+      "fuente": "Viaja por Colombia",
+      "fecha": "2026-11-16T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Destinations You Should Visit in Colombia Between November and December",
       "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzBNdEJtMEZzMGlCTTdhZ3kxRXJ0MFhUOVBiX0IwOV8yRVBPMFR4V0l5OUZBSGEteG81QXo1b2t6ZXRUZWNfRXJfN0RxQ3VyazBZMW5YQ2Y4RXlETDlwRXhCcFBZS2laQ05Qd2Yzb3g3MEwwUmd5SHVHMkpSeXNZQ2ZQMFIteXhR?oc=5",
       "fuente": "ColombiaOne.com",
@@ -145,7 +145,7 @@
       "idioma": "en"
     },
     {
-      "titulo": "La Gobernación del Tolima y la Gobernación de Caldas restablecieron el pico y placa ambiental en la vía Murillo-Manizales para proteger el Parque Nacional Natural Los Nevados. Conozca los horarios, placas autorizadas y restricciones. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "titulo": "La Gobernación del Tolima y la Gobernación de Caldas restablecieron el pico y placa ambiental en la vía Murillo-Manizales para proteger el Parque Nacional Natural Los Nevados. Conozca los horarios, placas autorizadas y restricciones. 🔗 Encuentre el link",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYU5PMXAycUhOTUFvSDc1QklnR0hqX25SRUJ5UnZKc2ZFd0pmNXlqZUpKcUJWa2hyN05HQUhwVGJUYW51dlFRdFpWRnNRb0dNTGFXWENLV2FoLWJ0dzJ3d09IdG40SjNxX2x4ZE9WZF94MHVSNzNZTDQzVkJhQUxxQ0pqQm5Wb1Z2R1hQcEEzMGtoaUV4UUVpYWgwV3V6aWlOX2FEMDdVb0JkaExGby1aOWFBSWxUbTYtaVZOc1NvNEVwRlU3N2lTbl9aaHBMX3pPbG1SaVpTVlRvT1RPYWlUWUt6eXRuTTlkeERaazQ0SQ?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-11-14T08:00:00.000Z",
@@ -169,6 +169,22 @@
       "idioma": "es"
     },
     {
+      "titulo": "Informe de Exportaciones Eje Cafetero septiembre de 2026 - Analdex - Asociación Nacional de Comercio Exterior",
+      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkVocjNnekMta3dhX21UeHo5cHlPbDdYczFJRDFlbkNScm5TcEdKU3RLamd0bGRJWVB5Nll5SFkwR0dkc3ZCeElnVjdVcmd1bVdNcTlEbk1CcnJ5dzZ1R0JKRXBJdzNIM2lVdm9WZ0dWUHhuSHA1MkdLS2JOeDl1TWNfRTZLRmpxUmhnLThIM2VQZw?oc=5",
+      "fuente": "Analdex - Asociación Nacional de Comercio Exterior -",
+      "fecha": "2026-11-10T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Lunes 9 de noviembre, las noticias más importantes de Armenia y Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTRzYjVnRWlSM0FEdHRHbWhZUUJWVWduM0xjMjNmcFM2djhuLXcyT2x1d1k3bFpmZmoyaldxblRmN01Nd2ZVaVFZSUt2dkIwYXFkZm5LQWx0NnE5NlpTc1RMdTRvb0szOXd6eVFpalhFN2hrZDdCWTBwdGVVQnVJZHVSNHg1akJ6QmtRUUF0bTIwYXktckdfNXFjY2tUU2JHZHlQbmxoMETSAbwBQVVfeXFMUE0tNTl5UDVJamhmb0VjYVpiRHFubUR0TVNFWkRsOVFodDcwUS12RWVVZGQ1TzJoV3dEWDdTTVgxQUR3aUllY2t5UTRXSlU2T2QweXQ0Y2JSTlZUMUhNdVpVVlJIUFppVWFsY1FjQXo4TFY1NVlpN2ZYLVNzdjBfUTBYcGVXTzBUVjBiVmNxT0dzZk50UmZMYy11ZV9ldUJ4WTFPNk9ueDZHTC15YlBPT2pKOVpMR0d1dG9HTHI?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-11-09T08:00:00.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
       "titulo": "Bomberos de Manizales fortalecen sus capacidades de rescate en alta montaña con entrenamiento en Los Nevados",
       "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUzBfSzZkX19Tb3dmSDFfak1qVlVQaU12UGlwV1Z2YTFmb1BNcFBhMnBRbFNfZl9zN0c0TVNUNUp3cW50cnNGa3BuMzJ6NFdMZ2lwMTY0eERYVkx5b1kzRXhGRXFHZF9rMGNfVVFIazJZbVZkNzdwVzI1WG10N214U1haMXgzZVdKTFRkek9hdVhFZU1DcXd3Q1lXVy1sX0RDNEhpVFJYMVhrU2JIaWFJRXI0WXZjaWFjS25vcEFEbTlId3Bqb1BYS2R3QW5ieGppZl93ejBaS0hQS0xPZnAzMlNYZm03SUZFM3c?oc=5",
       "fuente": "Centro de Información – Alcaldía de Manizales",
@@ -182,14 +198,6 @@
       "fuente": "Caracol Radio",
       "fecha": "2026-11-08T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Parques Nacionales Naturales llevará la biodiversidad de Colombia a Bogotá: estas serán las actividades por sus 66 años",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVXllY1YxM2laNldLdkFlYzdCY1dvSVFSeWJDbjVkbGU4MWVSVWV4SkR0RkIxT2R0SXMxdHdXX2w1bU16VmI0UmdJb202Skk0S2U2bDB3SVhPVG5KX2dsQ3M3VG9ma1BVTXZ2alVHeFlFMkhZQ08xZXNaUGdjc2ZUOWNkanBiM0ZTNWJIUEJhYTRoMUQzMnRXVnlHUUNDeUhpUEtBY2EwWXI3ZVRRZFBFY2JZMWxoaFVndEcxcVBzcTNBWFN30gHEAUFVX3lxTFBYVEk5amFmcXpaU2dIMkZrMjVvTktKRmIwZmJ1X2lKTGlkeFBFdGZ1YlBiRnNzNzYzeGxXZUVSc2Zudld3ajNUSlMtXzdMX3hZRUVSVGJMZU45TmJKRGdxcGsyWjZIdlh5QWkweXJJWHpOZHNjRDA4NVVPNW1HQXhtdnRKelZhbk85ancyaGFHZVJaNk1KbkNTRHI5Mlk3NkNmN1c1SjNCM0Z5Ny1wVmE1cnRvQ1haSGZ5VzRKRTh4eEZGdnk?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-11-08T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -209,19 +217,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Eje Cafetero y Antioquia acuerdan propuestas para reactivar la economía: estas son las medidas",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaHkzZ2xBREwyZzJ6MFFjS08tVllGSjNyV2VnM05ObjFDa3ZFUzVKZVM4X0FBUlRLcnN4ZkpnRkRNRXlVdVlMbnpCNGt3MExJN0J1aW1kc1g1UUo2U0FMSzhnNmlsWFdUeEpvTFAyMjZtY1A5VWpPQTVsSjdjSi1LTXM3YU4zQmlUVFhOQy1UUWVLc2FoRjJuUnpuUGRaUXBMbVdRcXo3NVZUX0FBOXRwekRucmZMdEJqZl8tSEpVRThlN09xOEFKTTFTMTlMc0FPT2JWMUFTSHQ3VUJB0gHiAUFVX3lxTFBqMVRfa2pISTR6ajc0d2lOUFhzWHduTndkWUNKUU15VGN2aXVaV1dDUUJoTG9CZTlNSW11SDJNZ0Y0NFI0Um5fNkF6aS1tVnI0MXVNWFpkR3NqYkN6aWNVaDlFNm1PLXEtV29zbk5NSHc3VXkwNGlIQjYycHZIQTZxaFNjVGFBQmJ3TTd5N1NpQV9EV0x0eXJpdXd4ZF9oT3Z4VFktZ1VSaGZPV2ZYMVNsUElQcUQwcnRyUkpnbkhVSlBWdDZoREhkci1JWWtQc3hyQTIyOUxqSDNGYXRzWVZ2clE?oc=5",
-      "fuente": "Portafolio.co",
-      "fecha": "2026-11-06T08:00:00.000Z",
+      "titulo": "Colombia más allá del Caribe: un viaje por el Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT1RkUXA5SlktYjdGSkdDZG91czFsamJoR0o2RUd5Tkg4WnBKVUstVTdJRXpsN1R5UmszaF91UFhWRWNaWHBLQUFiQWI4eklmajNKdmE5V21vZ0lnWlVhejVjZGVJVFpqb0NoWkhHemtwVEtHcjd6MVhYbldiVjBvckwwaC1Db2xqdm1DaEg5VWYySExYN0tCU3FMUkdnVGluc2hrTXlaZDBSSE1O0gGsAUFVX3lxTE1PVGRRcDlKWS1iN0ZKR0Nkb3VzMWxqYmhHSjZFR3lOSDhacEpVSy1VN0lFemw3VHlSazNoX3VQWFZFY1pYcEtBQWJBYjh6SWZqM0p2YTlXbW9nSWdaVWF6NWNkZUlUWmpvQ2haSEd6a3BUS0dyN3oxWFhuV2JWMG9yTDBoLUNvbGp2bUNoSDlVZjJITFg3S0JTcUxSR2dUaW5zaGtNeVpkMFJITU4?oc=5",
+      "fuente": "Viajando.Travel",
+      "fecha": "2026-11-05T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "una semana para celebrar 66 años de protección de la biodiversidad",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM2NROVRQMkhwdGNYWFpZelk1YjNDVEJSUEt4c2JROGs4d0ZUMXJUc19lZTdybHJYVkxTTjZCdHFiZnp0WEN0OEl0alFTZHFIUG9JMlotMnl6OUpxZnROaXZPa0lNTWM1eU9UaXFhNXd5bDQ2WVRkbjFpRzlia1Bzd21MY3ZBNzdTb2hWdXJKV0cwT1FUYmxWWmpmZ3MxU0FvWXhoQzl2QVk5Yy1lWGxKczRZYzc2MmNVMjFJZA?oc=5",
-      "fuente": "Parques Nacionales Naturales de Colombia",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
