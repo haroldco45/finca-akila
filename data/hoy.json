@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-11-30T09:56:57-05:00",
+  "actualizado": "2026-12-01T00:38:37-05:00",
   "clima": {
     "ahora": {
-      "temp": 23.5,
-      "humedad": 66,
-      "lluvia": 0,
-      "codigo": 2,
-      "viento": 3
+      "temp": 17.8,
+      "humedad": 91,
+      "lluvia": 0.03,
+      "codigo": 51,
+      "viento": 2.4
     },
     "dias": [
       {
-        "fecha": "2026-11-30",
-        "max": 26.3,
-        "min": 16.8,
-        "lluvia": 100,
-        "codigo": 81
-      },
-      {
         "fecha": "2026-12-01",
-        "max": 26.2,
-        "min": 17.4,
-        "lluvia": 95,
-        "codigo": 81
+        "max": 25.4,
+        "min": 17.6,
+        "lluvia": 99,
+        "codigo": 95
       },
       {
         "fecha": "2026-12-02",
-        "max": 22.5,
-        "min": 17.3,
+        "max": 22.1,
+        "min": 17,
         "lluvia": 98,
         "codigo": 81
       },
       {
         "fecha": "2026-12-03",
-        "max": 23.3,
-        "min": 16.8,
-        "lluvia": 90,
-        "codigo": 95
+        "max": 22.9,
+        "min": 16.7,
+        "lluvia": 99,
+        "codigo": 81
+      },
+      {
+        "fecha": "2026-12-04",
+        "max": 23.9,
+        "min": 17.2,
+        "lluvia": 92,
+        "codigo": 53
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "El municipio del Eje Cafetero que enamora con sus termales y bellos paisajes, ideal para los amantes de la naturaleza",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm9EaXJ1VElQSkpVVmZZQVFqR3RpSGN4OC03UmowVlVkaGtFTjVLMHQzWnAzUC1Cal9JVTg2dEJSenU0WF85YXVFOHE3XzVrSWl3eVZ1SnRlRlBRdjBxa19qRnZGQV83aXRRLV80dWhXX2FwVjl3UGRaMlBWamltU3dEczRNOHQ5cms0WXZPaUJ5Y2lsQzlqMmctS3cwLS00UWo4VDA0bGVxeUlDZm9yWlhhOVVHcWxVRllIcUFtOFFjR1YwMlVRbTRSUzJNYVZfMDNIV0RfUFptN3JUMDJ5eFU5UzcwVWVaX3ZxMFFqR3BFWHdIS01Z?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-30T23:56:12.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
     {
       "titulo": "Manos que no dejan morir la cestería: este municipio turístico del Eje Cafetero mantiene vivo el oficio",
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTFfZ09yZHBzcEtwT01KRUJNXzJaSHFJM01YSUZtZTZ0cFM1dDJzNDVQbnhkMV9ydWYtRmVzRXRJUFJLcGs0NVZsYkNoV0dNZmE1cWdPV1J4a0RrdGJuYkM2OFk5WnFEZDVtZklwZTAyOUc2RzhDU2xWYjBpNG9yRnEtRGJETkZybUxiUHA4VEVXdDgzOThLY0hLbUhLRlV4VzVWM0Y5Z2NjeHJ4SEhLd3JIbllMTG8?oc=5",
@@ -65,6 +73,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Parques Nacionales abrirá convocatoria para que colombianos se vinculen como guardaparques voluntarios",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONE9qQm1RaEctZ1dMMDdvSkU5ZVFTOXp5cHF3WFY4LU1FU2R4dFVlaEJCaUZGbTc4Mnd6YjFDWkt3SlhGNU53RFp4UzFEajJCdWRaUFpzdkdjX0JqQWFhVHZESk1PVDdkNnJNZEhQcHJZT2U3MUFvczMzemJkTmY0WHluQUNtOV9zZjVvZERLNkZJU0tQLUJuTjU3cVE4T3FITHJFQ3lWS1Q5aEJpcC1aOW1NbVpISVZN?oc=5",
+      "fuente": "Parques Nacionales Naturales de Colombia",
+      "fecha": "2026-11-25T03:15:57.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Pico y placa ambiental en la vía Murillo-Manizales regirá todos los días durante Navidad y Año Nuevo",
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVQ2UjlpZDc4UWdHX19jazV3bEVteWV6eXZIQjJXX0ZLZUpQcEg2d2tTQlpodU9NVmxzQU5MejdveDM2Rl9nMnZBM3hGZ0pEMDNkZjU1bGhfZVlZeDJJQ1NwbEZsaEw4aU1PRFpoMjFRbGVuZDNTR05nVkpqS0ozLTc1SnVQem9BcmMxRkkxTjFYSEZvWWEzS0p2NnZacENEVzBJOTNfUkJaZ2t1LWRld2JhaVlsamhPdE1PUG1MSQ?oc=5",
       "fuente": "La Patria",
@@ -73,18 +89,18 @@
       "idioma": "es"
     },
     {
-      "titulo": "Así se prepara el turismo en el Eje Cafetero para la temporada de fin deaño tras terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWjJvN3BHMnV6R3c3RjhvZzJ3VUJJWlBEV3lEb2wwQnYza2JpaUhad2pqWDhZaWVvZ3E5cXFZTzNDX2VzTUZLMVNDeGV4UTVwRkJPY3EyeTdDVW1DWHc2VS1GZ2ZMZzVFQzM0bmp0eXFUdnBNY01faWhZOXVlQi1vbGJrUk9SeDB5S0NjY2pKVk40eDBXNmI5eG41eFBaa2lHd1E2bExwcGstYkpCV0FHcHRRbzRJWGVtY2hWdFE1RGZveWxhejB5Tw?oc=5",
-      "fuente": "Diario del Cauca",
-      "fecha": "2026-11-23T21:24:16.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "Así se prepara el turismo en el Eje Cafetero para la temporada de fin de año tras terremoto",
       "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2c0cEJjU0t5c21UQXdTZWJ5cWljRUE0UGRwbm0tdjVFb3NpbEhHS0JmZDhlUzJXdHpCTFFvRjJhTlRLTTJBd2U0SzNuRC11b0Vrcmx3VzZTM1B4bjFZUXpMcTRRYXBXcURRQjdZZjIzTWk1eGtnbC1KTTFuWDYxUmxIYU1hUGFranB4R3FvUloyRTFTZi1TWFJvR2daMXROV2xGMzR3QURfOU9YZkM5NWFRTWszdkNxYWltNlpZVzFvVzg50gHYAUFVX3lxTE1oMk8wc253TEp0NlFoX2NXbnhVTGlHd3dyamhnVy1iM09DSmpLWk9NdnU4aWRNdTg1Y05HSkMzMjdER04xWnZsbjNaM0JHdVAyczJNbHpBd0NEVU9lSTVZekdzM01xNkJzV241UmQtaUV5azJqS2k0dFRjODE4RFBMY210a3NfUnQ4X1lCZHFLRC0zcFIzYlo1d0VjRXhDcW93SHZ6cFNjUURKMW4zUWJzQURTS2J3blpnb2FhQnYyUFNoZWFUYXZuT0lqNXpHTDRmUW1FeWN2WQ?oc=5",
       "fuente": "Caracol Radio",
       "fecha": "2026-11-23T16:06:26.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Ruta del café en el Eje Cafetero: una experiencia inmersiva entre montañas",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlFZT19MSmRrd3doRUNzYzlSU05aeFp4Y2xJNUpaLVpXN1pmNFJTNWlCZkc3SjIxT3U0cmJHYlpHenJkaU54RWx0djVTcWdUdnpIT0E4WjhlUERwVTlzczN4bEpKVGJuMWFoWWpWQWFjNTBwbHlCeW1kVlVTTl96N0FUbXpxeV9yLVh1NmNaUkJoZENYRzZhSVBRN2U3Q3hMdVZfYXZJTi1DaExIRU9KZg?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-11-19T21:16:59.000Z",
       "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
@@ -113,11 +129,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Confamiliar te lleva al Nevado del Ruíz",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjFCbWpRVThYenM4Q3c2eE9kQkdCSjhUdzNpM1otM0Nxb2xEVXU5Y2JrNmV6NlR4d0RTRkF5V2xpWkVzZ014dUs5RlpnZE9ZUEM5X3BfMzJFSjJmM3dCeWFoSG9iQU1NTFdiX1Rta2d1Q3llTGlIOS1FUVJnYVZ1MzlzLUp2aU9EVngw?oc=5",
-      "fuente": "Viaja por Colombia",
-      "fecha": "2026-11-16T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
+      "titulo": "En el Quindío evidencian la falta de especialistas en psiquiatría y la alta demanda en salud mental",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjViWjg0VzVJMU5TQTR1NzFScnByRmJvZGFtcU8wSERRWnIwN2ZsS0NpYjJUaWJKdmJvYktaVERfNkJnQ01sX01veWVJTzVjQ1Y5Uk9JZVhDbnkxdWFmZE5NaXREc0gtZThPblVyamQzNkFxQnJibzNrTWNVX2RSWFhKRUVOTFM2SWQxQ0NLeDdvblN3dnVaMER4bzVzSGVZdlhWNHk0aHFka0ptMHB6bTF3THU5ZW1xVTBOcUNrMmtpZE1BMW1jLXRWZFF4bzDSAeMBQVVfeXFMTk5WOXh2aGZibVRUOVN0WU0tbW1ucHJWaVQ5MF9GMEpxSFhQaHlJcVF3SmhoZlJkRlYzMVNfSURkWVAtcnZHV0V2MVJzcE5aVDAtNnRMQXZ0NTB0NkY4RlZieFNHU0ZzUFNKSHJKZjlXczNjTmMzYm1YV0h3MDBxYnJubm9JM0tFQlZzN0daTFNTN05KU0w3d3NhdmljRUFxQXRQQzhwTWk1VUptMXBvWFFIbGRmUXVwdVF1alNrT0d1ZkR3SnZGNTdWR0pUQl9TQktsd1NNQW4yWXZOT3BrRGxKa00?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -134,30 +150,6 @@
       "fuente": "Facebook",
       "fecha": "2026-11-14T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Navidad en el Eje Cafetero: el pueblo que deslumbra con su tradicional festival de faroles a media hora de Armenia",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRE5JLXhRWlZhaGtPQnpmYjR5Rlh2MHhRNmZPUGlXTzZydjEtdFl3c3RhNEV1aUJ0RDVidDhod2ZDT2g1NEhqMGhSWXQ1eXhXSUFOczJRUmJ3MERaSDJYQ3RMYWdiQ0NjeDBPWnNjdDZBbGtUbGk0MnhuMXdlbUtQRGF0SmFLczdidDZNbzN5N3Y3V01yOEN5T0RZay1tNVR2cHR1cmdBb2x6SnlCd3VuWGlrQ1dxTHVXYm9PdUt5a0xjam9GUGJ4bjhMU2JELUdNMlpxdVBQTUdqSEFYeDlxdDl2c0RlRjJTeW1vVnBsWENjNDg?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Habitantes de municipios del Eje Cafetero comienzan a recibir aprobación para pagar $700 en el peaje Circasia",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYS1XU3RISmdpa05Ibzh2WDJUM3lVd3FFbV83bTdBUDdHeThHbXJfUkJZaFhkSWlnV0xPN29wb0hBRG05MDJqZmQ2bnBBcUFhNkotX3IyMV8yRWkwd1RCQlFHSjBNLW1NcDdoeGZ4TTZoNHA0SFVYNDR0REpBWDhQX0hKd0V3RTJDN2VGYUNXaWNNVjBzdGRPQjNuaEtMU3BZUFBwS1N6Y2hBQVhHZ1RHald5RzdVcXVFXzRLdmpTWlk?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-11-11T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Informe de Exportaciones Eje Cafetero septiembre de 2026 - Analdex - Asociación Nacional de Comercio Exterior",
-      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkVocjNnekMta3dhX21UeHo5cHlPbDdYczFJRDFlbkNScm5TcEdKU3RLamd0bGRJWVB5Nll5SFkwR0dkc3ZCeElnVjdVcmd1bVdNcTlEbk1CcnJ5dzZ1R0JKRXBJdzNIM2lVdm9WZ0dWUHhuSHA1MkdLS2JOeDl1TWNfRTZLRmpxUmhnLThIM2VQZw?oc=5",
-      "fuente": "Analdex - Asociación Nacional de Comercio Exterior -",
-      "fecha": "2026-11-10T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -204,6 +196,14 @@
       "titulo": "Uno de los diez pueblos milagro de Colombia está en el Eje Cafetero. Santa Rosa de Cabal está entre los elegidos que recibirán $60 mil millones.🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2hqNGtDdGVwQWJqSllVckNUdkhicHlzdWw2LUozcW5pRm8yUURYb0FPNHNpUElUNURpUVRDcjMtVGY2ampESmJiLThWMk5ycjdCTUtNVFlEZk9rQmhrSEhLSllnOVZ4ZGxVOXZKOVRYdUs4TU1YN2RHUkR2WmpsNkRsUGpVR0g2WmtVOVhLLXF6aV9LUXpjaWxXSlBwQUFIMDJWMm9mOTBBLWplQy1OeHlXNjV0X1hhSm5aTXdrczZCdE9tZzVMOTZqVkZwTDVmZXNHNUpLY2FESzMwMmoybGg0cDZrX0hz?oc=5",
       "fuente": "Facebook",
+      "fecha": "2026-11-06T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Eje Cafetero y Antioquia acuerdan propuestas para reactivar la economía: estas son las medidas",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaHkzZ2xBREwyZzJ6MFFjS08tVllGSjNyV2VnM05ObjFDa3ZFUzVKZVM4X0FBUlRLcnN4ZkpnRkRNRXlVdVlMbnpCNGt3MExJN0J1aW1kc1g1UUo2U0FMSzhnNmlsWFdUeEpvTFAyMjZtY1A5VWpPQTVsSjdjSi1LTXM3YU4zQmlUVFhOQy1UUWVLc2FoRjJuUnpuUGRaUXBMbVdRcXo3NVZUX0FBOXRwekRucmZMdEJqZl8tSEpVRThlN09xOEFKTTFTMTlMc0FPT2JWMUFTSHQ3VUJB0gHiAUFVX3lxTFBqMVRfa2pISTR6ajc0d2lOUFhzWHduTndkWUNKUU15VGN2aXVaV1dDUUJoTG9CZTlNSW11SDJNZ0Y0NFI0Um5fNkF6aS1tVnI0MXVNWFpkR3NqYkN6aWNVaDlFNm1PLXEtV29zbk5NSHc3VXkwNGlIQjYycHZIQTZxaFNjVGFBQmJ3TTd5N1NpQV9EV0x0eXJpdXd4ZF9oT3Z4VFktZ1VSaGZPV2ZYMVNsUElQcUQwcnRyUkpnbkhVSlBWdDZoREhkci1JWWtQc3hyQTIyOUxqSDNGYXRzWVZ2clE?oc=5",
+      "fuente": "Portafolio.co",
       "fecha": "2026-11-06T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
       "idioma": "es"
