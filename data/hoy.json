@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-04T14:50:21-05:00",
+  "actualizado": "2026-12-04T21:17:42-05:00",
   "clima": {
     "ahora": {
-      "temp": 21,
-      "humedad": 93,
-      "lluvia": 1.28,
-      "codigo": 95,
-      "viento": 5.1
+      "temp": 18.9,
+      "humedad": 92,
+      "lluvia": 0,
+      "codigo": 3,
+      "viento": 0.4
     },
     "dias": [
       {
         "fecha": "2026-12-04",
-        "max": 24.7,
-        "min": 17.7,
+        "max": 25.8,
+        "min": 17.3,
         "lluvia": 100,
         "codigo": 95
       },
       {
         "fecha": "2026-12-05",
-        "max": 22.8,
-        "min": 17.1,
-        "lluvia": 99,
-        "codigo": 81
+        "max": 22.7,
+        "min": 16.8,
+        "lluvia": 96,
+        "codigo": 80
       },
       {
         "fecha": "2026-12-06",
-        "max": 22,
+        "max": 22.7,
         "min": 16.7,
-        "lluvia": 100,
+        "lluvia": 98,
         "codigo": 81
       },
       {
         "fecha": "2026-12-07",
-        "max": 21.2,
-        "min": 16.7,
-        "lluvia": 82,
-        "codigo": 80
+        "max": 21.7,
+        "min": 17,
+        "lluvia": 87,
+        "codigo": 53
       }
     ]
   },
@@ -49,35 +49,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
-      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
-      "fuente": "RED+ Noticias",
-      "fecha": "2026-12-03T19:23:04.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
-      "fuente": "Tolima Online",
-      "fecha": "2026-12-03T14:27:08.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
       "titulo": "Habrá restricciones para jinetes y asistentes en cabalgata de ciudad del Eje Cafetero: conozca cuáles son 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmVuX0FTOGtWOXBzNEgtUndmSEc1NXFpUlNuOV9rY2M5S0gwVzhOMmc2eTNZNWNha3k0WmtaaVpDNHZab2lGU1MtQzExVFh0UFBqVGN4NVZySWYzZE0yaENpQXI2eWE1VWh4X1ZOeDV4NThGZUllWVlnNUk3R2hjTFRMNGdjM1RqVU03OWphcTZSTDVLR0s2MlJnbW1JUlBOV2VKN1poT1FXSTNuY2dQRHVURkJrSmFkN21NWmJ6NkZFczhBSElvQ004V3oycW1XMW5MQzduRGFLVThXWVRneC1JcUpRX2xG?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-12-03T12:32:18.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Cerrados cinco bienes culturales y turísticos del Quindío, tras daños en el terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1dEM1UtbjEwVF91RDRtcWRaSkhJWUowRFR5eHU4VFlMUnQ1Nmw0Q1JZZzBXb3pxbGtxWC1sRENUQVhGdkpSNUZsTEdsd1NmcU9qM2poa3dUOEVzZ083blpqazRhQXhzdVVCYk9UbDZDa2g2Rjltd0VZQnlaYi1qcmFncGtRZ1hnOG92TTV0VlpfOWFKVm1Nb2dEeWZ4c092aUZSMFBVc0Q0U2hJSm5EcnYwUUVtXzFpUlJlWU1ueFpIZw?oc=5",
-      "fuente": "El Quindiano",
-      "fecha": "2026-12-02T05:48:23.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -97,10 +73,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "El municipio del Eje Cafetero que enamora con sus termales y bellos paisajes, ideal para los amantes de la naturaleza",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm9EaXJ1VElQSkpVVmZZQVFqR3RpSGN4OC03UmowVlVkaGtFTjVLMHQzWnAzUC1Cal9JVTg2dEJSenU0WF85YXVFOHE3XzVrSWl3eVZ1SnRlRlBRdjBxa19qRnZGQV83aXRRLV80dWhXX2FwVjl3UGRaMlBWamltU3dEczRNOHQ5cms0WXZPaUJ5Y2lsQzlqMmctS3cwLS00UWo4VDA0bGVxeUlDZm9yWlhhOVVHcWxVRllIcUFtOFFjR1YwMlVRbTRSUzJNYVZfMDNIV0RfUFptN3JUMDJ5eFU5UzcwVWVaX3ZxMFFqR3BFWHdIS01Z?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-11-30T23:56:12.000Z",
+      "titulo": "Empresas de cinco departamentos podrán presentar su oferta a compradores internacionales en el Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXNBTHY3Y2p2TEZTUDZKV1p4OVBrd3kzeTY0aTZXTlBEeWNFbWk4VVFoT2tjdEtzNER4M1lieDN6a01fNk5xbk15SVVHUFlza0FZWVBOLWFfUkd0QTdqNHRPVW4tMnFEenRyZ0ZCQnNFLUNxZWg5bkFqbEduVHR0NU5od1JhQW41NG9Zb0xncU5CNW12dVloSm9hZURlZG1tSmRVcnlWTGkteUh6LVh0M1VQR19KOGFHOUZ5eDExME15UQ?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-01T05:11:00.000Z",
       "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
@@ -118,6 +94,14 @@
       "fuente": "BC Noticias Manizales",
       "fecha": "2026-11-28T15:52:34.000Z",
       "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "No queda en el Eje Cafetero: el pueblo de Cundinamarca que se destaca por su producción de café",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVkZMdUNXbngxc3pkRnN0Y1RxekpHa2ozNS1vNTdKSk9WN3lQTy1YUnluR0RpQzRjalI2alpuaHBia25ITXZQSzUxODZtYWJBMF9vX2NJd0JVZ0s5aUkyR0FpS0hiR1RtdU8tMVdvN1pCR2JUTVl4c0lPTmVYUzBMWE1oT1VZbDNFS1p1QTA2QU9sVEptS1I4blNueGJRbms5clE2MlA5LU4xY2M2MzRNUHhwR0ZmejVNUE9LQ0NzdmlZdi1oTnRTWUZPdUM0dGxtU2VEUGJCeVk2QQ?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-27T21:32:20.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -145,6 +129,22 @@
       "idioma": "es"
     },
     {
+      "titulo": "Ruta del café en el Eje Cafetero: una experiencia inmersiva entre montañas",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkh5ZFVpSDRyTkJHRmFJM2s4SVU0dUZnVkExX0lGVkp2TFFuem5ITmlsWUpXeDRmTUxhNjVid3ZRSkdhTzVFNW1wQWhQZG1lamVSTG4zdnZ4QlNFMGpGVzBKOUFfWlJYRVBZSFR1Ym9hV3ZGY2hDRzZDN1kwekhEOEJpNTRBN2NiSWVyR3hvel9DSVVobjdfX1ZfSlE0Y3Nhd0xDVldUb3FMbHgwLWZibVNGblpaV3c?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "A 41 años de la tragedia de Armero, el Tolima honra la memor",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWZRMUlYYl85eDJQVVBrM2FSbFgydXU1S3R2aUd3WUszRUFpSy1XcUM3M2tSWEc0WlhjNkRyWmlRaVU5ZVdoTVVBSUM2NzVUUy0yWVJrVkh1QWExM2RvREk4blJ3Z2ItQ2lLUWxWbU9OQlA0ck9BUmZzRUVreDR1NFFVZlhYcVNZRkdqTkZ0YTdRUHhXN010amMzWVJqVVhYNXZOUDlIdkJUM2lRQzJLSHJOZ1JrRDE2ZWZScW1pdExzalV1dlFwVQ?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Instalan sensores inteligentes en fincas de Filandia para mejorar productividad",
       "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3Qzc251SkNYRC1UcGV6bUgwbjFPbEktaXBleFVQa0dkejc1Sm9qbmYzeEhPWnZNcmM2RUxNcktBTTltbHB6bTF3cHZQM0o4VGlUVzB6U3E0R1JQU2pCSkotV0xBdkdYSnFGZDJZSTcyT0lzWm1uc1pTVEFCZnotQUxjaVBBdDY2cDZfMjNiRm0yQVpZcE9xUG9qVVc5VlpwZXY0Z2NmbDU5Y0NQYTgyUXpvSkc0U3dmN2c?oc=5",
       "fuente": "Crónica del Quindio",
@@ -153,11 +153,19 @@
       "idioma": "es"
     },
     {
-      "titulo": "especialistas-en-psiquiatria-y-la-alta-demanda-en-salud-mental/ Quindío enfrenta escasez",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakpNdjNRWF9IcDY0Z04yTDlaanVYZDVYMkJWZ194aklXYWZxR0I4WmZNUVFXWlNKNEV2Q2ctOF9vUnJ1M1d0dHU4VEdGS20wSm5DLTUyR0xZbU5nZGhYWmh4MzJTdUNxZVFhUlNnSnJHRXRBcjVFQ0hJV1FKNmVEenU2Vk1Ddmd4OHVaZGtJbWlBOGJyNUNlS0otemZreU1zYklhT3AxcGVNU1NCUkpQcC12TEdjX2Jtai1oXw?oc=5",
-      "fuente": "HSB Noticias",
+      "titulo": "Sensores inteligentes llegan a cultivos de un municipio del Eje Cafetero para mejorar la producción",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONk9xbTh4Z1FlUXBpdTIyNVp2NWJxeXIyNUZ6ZlZCRjVwclRLYnNYLVE2VXhFbFlydFY3bHVIV2NnNXotY1VJbjVXSmxpcWNkUC02R0VweVllUm1VczlwUlNNb1Z4MlpLS25KQ1I4Zm9yS05FR09TZW1MaW1xajJTV2E2dWYyOENHMUlQaTREdVg3c0FlSDVCS09pZGhHcHRyUjhBS2hJcXFKcjlSREg1OGlYc2ZhOVJibDlGNzdMZ2NUUQ?oc=5",
+      "fuente": "La Patria",
       "fecha": "2026-11-17T08:00:00.000Z",
       "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Confamiliar te lleva al Nevado del Ruíz",
+      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjFCbWpRVThYenM4Q3c2eE9kQkdCSjhUdzNpM1otM0Nxb2xEVXU5Y2JrNmV6NlR4d0RTRkF5V2xpWkVzZ014dUs5RlpnZE9ZUEM5X3BfMzJFSjJmM3dCeWFoSG9iQU1NTFdiX1Rta2d1Q3llTGlIOS1FUVJnYVZ1MzlzLUp2aU9EVngw?oc=5",
+      "fuente": "Viaja por Colombia",
+      "fecha": "2026-11-16T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -220,14 +228,6 @@
       "titulo": "Uno de los diez pueblos milagro de Colombia está en el Eje Cafetero. Santa Rosa de Cabal está entre los elegidos que recibirán $60 mil millones.🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2hqNGtDdGVwQWJqSllVckNUdkhicHlzdWw2LUozcW5pRm8yUURYb0FPNHNpUElUNURpUVRDcjMtVGY2ampESmJiLThWMk5ycjdCTUtNVFlEZk9rQmhrSEhLSllnOVZ4ZGxVOXZKOVRYdUs4TU1YN2RHUkR2WmpsNkRsUGpVR0g2WmtVOVhLLXF6aV9LUXpjaWxXSlBwQUFIMDJWMm9mOTBBLWplQy1OeHlXNjV0X1hhSm5aTXdrczZCdE9tZzVMOTZqVkZwTDVmZXNHNUpLY2FESzMwMmoybGg0cDZrX0hz?oc=5",
       "fuente": "Facebook",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Eje Cafetero y Antioquia acuerdan propuestas para reactivar la economía: estas son las medidas",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaHkzZ2xBREwyZzJ6MFFjS08tVllGSjNyV2VnM05ObjFDa3ZFUzVKZVM4X0FBUlRLcnN4ZkpnRkRNRXlVdVlMbnpCNGt3MExJN0J1aW1kc1g1UUo2U0FMSzhnNmlsWFdUeEpvTFAyMjZtY1A5VWpPQTVsSjdjSi1LTXM3YU4zQmlUVFhOQy1UUWVLc2FoRjJuUnpuUGRaUXBMbVdRcXo3NVZUX0FBOXRwekRucmZMdEJqZl8tSEpVRThlN09xOEFKTTFTMTlMc0FPT2JWMUFTSHQ3VUJB0gHiAUFVX3lxTFBqMVRfa2pISTR6ajc0d2lOUFhzWHduTndkWUNKUU15VGN2aXVaV1dDUUJoTG9CZTlNSW11SDJNZ0Y0NFI0Um5fNkF6aS1tVnI0MXVNWFpkR3NqYkN6aWNVaDlFNm1PLXEtV29zbk5NSHc3VXkwNGlIQjYycHZIQTZxaFNjVGFBQmJ3TTd5N1NpQV9EV0x0eXJpdXd4ZF9oT3Z4VFktZ1VSaGZPV2ZYMVNsUElQcUQwcnRyUkpnbkhVSlBWdDZoREhkci1JWWtQc3hyQTIyOUxqSDNGYXRzWVZ2clE?oc=5",
-      "fuente": "Portafolio.co",
       "fecha": "2026-11-06T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
       "idioma": "es"
