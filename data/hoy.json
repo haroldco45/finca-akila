@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-05T14:27:51-05:00",
+  "actualizado": "2026-12-05T20:08:41-05:00",
   "clima": {
     "ahora": {
-      "temp": 23.1,
-      "humedad": 73,
-      "lluvia": 0.4,
+      "temp": 17.5,
+      "humedad": 99,
+      "lluvia": 0.48,
       "codigo": 80,
-      "viento": 10.1
+      "viento": 4
     },
     "dias": [
       {
         "fecha": "2026-12-05",
-        "max": 24.1,
-        "min": 17.1,
+        "max": 23.9,
+        "min": 17,
         "lluvia": 100,
         "codigo": 81
       },
       {
         "fecha": "2026-12-06",
-        "max": 20.6,
-        "min": 16.9,
-        "lluvia": 94,
-        "codigo": 80
+        "max": 21.1,
+        "min": 16.6,
+        "lluvia": 91,
+        "codigo": 81
       },
       {
         "fecha": "2026-12-07",
-        "max": 24.7,
-        "min": 17,
+        "max": 24.5,
+        "min": 16.5,
         "lluvia": 80,
-        "codigo": 80
+        "codigo": 51
       },
       {
         "fecha": "2026-12-08",
-        "max": 25.4,
-        "min": 16.7,
-        "lluvia": 89,
-        "codigo": 53
+        "max": 24.4,
+        "min": 17,
+        "lluvia": 73,
+        "codigo": 81
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "¿Personas no damnificadas por el terremoto están recibiendo subsidios?: las denuncias en algunas regiones afectadas",
+      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYWFNMDNKbVBLRmFHUWtwTHEzdUpjcHFzMERBRWh6aHJxa2x6RXFLTk5NT2ZFODg5Y1hoQzVyN29WOUxUZmkyU3IwRHpCNDJ6WHBLeEh0NHo2Ty1jOGk1ZngwUHh1RzFQNG9xTUpraFdRM3VyS3Y4bDhkUjJjejVRM2thWDBYdDJOaFJHS1Ryckh1MnMtN0FoTzI2VmN6UXA1cUlBdTRUbnJoRm15ckxqa21FajVpTk1MMnpSNUR6Q2wtOWNRNVlNSkpRaENiTUVTQklNMVEzU0NPdlNNaTkyWDU2OEt0TWl2SmJyZlZSU1N2d2lTTEZxWDdidW12Y0dWbDZ30gGDAkFVX3lxTE1hYU0wM0ptUEtGYUdRa3BMcTN1SmNwcXMwREFFaHpocnFrbHpFcUtOTk1PZkU4ODljWGhDNXI3b1Y5TFRmaTJTcjBEekI0MnpYcEt4SHQ0ejZPLWM4aTVmeDBQeHVHMVA0b3FNSmtoV1EzdXJLdjhsOGRSMmN6NVEza2FYMFh0Mk5oUkdLVHJySHUycy03QWhPMjZWY3pRcDVxSUF1NFRucmhGbXlyTGprbUVqNWlOTUwyelI1RHpDbC05Y1E1WU1KSlFoQ2JNRVNCSU0xUTNTQ092U01pOTJYNTY4S3RNaXZKYnJmVlJTU3Z3aVNMRnFYN2J1bXZjR1ZsNnc?oc=5",
+      "fuente": "El Tiempo",
+      "fecha": "2026-12-05T19:26:53.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
     {
       "titulo": "Los mandatarios de Filandia y Circasia denunciaron que personas con propiedades en distintos municipios habrían sido incluidas entre los beneficiarios de la ayuda destinada a familias afectadas por el terremoto del 10 de agosto. Uno de ellos anunció posi",
       "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWkyM2c4dXYxdjltUXhEX0JQMlRiaVFsaWZXU0E3aGFIY20wNGpDRWJVc2F0V3dybzF0aklmVmNwN01LQkJXS1hmNmRzU0owdGRUNnpKWmxRZFg1VG1wV2RaR3hLdUtESXJLZHJzN1Z4d2ZGNVl6cTRCTjBEdkV6OVZnY2dmaG8xalVoU3NoRXJQNVV0R1lSX1JrOG1ybHV2ZUY0NjRYWE0yaENJc09RM2RXQmFSUzk4VVg5LWIwNG5VU1gwZjJBN2xGZTR4a2tPYWNvTUhQWGIzbU5xcXNaeHV3?oc=5",
@@ -65,11 +73,27 @@
       "idioma": "es"
     },
     {
+      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
+      "fuente": "Tolima Online",
+      "fecha": "2026-12-03T13:43:17.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Habrá restricciones para jinetes y asistentes en cabalgata de ciudad del Eje Cafetero: conozca cuáles son 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmVuX0FTOGtWOXBzNEgtUndmSEc1NXFpUlNuOV9rY2M5S0gwVzhOMmc2eTNZNWNha3k0WmtaaVpDNHZab2lGU1MtQzExVFh0UFBqVGN4NVZySWYzZE0yaENpQXI2eWE1VWh4X1ZOeDV4NThGZUllWVlnNUk3R2hjTFRMNGdjM1RqVU03OWphcTZSTDVLR0s2MlJnbW1JUlBOV2VKN1poT1FXSTNuY2dQRHVURkJrSmFkN21NWmJ6NkZFczhBSElvQ004V3oycW1XMW5MQzduRGFLVThXWVRneC1JcUpRX2xG?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-12-03T12:32:18.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Alcaldes de Filandia y Circasia denuncian subsidio de arrendamiento a ricos propietarios",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0RieUxpME1YTWtySEJ4WlNzY0NZZUxMMjZYUE5lS1RZZ3c5YllCd1puV0ZqMGtoYlFjRjlxSFlRUV8yVThkV3FQT1N1cndXZjg5ZFVsaVVHcGQ5YzYwbndSYnlSdHZ6bHB4RjFuejlfZ1g5OXFrMlFnT0tmdkxYNFp3ajR5R2dyQWhYOXVEajluQVVKdmtCWGhfNTI3LTVKVUwzemRWendNQUhnTWh3eWVCbTdQODRqcXdtclNDNHVMNXBVNXRJ?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-02T07:59:59.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -105,7 +129,7 @@
       "idioma": "es"
     },
     {
-      "titulo": "#LoMásVisto | Las exigencias judiciales que prohíben el consumo de licor y obligan a practicar pruebas de alcoholemia a todos los jinetes llevaron a los organizadores a cancelar uno de los eventos más multitudinarios de la Feria de Manizales. La decisión t",
+      "titulo": "#LoMásVisto | Las exigencias judiciales que prohíben el consumo de licor y obligan a practicar pruebas de alcoholemia a todos los jinetes llevaron a los organizadores a cancelar uno de los eventos más multitudinarios de la Feria de Manizales. La decisión también compromete la atención de más de 180 niños. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObWlKTTJZX2EtMkI3Tk9xN01fZy1YcEZYcDJRSXZ3VVN1ZVZmTXA0RENvaDR5UnR4aHg5ODVJOGlXQWF4R0N6OGpUSEg3S1lQbXZHb2FSbmphM2hybTdQeTVWajIyMEpNcHZnSXM2aGxaSTlhOXVyeW1JLWxVX0F5b2JPOWM2TTJDbXF5bUhjZ3R4QTdreEFZUHJrUEhtR2tBUWJKZUx0bGgzSTNkWnQ0TDVKVWNzR2ZrQXI4bnFDNUJLZ0RPaXFzVVF6Vkk5T3dWVmpDY2Z2SkVQVUdadVJxNUZkVVFXMDlIQ1VxTGhn?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-11-28T17:41:38.000Z",
@@ -126,6 +150,22 @@
       "fuente": "Revista Semana",
       "fecha": "2026-11-27T21:32:20.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Parque Nacional Natural Los Nevados inicia su último cierre temporal de 2026: solo abre el sector norte",
+      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFNoU21oTV9LN2NkNUw4QnU2cUZ3Uk45d2tXbkJXM3lZbU11clVpRXdNc0N6aHkyVWNoM0FVVEp1MkJWZ3Brd3hCWERJSXlBLXYzcE0wd201VVR3WXMyUjBkQnRteVNOYzdtR1VqdFgtd0lCOUpERzREdElLQlRDaFpsZUpzZEpibXN2TlNuT2hlSEZ1ZVdfNXY5Yk5LOXNHM1hFeVVBSWFRd0RIcDREeUh5M2RPeDBod3NLT2pRVE1PV2htN05JX29NVWJmWHlYaFE?oc=5",
+      "fuente": "Minuto30",
+      "fecha": "2026-11-25T16:26:06.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "0,027 % de ejecución lleva el Fondo Milagro más de tres meses después del terremoto en el Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakJvZ2hqaWNFanYtUlIyTDZiV1BrUFBqWTRjTDJMRFdoeC15N2lEZHA2bGpKVGpsR2s2WDEtTXBzMk1mUVZ5TS16OEVfVHMyTHhoS01RTjlWU2NtUHE0U2Y4YUZ4NTY0SFo3dGJxLUxaeGtEdmNQczZ3enk0NWN3b3J0dE1YX1dZM1cwM3l4NDZ2M25USEtB?oc=5",
+      "fuente": "CiudadRegion",
+      "fecha": "2026-11-25T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -153,35 +193,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "A 41 años de la tragedia de Armero, el Tolima honra la memor",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWZRMUlYYl85eDJQVVBrM2FSbFgydXU1S3R2aUd3WUszRUFpSy1XcUM3M2tSWEc0WlhjNkRyWmlRaVU5ZVdoTVVBSUM2NzVUUy0yWVJrVkh1QWExM2RvREk4blJ3Z2ItQ2lLUWxWbU9OQlA0ck9BUmZzRUVreDR1NFFVZlhYcVNZRkdqTkZ0YTdRUHhXN010amMzWVJqVVhYNXZOUDlIdkJUM2lRQzJLSHJOZ1JrRDE2ZWZScW1pdExzalV1dlFwVQ?oc=5",
-      "fuente": "Diario del Cauca",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
       "titulo": "Instalan sensores inteligentes en fincas de Filandia para mejorar productividad",
       "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3Qzc251SkNYRC1UcGV6bUgwbjFPbEktaXBleFVQa0dkejc1Sm9qbmYzeEhPWnZNcmM2RUxNcktBTTltbHB6bTF3cHZQM0o4VGlUVzB6U3E0R1JQU2pCSkotV0xBdkdYSnFGZDJZSTcyT0lzWm1uc1pTVEFCZnotQUxjaVBBdDY2cDZfMjNiRm0yQVpZcE9xUG9qVVc5VlpwZXY0Z2NmbDU5Y0NQYTgyUXpvSkc0U3dmN2c?oc=5",
       "fuente": "Crónica del Quindio",
       "fecha": "2026-11-17T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Sensores inteligentes llegan a cultivos de un municipio del Eje Cafetero para mejorar la producción",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONk9xbTh4Z1FlUXBpdTIyNVp2NWJxeXIyNUZ6ZlZCRjVwclRLYnNYLVE2VXhFbFlydFY3bHVIV2NnNXotY1VJbjVXSmxpcWNkUC02R0VweVllUm1VczlwUlNNb1Z4MlpLS25KQ1I4Zm9yS05FR09TZW1MaW1xajJTV2E2dWYyOENHMUlQaTREdVg3c0FlSDVCS09pZGhHcHRyUjhBS2hJcXFKcjlSREg1OGlYc2ZhOVJibDlGNzdMZ2NUUQ?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Confamiliar te lleva al Nevado del Ruíz",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjFCbWpRVThYenM4Q3c2eE9kQkdCSjhUdzNpM1otM0Nxb2xEVXU5Y2JrNmV6NlR4d0RTRkF5V2xpWkVzZ014dUs5RlpnZE9ZUEM5X3BfMzJFSjJmM3dCeWFoSG9iQU1NTFdiX1Rta2d1Q3llTGlIOS1FUVJnYVZ1MzlzLUp2aU9EVngw?oc=5",
-      "fuente": "Viaja por Colombia",
-      "fecha": "2026-11-16T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -201,14 +217,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "A dónde viajar durante el puente festivo del 14 al 16 de noviembre",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWVnVUpnLVUwcW1QTDFvLUFSbjRsVm5ZNHBSUFhld29PandNWWhuM2tXRnVlUTYzZGc1VXc0MUpiaVhscXZlT0dUclFLSDQ4WnY3U2xhRkE4WkZHVTlQcFFqcFhraGlsWEQyV3ZrNmZFREs5aEZMQksyeC1qVWp2TEpxclFQbjY1al9pQzNhTFBRcXR3VTlRa0hNUEdYaEM5OXFUTUlzeXZrNGY4d0hSb0JWdEJ5MjJXb0E?oc=5",
-      "fuente": "Viaja por Colombia",
-      "fecha": "2026-11-11T15:31:38.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "Bomberos de Manizales fortalecen sus capacidades de rescate en alta montaña con entrenamiento en Los Nevados",
       "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUzBfSzZkX19Tb3dmSDFfak1qVlVQaU12UGlwV1Z2YTFmb1BNcFBhMnBRbFNfZl9zN0c0TVNUNUp3cW50cnNGa3BuMzJ6NFdMZ2lwMTY0eERYVkx5b1kzRXhGRXFHZF9rMGNfVVFIazJZbVZkNzdwVzI1WG10N214U1haMXgzZVdKTFRkek9hdVhFZU1DcXd3Q1lXVy1sX0RDNEhpVFJYMVhrU2JIaWFJRXI0WXZjaWFjS25vcEFEbTlId3Bqb1BYS2R3QW5ieGppZl93ejBaS0hQS0xPZnAzMlNYZm03SUZFM3c?oc=5",
       "fuente": "Centro de Información – Alcaldía de Manizales",
@@ -222,14 +230,6 @@
       "fuente": "Caracol Radio",
       "fecha": "2026-11-08T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Parques Nacionales Naturales llevará la biodiversidad de Colombia a Bogotá: estas serán las actividades por sus 66 años",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVXllY1YxM2laNldLdkFlYzdCY1dvSVFSeWJDbjVkbGU4MWVSVWV4SkR0RkIxT2R0SXMxdHdXX2w1bU16VmI0UmdJb202Skk0S2U2bDB3SVhPVG5KX2dsQ3M3VG9ma1BVTXZ2alVHeFlFMkhZQ08xZXNaUGdjc2ZUOWNkanBiM0ZTNWJIUEJhYTRoMUQzMnRXVnlHUUNDeUhpUEtBY2EwWXI3ZVRRZFBFY2JZMWxoaFVndEcxcVBzcTNBWFN30gHEAUFVX3lxTFBYVEk5amFmcXpaU2dIMkZrMjVvTktKRmIwZmJ1X2lKTGlkeFBFdGZ1YlBiRnNzNzYzeGxXZUVSc2Zudld3ajNUSlMtXzdMX3hZRUVSVGJMZU45TmJKRGdxcGsyWjZIdlh5QWkweXJJWHpOZHNjRDA4NVVPNW1HQXhtdnRKelZhbk85ancyaGFHZVJaNk1KbkNTRHI5Mlk3NkNmN1c1SjNCM0Z5Ny1wVmE1cnRvQ1haSGZ5VzRKRTh4eEZGdnk?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-11-08T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     }
   ]
