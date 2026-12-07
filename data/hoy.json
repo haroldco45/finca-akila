@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-06T19:30:55-05:00",
+  "actualizado": "2026-12-07T04:30:43-05:00",
   "clima": {
     "ahora": {
-      "temp": 17.8,
-      "humedad": 96,
-      "lluvia": 0.18,
-      "codigo": 53,
-      "viento": 2.1
+      "temp": 17.4,
+      "humedad": 99,
+      "lluvia": 0,
+      "codigo": 45,
+      "viento": 1.5
     },
     "dias": [
       {
-        "fecha": "2026-12-06",
-        "max": 23.7,
-        "min": 16.8,
-        "lluvia": 100,
-        "codigo": 95
-      },
-      {
         "fecha": "2026-12-07",
-        "max": 25.4,
-        "min": 17.2,
-        "lluvia": 84,
+        "max": 25.2,
+        "min": 16.8,
+        "lluvia": 75,
         "codigo": 53
       },
       {
         "fecha": "2026-12-08",
-        "max": 24.7,
-        "min": 17.4,
-        "lluvia": 76,
-        "codigo": 51
+        "max": 24.8,
+        "min": 17.5,
+        "lluvia": 82,
+        "codigo": 80
       },
       {
         "fecha": "2026-12-09",
-        "max": 24.9,
-        "min": 17.3,
-        "lluvia": 92,
-        "codigo": 80
+        "max": 24.3,
+        "min": 16.9,
+        "lluvia": 86,
+        "codigo": 55
+      },
+      {
+        "fecha": "2026-12-10",
+        "max": 24.1,
+        "min": 16.8,
+        "lluvia": 86,
+        "codigo": 51
       }
     ]
   },
@@ -45,14 +45,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYWFNMDNKbVBLRmFHUWtwTHEzdUpjcHFzMERBRWh6aHJxa2x6RXFLTk5NT2ZFODg5Y1hoQzVyN29WOUxUZmkyU3IwRHpCNDJ6WHBLeEh0NHo2Ty1jOGk1ZngwUHh1RzFQNG9xTUpraFdRM3VyS3Y4bDhkUjJjejVRM2thWDBYdDJOaFJHS1Ryckh1MnMtN0FoTzI2VmN6UXA1cUlBdTRUbnJoRm15ckxqa21FajVpTk1MMnpSNUR6Q2wtOWNRNVlNSkpRaENiTUVTQklNMVEzU0NPdlNNaTkyWDU2OEt0TWl2SmJyZlZSU1N2d2lTTEZxWDdidW12Y0dWbDZ30gGDAkFVX3lxTE1hYU0wM0ptUEtGYUdRa3BMcTN1SmNwcXMwREFFaHpocnFrbHpFcUtOTk1PZkU4ODljWGhDNXI3b1Y5TFRmaTJTcjBEekI0MnpYcEt4SHQ0ejZPLWM4aTVmeDBQeHVHMVA0b3FNSmtoV1EzdXJLdjhsOGRSMmN6NVEza2FYMFh0Mk5oUkdLVHJySHUycy03QWhPMjZWY3pRcDVxSUF1NFRucmhGbXlyTGprbUVqNWlOTUwyelI1RHpDbC05Y1E1WU1KSlFoQ2JNRVNCSU0xUTNTQ092U01pOTJYNTY4S3RNaXZKYnJmVlJTU3Z3aVNMRnFYN2J1bXZjR1ZsNnc?oc=5",
       "fuente": "El Tiempo",
       "fecha": "2026-12-05T19:26:53.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Los mandatarios de Filandia y Circasia denunciaron que personas con propiedades en distintos municipios habrían sido incluidas entre los beneficiarios de la ayuda destinada a familias afectadas por el terremoto del 10 de agosto. Uno de ellos anunció posibles acciones penales. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWkyM2c4dXYxdjltUXhEX0JQMlRiaVFsaWZXU0E3aGFIY20wNGpDRWJVc2F0V3dybzF0aklmVmNwN01LQkJXS1hmNmRzU0owdGRUNnpKWmxRZFg1VG1wV2RaR3hLdUtESXJLZHJzN1Z4d2ZGNVl6cTRCTjBEdkV6OVZnY2dmaG8xalVoU3NoRXJQNVV0R1lSX1JrOG1ybHV2ZUY0NjRYWE0yaENJc09RM2RXQmFSUzk4VVg5LWIwNG5VU1gwZjJBN2xGZTR4a2tPYWNvTUhQWGIzbU5xcXNaeHV3?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-05T15:01:49.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -97,15 +89,7 @@
       "idioma": "es"
     },
     {
-      "titulo": "El municipio del Eje Cafetero que enamora con sus termales y bellos paisajes, ideal para los amantes de la naturaleza",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm9EaXJ1VElQSkpVVmZZQVFqR3RpSGN4OC03UmowVlVkaGtFTjVLMHQzWnAzUC1Cal9JVTg2dEJSenU0WF85YXVFOHE3XzVrSWl3eVZ1SnRlRlBRdjBxa19qRnZGQV83aXRRLV80dWhXX2FwVjl3UGRaMlBWamltU3dEczRNOHQ5cms0WXZPaUJ5Y2lsQzlqMmctS3cwLS00UWo4VDA0bGVxeUlDZm9yWlhhOVVHcWxVRllIcUFtOFFjR1YwMlVRbTRSUzJNYVZfMDNIV0RfUFptN3JUMDJ5eFU5UzcwVWVaX3ZxMFFqR3BFWHdIS01Z?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-11-30T23:56:12.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "#LoMásVisto | Las exigencias judiciales que prohíben el consumo de licor y obligan a practicar pruebas de alcoholemia a todos los jinetes llevaron a los organizadores a cancelar uno de los eventos más multitudinarios de la Feria de Manizales. La decisión también compromete la atención de más de 180 niños. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "titulo": "#LoMásVisto | Las exigencias judiciales que prohíben el consumo de licor y obligan a practicar pruebas de alcoholemia a todos los jinetes llevaron a los organizadores a cancelar uno de los eventos más multitudinarios de la Feria de Manizales. La decisión t",
       "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObWlKTTJZX2EtMkI3Tk9xN01fZy1YcEZYcDJRSXZ3VVN1ZVZmTXA0RENvaDR5UnR4aHg5ODVJOGlXQWF4R0N6OGpUSEg3S1lQbXZHb2FSbmphM2hybTdQeTVWajIyMEpNcHZnSXM2aGxaSTlhOXVyeW1JLWxVX0F5b2JPOWM2TTJDbXF5bUhjZ3R4QTdreEFZUHJrUEhtR2tBUWJKZUx0bGgzSTNkWnQ0TDVKVWNzR2ZrQXI4bnFDNUJLZ0RPaXFzVVF6Vkk5T3dWVmpDY2Z2SkVQVUdadVJxNUZkVVFXMDlIQ1VxTGhn?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-11-28T17:41:38.000Z",
@@ -142,14 +126,6 @@
       "fuente": "Caracol Radio",
       "fecha": "2026-11-23T16:06:26.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Pico y placa ambiental en la vía Murillo-Manizales regirá todos los días durante Navidad y Año Nuevo",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVQ2UjlpZDc4UWdHX19jazV3bEVteWV6eXZIQjJXX0ZLZUpQcEg2d2tTQlpodU9NVmxzQU5MejdveDM2Rl9nMnZBM3hGZ0pEMDNkZjU1bGhfZVlZeDJJQ1NwbEZsaEw4aU1PRFpoMjFRbGVuZDNTR05nVkpqS0ozLTc1SnVQem9BcmMxRkkxTjFYSEZvWWEzS0p2NnZacENEVzBJOTNfUkJaZ2t1LWRld2JhaVlsamhPdE1PUG1MSQ?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-11-23T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -209,6 +185,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Manizales, una ciudad entre montañas que conserva la tradici",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTVzaThXSmt4MWFPY3RZLXh2OUM1QUtnd0xkcDJ6Z1JnakxCMHJ3My1sMWFnRmhIMFpuc2xPWXhYWjNBc25hWk04bEpvRFlhWXYzaXE5aXk0OHBYU3otTFFJMDZETk9GZUc2NFFhTXF1RUZyTFFzMzdfZF9HcC1GQVJ1S041NWJlRV9Oc1JScmFIVExYSXZVT2R2Mm9JUy1HaHgxdnhjR2NubzFLUVdtanhkYkU4SlZFS1VFYlhncVRCODdPdkNz?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Confamiliar te lleva al Nevado del Ruíz",
       "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjFCbWpRVThYenM4Q3c2eE9kQkdCSjhUdzNpM1otM0Nxb2xEVXU5Y2JrNmV6NlR4d0RTRkF5V2xpWkVzZ014dUs5RlpnZE9ZUEM5X3BfMzJFSjJmM3dCeWFoSG9iQU1NTFdiX1Rta2d1Q3llTGlIOS1FUVJnYVZ1MzlzLUp2aU9EVngw?oc=5",
       "fuente": "Viaja por Colombia",
@@ -217,19 +201,35 @@
       "idioma": "es"
     },
     {
-      "titulo": "Destinations You Should Visit in Colombia Between November and December",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzBNdEJtMEZzMGlCTTdhZ3kxRXJ0MFhUOVBiX0IwOV8yRVBPMFR4V0l5OUZBSGEteG81QXo1b2t6ZXRUZWNfRXJfN0RxQ3VyazBZMW5YQ2Y4RXlETDlwRXhCcFBZS2laQ05Qd2Yzb3g3MEwwUmd5SHVHMkpSeXNZQ2ZQMFIteXhR?oc=5",
-      "fuente": "ColombiaOne.com",
-      "fecha": "2026-11-16T08:00:00.000Z",
-      "tema": "Filandia Colombia travel",
-      "idioma": "en"
-    },
-    {
       "titulo": "La Gobernación del Tolima y la Gobernación de Caldas restablecieron el pico y placa ambiental en la vía Murillo-Manizales para proteger el Parque Nacional Natural Los Nevados. Conozca los horarios, placas autorizadas y restricciones. 🔗 Encuentre el link",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYU5PMXAycUhOTUFvSDc1QklnR0hqX25SRUJ5UnZKc2ZFd0pmNXlqZUpKcUJWa2hyN05HQUhwVGJUYW51dlFRdFpWRnNRb0dNTGFXWENLV2FoLWJ0dzJ3d09IdG40SjNxX2x4ZE9WZF94MHVSNzNZTDQzVkJhQUxxQ0pqQm5Wb1Z2R1hQcEEzMGtoaUV4UUVpYWgwV3V6aWlOX2FEMDdVb0JkaExGby1aOWFBSWxUbTYtaVZOc1NvNEVwRlU3N2lTbl9aaHBMX3pPbG1SaVpTVlRvT1RPYWlUWUt6eXRuTTlkeERaazQ0SQ?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-11-14T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Campesinos del Quindío llevarán sus saberes y propuestas al mundo digital",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3o2QldqNXNQN2ZFdmlrZ2ZEeUtLYjdGeFRzeW9sMzVwaXJPZ0xpclJqeWhTdmhmTUtldllSRjR1dW52enNuRzFUWEQ1alFQaS1tWWFtS3UzSkdlcGY5R3RLcHBYaUpuN18ta3pqNGxXdXhLa2JjNXRqRThoUG9kcm1TREZaTzFjZkY3UXFaYktjWmo4LVVUTVpiQzRFR1EyS3Z4aGRKMDB6QQ?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-11-13T08:00:00.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Navidad en el Eje Cafetero: el pueblo que deslumbra con su tradicional festival de faroles a media hora de Armenia",
+      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRE5JLXhRWlZhaGtPQnpmYjR5Rlh2MHhRNmZPUGlXTzZydjEtdFl3c3RhNEV1aUJ0RDVidDhod2ZDT2g1NEhqMGhSWXQ1eXhXSUFOczJRUmJ3MERaSDJYQ3RMYWdiQ0NjeDBPWnNjdDZBbGtUbGk0MnhuMXdlbUtQRGF0SmFLczdidDZNbzN5N3Y3V01yOEN5T0RZay1tNVR2cHR1cmdBb2x6SnlCd3VuWGlrQ1dxTHVXYm9PdUt5a0xjam9GUGJ4bjhMU2JELUdNMlpxdVBQTUdqSEFYeDlxdDl2c0RlRjJTeW1vVnBsWENjNDg?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-12T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Informe de Exportaciones Eje Cafetero septiembre de 2026 - Analdex - Asociación Nacional de Comercio Exterior",
+      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkVocjNnekMta3dhX21UeHo5cHlPbDdYczFJRDFlbkNScm5TcEdKU3RLamd0bGRJWVB5Nll5SFkwR0dkc3ZCeElnVjdVcmd1bVdNcTlEbk1CcnJ5dzZ1R0JKRXBJdzNIM2lVdm9WZ0dWUHhuSHA1MkdLS2JOeDl1TWNfRTZLRmpxUmhnLThIM2VQZw?oc=5",
+      "fuente": "Analdex - Asociación Nacional de Comercio Exterior",
+      "fecha": "2026-11-10T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     }
   ]
