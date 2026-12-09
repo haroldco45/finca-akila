@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-08T17:00:38-05:00",
+  "actualizado": "2026-12-09T01:58:36-05:00",
   "clima": {
     "ahora": {
-      "temp": 21.6,
-      "humedad": 77,
-      "lluvia": 0,
-      "codigo": 3,
-      "viento": 3.3
+      "temp": 18.7,
+      "humedad": 79,
+      "lluvia": 0.03,
+      "codigo": 51,
+      "viento": 2.5
     },
     "dias": [
       {
-        "fecha": "2026-12-08",
-        "max": 25.6,
-        "min": 17.5,
-        "lluvia": 67,
-        "codigo": 53
-      },
-      {
         "fecha": "2026-12-09",
-        "max": 24.5,
-        "min": 17,
-        "lluvia": 96,
+        "max": 25,
+        "min": 17.7,
+        "lluvia": 94,
         "codigo": 80
       },
       {
         "fecha": "2026-12-10",
-        "max": 24.7,
-        "min": 17.2,
-        "lluvia": 92,
-        "codigo": 51
+        "max": 24.3,
+        "min": 17.3,
+        "lluvia": 97,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-11",
-        "max": 25.2,
-        "min": 15.4,
-        "lluvia": 99,
-        "codigo": 81
+        "max": 24.9,
+        "min": 17,
+        "lluvia": 94,
+        "codigo": 53
+      },
+      {
+        "fecha": "2026-12-12",
+        "max": 25.3,
+        "min": 16.6,
+        "lluvia": 88,
+        "codigo": 55
       }
     ]
   },
@@ -50,7 +50,7 @@
     },
     {
       "titulo": "Este martes hay pico y placa ambiental en la vía Manizales-Murillo para proteger el Parque Nacional Natural Los Nevados. Conozca los horarios, placas autorizadas y restricciones. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQWVrYVowX3VXaXp6VnVqMHJtdzM5bW5YZ1VSaDh6aUpZVXptUW1BRGp4c2hVWkxydWlxZXdzRFk4WjNTZ1hUUTllMjZPWXdkRGZHNDdEMFdHMmViSXBJeW10NDJNV1FyZjliQzlGVzdqQ19xTDBkd1VYemNZU2VJdVFMNnJBRUNHdjJBNDNjQlZkNjh6WmdtTTFMX0dUWk9rdXkxMTlPbnFoRkllYlRLSkx5TmhHVEtXSUhEMUtlZVh4UFp2bGZMVVVmd3dOQnRmbHlLUVpkWjVJQm91UzNzRmdRNFJmZFBQM1E?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX29IcERvUUNmRlluOUMtMFFtUVFBYkx1V2dxamZpSkxnQ1lnSk44VWN6U0kwVkxKb3hpcmxRNHkyZ0lfaHlyYzZyWmhrOGlDX2REWW45aE82M3ZzcXBZM0w4ejhKRVhac25HWVh0c0NGX3NuWGRRQnhMMmxoa1RqXzdsQkpta3RybnFBdlA4enNZeVVkckFiUVlQSFVud1J5Q093YkE0UmYtSFNnOEZ5R19HdzhSek9KWUg1czJCTlg2bDgza19BMWlBclR4VHBQSnF5NVV6VnlURU5SZFhpNXhSdTZKYURK?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-12-08T10:47:27.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
@@ -65,6 +65,30 @@
       "idioma": "es"
     },
     {
+      "titulo": "Vía Manizales-Murillo: así funcionará el pico y placa este martes, 8 de diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV05CN3lJX3hmdUdBOFdyTFlHT2RQcV94bmVNNkhnTkwzbEYzZzQxQm92bWZzRVhRbXhsUVBWcGNJd0l5cW1nM19QZEIyUFBYZjltb0lNc1pxTzkxV0ZQdU1Pcmh1Z05jMHZvUURrRmx4bEFibUVjX0NRSmk2Mi1acjNaX1dVdXQ1ZjgxVVVidEdLNHg5bklQa1JxeE1SQVF1d2k4amZmaDRqbXM?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-07T21:00:11.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Dos municipios del Eje Cafetero entran a programa nacional para recuperar su atractivo turístico tras el sismo",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnRQd2RRS2J1WHVRdmZWVDlrWFhWQnVEakpMY3ZfbXdOelA1bHpzbm9JcWhPNG1hakJPVFhCTUhCeGJLX1g3bkNFd1JZUXQ2UFVPV0VKeW1kcmc4cjFJVXBqV0VuQzI5c09vcVZDdklwZUFqb3QwNlJkblVuVDRpZUNTd0xJVWtXZmZMQ0RDanFBN3JIVlFFcFdvcTVnclBHWkR1bDd2SDN0YWNWbVpROElsNVBnUWJJRUVrRFAwTQ?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-07T19:20:33.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Eje Cafetero en diciembre: alumbrados artesanales, novenas y tradición para viajar en familia",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRjlfNWl6S2tKLU82TWVLd2YxaXBvWElkTFZTSUVMRXBKZGRYbHBRSGR0c3ZNZmJlT29zT3F0YVNDbEFQNVV1ZjNSOFFTQ2VCYy05WUE3QUloQXFYM1VKOEtPZEoxQ2JvbEpObUtoYVBBa3FQV1RFazZmSWFJLWxtdjUzNW9DdjYwQVhES3U1SmhGcVVYVzNvbUhWWjVYUWZWQ2F4c2VocWxqVEl6ZVJFYVBnRGZUdUZBRVkyM0xsYlRMQzZvaWh5ddIB1gFBVV95cUxQZlU1a3JreG1hQi1Za2tlS2dyenU3SjVrSFlVMDFzdmM3TjlCTzMzUU45LVJnZjJSM3N2VVM5a1lHNll4WE9VQ1Q4ZlV2ZTZVWWMtN0c3QUNSRVJHNm5hT2Y4UFhUYm9QX1h0QWVhRnFXU0lmRmh3Qm1qZUo4Q3g3T2pyajJtOWpSaUxYcUhjSHVoQXZUVHQwalhyZzloSU1zVTJ4b1Z1NDczaEVlMm52dFhveXJjWGVweXBpNllST002MW8tR3FJSWRneGkydnBIM1YxM2NR?oc=5",
+      "fuente": "Blu Radio",
+      "fecha": "2026-12-07T15:26:10.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "La visión del Hospital Mental de Filandia frente a la movilidad: Cuidar las emociones puede prevenir siniestros viales",
       "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNa2dTbmZ6ODZJZjh3cWpoUmxnTkQ3NEloQVhDNVJIeU90OWEwWnNxQzRhSHVWZnJwZW5BTGtHSU45OEtocVBuS29mbEhjNHpHbW1mMjZ1c1U4NGZrVFZTX2k0S3EtYWNOcldUMlZheDNfTUd3d3FRb3dnT2ttYmpKbWdhVnZBYVRBVm9iX0JVN29ld0g1U0U4bThUN1FlNU13Q05XaHNNeUl5Um5fb1NPZ3h6WW5pMVloQ3VYcTZ4UmZfMTFDYzcxeVRtaFRGVmhkM1NxTUZzTzZpeDBzVXBXSldsQ2dGVlZGUUt5Ng?oc=5",
       "fuente": "Crónica del Quindio",
@@ -73,11 +97,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Vía Manizales-Murillo: así funcionará el pico y placa este 5 y 6 de diciembre y el martes 8 de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWpwVWh1b2hXMG94R1FnMTF6VGkyUXdVZ1NOWEtCVUc1OV9Ub0NfSXdoc3RkMENmYzg3bXcxMS0wYkJSb0cyeEhuU2RWM3M2eHNONXhWc1UtLXZUU0U5NDlscDVSVnpjQ2V1aGJCY1VFSG9INnlfTHk2WjBHaEJJVnBjektCUktWWDRJQUo1TTBEYmg3UE13UUlfY1FLWEk0aDZMWE1rZG9iMTNvUkk1RlU3NU42VHI3WGd1cFBn?oc=5",
+      "titulo": "Alcaldes del Eje Cafetero cuestionan entrega de subsidios de arriendo a propietarios con capacidad económica",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbDBkY1BoZUxfLVFSTnRwc0Y3NzZybWpOYzBodUw4WUNUTTZFZi1zLXlLVG43TmYxTjRkTkFhYUVzU3N0YlBuTkxJM3R2ekVrckI5LVR5X1hvakpvOFdJUVFWRXdVcXRhbVdkWmR1ODAwdzVwT2pIcHc0UVVCamo3Z0x5VDUzd0oxaDg2QjZYclA2M0hvd0dvQ1A4VHRrVF8xSlVaTFlEYktVbEo0RHRpZUYtQV9lRzRCQ3FOY0N4QkJ5QQ?oc=5",
       "fuente": "La Patria",
-      "fecha": "2026-12-04T20:30:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
+      "fecha": "2026-12-04T19:30:57.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -97,6 +121,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "El municipio del Eje Cafetero que enamora con sus termales y bellos paisajes, ideal para los amantes de la naturaleza",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm9EaXJ1VElQSkpVVmZZQVFqR3RpSGN4OC03UmowVlVkaGtFTjVLMHQzWnAzUC1Cal9JVTg2dEJSenU0WF85YXVFOHE3XzVrSWl3eVZ1SnRlRlBRdjBxa19qRnZGQV83aXRRLV80dWhXX2FwVjl3UGRaMlBWamltU3dEczRNOHQ5cms0WXZPaUJ5Y2lsQzlqMmctS3cwLS00UWo4VDA0bGVxeUlDZm9yWlhhOVVHcWxVRllIcUFtOFFjR1YwMlVRbTRSUzJNYVZfMDNIV0RfUFptN3JUMDJ5eFU5UzcwVWVaX3ZxMFFqR3BFWHdIS01Z?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-30T23:56:12.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "#LoMásVisto | Las exigencias judiciales que prohíben el consumo de licor y obligan a practicar pruebas de alcoholemia a todos los jinetes llevaron a los organizadores a cancelar uno de los eventos más multitudinarios de la Feria de Manizales. La decisión también compromete la atención de más de 180 niños. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObWlKTTJZX2EtMkI3Tk9xN01fZy1YcEZYcDJRSXZ3VVN1ZVZmTXA0RENvaDR5UnR4aHg5ODVJOGlXQWF4R0N6OGpUSEg3S1lQbXZHb2FSbmphM2hybTdQeTVWajIyMEpNcHZnSXM2aGxaSTlhOXVyeW1JLWxVX0F5b2JPOWM2TTJDbXF5bUhjZ3R4QTdreEFZUHJrUEhtR2tBUWJKZUx0bGgzSTNkWnQ0TDVKVWNzR2ZrQXI4bnFDNUJLZ0RPaXFzVVF6Vkk5T3dWVmpDY2Z2SkVQVUdadVJxNUZkVVFXMDlIQ1VxTGhn?oc=5",
       "fuente": "Facebook",
@@ -113,11 +145,43 @@
       "idioma": "es"
     },
     {
+      "titulo": "No queda en el Eje Cafetero: el pueblo de Cundinamarca que se destaca por su producción de café",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVkZMdUNXbngxc3pkRnN0Y1RxekpHa2ozNS1vNTdKSk9WN3lQTy1YUnluR0RpQzRjalI2alpuaHBia25ITXZQSzUxODZtYWJBMF9vX2NJd0JVZ0s5aUkyR0FpS0hiR1RtdU8tMVdvN1pCR2JUTVl4c0lPTmVYUzBMWE1oT1VZbDNFS1p1QTA2QU9sVEptS1I4blNueGJRbms5clE2MlA5LU4xY2M2MzRNUHhwR0ZmejVNUE9LQ0NzdmlZdi1oTnRTWUZPdUM0dGxtU2VEUGJCeVk2QQ?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-27T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "0,027 % de ejecución lleva el Fondo Milagro más de tres meses después del terremoto en el Eje Cafetero",
       "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakJvZ2hqaWNFanYtUlIyTDZiV1BrUFBqWTRjTDJMRFdoeC15N2lEZHA2bGpKVGpsR2s2WDEtTXBzMk1mUVZ5TS16OEVfVHMyTHhoS01RTjlWU2NtUHE0U2Y4YUZ4NTY0SFo3dGJxLUxaeGtEdmNQczZ3enk0NWN3b3J0dE1YX1dZM1cwM3l4NDZ2M25USEtB?oc=5",
       "fuente": "CiudadRegion",
       "fecha": "2026-11-25T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Turismo en el Eje Cafetero busca reactivarse para fin de año",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTdLeDV3TVZSS25xYW1ZLXBWX21MZElvOWNtdGhxRmFNSlpEQUJYWklRQXVGa091cGExdGNwUTU2MHJJUG5zUDh0RU9sY1VLR0JYVll0RVFoNjlKN0gzY2V4bmR6ZEw5T1VhcDVrUFRndmRDY2hmYnJtUVk1cG1DcUtHbk9JampmN3kyVTI0X1dZXzZTNWNhaUdndjhDZ9IBqAFBVV95cUxONVJ1aW1ldjZVWERpNklIS01qWEpyZnRDSFJGOV9uWTE2MWxJdnQxYW9tcmdCMUVXckdHd29UWTJPcGFnenZqZFZpZGlzLXZGNW53ZGh4MjdDa3IxMWVGZVNURzQ1R1hLZHh3cDBXdG9xR0JmM1dja0xPbFlQM1JuazJjRFBRZFlVNlJXa2dTUUY5aGRucnlGUkI4Z29EdWxmUWtBNFB5a3M?oc=5",
+      "fuente": "Diario Occidente",
+      "fecha": "2026-11-23T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Cali recibió por primera vez a la Junta Directiva Nacional de Anato y fortalece alianza turística con el Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQR0FDbXRpc2lmZURTUkpLc2lNVVB0cGRhTmtJRU9QRVFmcWl6cnZ6N3FZTG0zeHpvaDBpU09BWlZ1c2p1ZWJtN2VnZGFBdjBZSFFsemwwMm1pcVdPeHRYaDZkbkFfUjZmcFkwREFmS095bEFnclNrZmEtWFQ1SkItLVlaUUowcS1OT1hDYXUzaFFLZFZzRGxLNWdvQmdCZGJ5Ym1IQXAyQlRIZ00zMXNqV0lIU1FkY1M3Vk94YVRDQ3FYZU41TVY2S2x4UmZrRUlJdGtGTklQSXRjNUpqUDJ6TjRYZDJnU1dmc3FWVS1PNWJlbW1TVXV2a19oWWJkSnh3a2FN?oc=5",
+      "fuente": "Alcaldía de Santiago de Cali",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Convocatoria a proveedores del Eje Cafetero para apoyar iniciativas juveniles de recuperación y reconstrucción",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcjhFTmxmUVlWNXExQXJqRzBIVkp3M2ZoY20zeTlWelQ2X2R5QzZlWXU2Y0c1MXpiUGQ4bFNqa0ZnSGFjQk5ZcDNHY3FBai03N2dfVWk2YlZobGhTSFNXa29IeEVrT0FoajE1ZVZfbmFzR0lWQncwdlBEdFpHWUxUaU1kcmtzd1hhODBkTTJ4V180dzNCLWlUWDUxdVR2TWl6RnFNUkZfQ0VTbjNnd25vQ0p2bVZvVWFkRUxIU3dJUjNSZUkzZGdSZGJmWFhiTE1zYWg3bFJtYnZ0UzNF?oc=5",
+      "fuente": "ONU-Habitat",
+      "fecha": "2026-11-17T19:49:38.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -134,6 +198,14 @@
       "fuente": "La Patria",
       "fecha": "2026-11-17T08:00:00.000Z",
       "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Manizales, una ciudad entre montañas que conserva la tradici",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTVzaThXSmt4MWFPY3RZLXh2OUM1QUtnd0xkcDJ6Z1JnakxCMHJ3My1sMWFnRmhIMFpuc2xPWXhYWjNBc25hWk04bEpvRFlhWXYzaXE5aXk0OHBYU3otTFFJMDZETk9GZUc2NFFhTXF1RUZyTFFzMzdfZF9HcC1GQVJ1S041NWJlRV9Oc1JScmFIVExYSXZVT2R2Mm9JUy1HaHgxdnhjR2NubzFLUVdtanhkYkU4SlZFS1VFYlhncVRCODdPdkNz?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -158,46 +230,6 @@
       "fuente": "El Tiempo",
       "fecha": "2026-11-15T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La Gobernación del Tolima y la Gobernación de Caldas restablecieron el pico y placa ambiental en la vía Murillo-Manizales para proteger el Parque Nacional Natural Los Nevados. Conozca los horarios, placas autorizadas y restricciones. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYU5PMXAycUhOTUFvSDc1QklnR0hqX25SRUJ5UnZKc2ZFd0pmNXlqZUpKcUJWa2hyN05HQUhwVGJUYW51dlFRdFpWRnNRb0dNTGFXWENLV2FoLWJ0dzJ3d09IdG40SjNxX2x4ZE9WZF94MHVSNzNZTDQzVkJhQUxxQ0pqQm5Wb1Z2R1hQcEEzMGtoaUV4UUVpYWgwV3V6aWlOX2FEMDdVb0JkaExGby1aOWFBSWxUbTYtaVZOc1NvNEVwRlU3N2lTbl9aaHBMX3pPbG1SaVpTVlRvT1RPYWlUWUt6eXRuTTlkeERaazQ0SQ?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Parques Nacionales de Colombia celebra 66 años de conservación",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUZ2ZlVkbHg2LTkwMTNfci1KdjFUR0FmOVhZZXNxOHZVMFhrYnVlUXgzdVFDLVpUY29kZFRuZy1zaElkZHEyVk16SGRrVENkWjYxZFptd19RampUOEJHN2xYOHhnSWw2MndsWmpSVGtTX2drMmNDRFJBUG5MVEJZaDVIMVY5Y3RWdWc?oc=5",
-      "fuente": "HSB Noticias",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Habitantes de municipios del Eje Cafetero comienzan a recibir aprobación para pagar $700 en el peaje Circasia",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYS1XU3RISmdpa05Ibzh2WDJUM3lVd3FFbV83bTdBUDdHeThHbXJfUkJZaFhkSWlnV0xPN29wb0hBRG05MDJqZmQ2bnBBcUFhNkotX3IyMV8yRWkwd1RCQlFHSjBNLW1NcDdoeGZ4TTZoNHA0SFVYNDR0REpBWDhQX0hKd0V3RTJDN2VGYUNXaWNNVjBzdGRPQjNuaEtMU3BZUFBwS1N6Y2hBQVhHZ1RHald5RzdVcXVFXzRLdmpTWlk?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-11-11T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Lunes 9 de noviembre, las noticias más importantes de Armenia y Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTRzYjVnRWlSM0FEdHRHbWhZUUJWVWduM0xjMjNmcFM2djhuLXcyT2x1d1k3bFpmZmoyaldxblRmN01Nd2ZVaVFZSUt2dkIwYXFkZm5LQWx0NnE5NlpTc1RMdTRvb0szOXd6eVFpalhFN2hrZDdCWTBwdGVVQnVJZHVSNHg1akJ6QmtRUUF0bTIwYXktckdfNXFjY2tUU2JHZHlQbmxoMETSAbwBQVVfeXFMUE0tNTl5UDVJamhmb0VjYVpiRHFubUR0TVNFWkRsOVFodDcwUS12RWVVZGQ1TzJoV3dEWDdTTVgxQUR3aUllY2t5UTRXSlU2T2QweXQ0Y2JSTlZUMUhNdVpVVlJIUFppVWFsY1FjQXo4TFY1NVlpN2ZYLVNzdjBfUTBYcGVXTzBUVjBiVmNxT0dzZk50UmZMYy11ZV9ldUJ4WTFPNk9ueDZHTC15YlBPT2pKOVpMR0d1dG9HTHI?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-11-09T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Bomberos de Manizales fortalecen sus capacidades de rescate en alta montaña con entrenamiento en Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUzBfSzZkX19Tb3dmSDFfak1qVlVQaU12UGlwV1Z2YTFmb1BNcFBhMnBRbFNfZl9zN0c0TVNUNUp3cW50cnNGa3BuMzJ6NFdMZ2lwMTY0eERYVkx5b1kzRXhGRXFHZF9rMGNfVVFIazJZbVZkNzdwVzI1WG10N214U1haMXgzZVdKTFRkek9hdVhFZU1DcXd3Q1lXVy1sX0RDNEhpVFJYMVhrU2JIaWFJRXI0WXZjaWFjS25vcEFEbTlId3Bqb1BYS2R3QW5ieGppZl93ejBaS0hQS0xPZnAzMlNYZm03SUZFM3c?oc=5",
-      "fuente": "Centro de Información – Alcaldía de Manizales",
-      "fecha": "2026-11-09T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     }
   ]
