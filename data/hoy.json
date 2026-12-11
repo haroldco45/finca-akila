@@ -1,45 +1,61 @@
 {
-  "actualizado": "2026-12-10T23:11:44-05:00",
+  "actualizado": "2026-12-11T16:14:57-05:00",
   "clima": {
     "ahora": {
-      "temp": 18.5,
-      "humedad": 88,
-      "lluvia": 0,
-      "codigo": 3,
-      "viento": 2.2
+      "temp": 21.4,
+      "humedad": 93,
+      "lluvia": 0.25,
+      "codigo": 55,
+      "viento": 2.4
     },
     "dias": [
       {
-        "fecha": "2026-12-10",
-        "max": 24.9,
-        "min": 17.2,
-        "lluvia": 100,
-        "codigo": 80
-      },
-      {
         "fecha": "2026-12-11",
-        "max": 26,
-        "min": 17.1,
-        "lluvia": 98,
+        "max": 26.3,
+        "min": 17.3,
+        "lluvia": 95,
         "codigo": 80
       },
       {
         "fecha": "2026-12-12",
-        "max": 25.5,
-        "min": 16.9,
-        "lluvia": 71,
-        "codigo": 51
+        "max": 26,
+        "min": 15.6,
+        "lluvia": 88,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-13",
-        "max": 26.6,
-        "min": 17.4,
-        "lluvia": 45,
+        "max": 26.9,
+        "min": 17.3,
+        "lluvia": 61,
+        "codigo": 53
+      },
+      {
+        "fecha": "2026-12-14",
+        "max": 26.5,
+        "min": 17.7,
+        "lluvia": 37,
         "codigo": 51
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Vía Manizales-Murillo: pico y placa para este fin de semana 12 y 13 de diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2MtS3RuUGRjMlRFV3g2X3UxMEE0ZElSYWRYanBzSG9idERVY2JlV09ONWstWnBYdXpTenFKd2xoRDdkNTEyX19ISGpBN1V1RVlPeTl3NmpMMTZmc2w4VkhBSzJsYWVzT0w2QlJtUXpXSkdIZS1FTEhNblFRc1VWVm1ha2RVTFM4SHpsOUtTa2dOWGFudDhsbjRKMFdsQjIzWFVZbEJfb1E5eXc?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-11T19:41:55.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Bomberos de Manizales se certificaron en rescate de alta montaña",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTR1aThQMzdfZUswbm9QSTVmRnRWdjRoOVZmSG1oaUdTaTFFMWw0cUJNRUlhVVN1RHZCLXFkNlNmNlNKMklObktWY3pIbHBMOFpwSF9pbHdBQk93SnRrQnV2S09Ka0ZDYThiN3VVNEJLYmd3SGRxZ1dUN0RDdmk0dWlub2pWMWM5akptYmZIXzZEZVVMSWNoX3dRUQ?oc=5",
+      "fuente": "BC Noticias Manizales",
+      "fecha": "2026-12-11T13:03:54.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "\"Me niego a creer que solamente seamos toros y caballos\": la idea de Tatán Mejía para la Feria de Manizales",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanJYYzhmTkJvSG0yWjNlNGhXNHdYSTdEc19SdHB3dHlYLXY4MkFTS21hTlR4SExNSzI2V0piaGVHUGVCc3pnMWt2MDB4b3VVZ0xHRWlteVhvTl9nX2E5c3FBZGF3UFh6RlJFRC1McVhNNTY0ZVhueG43dzQwNl84LU5FN0ZkdG1SbGdESFB5VnVYc2puemZVeVRCRmR0dm1lRjRobldaeGlKQmFMQUVWN3pyWFdEZVRnN2I3ZVNfY2prdw?oc=5",
@@ -65,11 +81,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Vía Manizales-Murillo: así funcionará el pico y placa este martes, 8 de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV05CN3lJX3hmdUdBOFdyTFlHT2RQcV94bmVNNkhnTkwzbEYzZzQxQm92bWZzRVhRbXhsUVBWcGNJd0l5cW1nM19QZEIyUFBYZjltb0lNc1pxTzkxV0ZQdU1Pcmh1Z05jMHZvUURrRmx4bEFibUVjX0NRSmk2Mi1acjNaX1dVdXQ1ZjgxVVVidEdLNHg5bklQa1JxeE1SQVF1d2k4amZmaDRqbXM?oc=5",
+      "titulo": "Dos municipios del Eje Cafetero entran a programa nacional para recuperar su atractivo turístico tras el sismo",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnRQd2RRS2J1WHVRdmZWVDlrWFhWQnVEakpMY3ZfbXdOelA1bHpzbm9JcWhPNG1hakJPVFhCTUhCeGJLX1g3bkNFd1JZUXQ2UFVPV0VKeW1kcmc4cjFJVXBqV0VuQzI5c09vcVZDdklwZUFqb3QwNlJkblVuVDRpZUNTd0xJVWtXZmZMQ0RDanFBN3JIVlFFcFdvcTVnclBHWkR1bDd2SDN0YWNWbVpROElsNVBnUWJJRUVrRFAwTQ?oc=5",
       "fuente": "La Patria",
-      "fecha": "2026-12-07T21:00:11.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
+      "fecha": "2026-12-07T19:20:33.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -86,14 +102,6 @@
       "fuente": "La Patria",
       "fecha": "2026-12-04T19:30:57.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
-      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
-      "fuente": "RED+ Noticias",
-      "fecha": "2026-12-03T19:23:04.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -134,6 +142,14 @@
       "fuente": "Revista Semana",
       "fecha": "2026-11-27T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Hospital Mental de Filandia se consolida como centro de referencia en salud mental y atención post-sismo del Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdWRnZG1rNGtmTnl6b1hkRlRwMmwyRVBpQUhFSlBqMG1iN19XQThFUnR2TU0yVm9aMXpJUVNWa0NncndRZFJ0UEZUWjZGcnRYMGJZdHU0NjlVNHBNQTlydWtNRlREcWNRMUNKdW5TWEp5WE1fYWdKTVd4OXdmblh6N0kwOWZhZmRyQ2REdm1oUHc0UTRQaTRoVndRNEdkOUxkdm5SMTJOUVZpZmI4clUwMXVJR05LdGpmbXR3UFNlTWlRSjIwUEpPOFdXMUl2Q0ZhOHNyZVhQUjZGcmhIaVVkQWFYLW1LYzQyc3prcTlDWQ?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-11-26T05:02:46.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -185,11 +201,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "La restricción aplica de 5:00 a.m. a 4:00 p.m. vía Manizales-Murillo: así funcionará el pico y placa ambiental. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVlVpbUs2X1JjWEdVcHVka3ZfdGVmclZTT2R3S0FTM0laSHhTYzNFT2M4SUYySnFZc19TZU96STJ6Mno5aTNya0pfNTJXbDZaNVQ5VEwzRzdHd0h3M3NmdzFFX09QTklRUV95N3VTb01pVkR2U2F0WEJOVjhYc2hEMjlQekR5UW9HbjVuOWt2Z21RaE5mRXB5dDRpOGF3TDdTOUNqS1BPT1dMTTJOaHpyWnlOWjVsekxGM1pERnplZHdSOTBrYTFNakctemExTjNBQ1oyRlJZZnpRUmhSMHYwaENSdWRZV0VRVjZhVGNtczVPOTRKN0tFaU1DYmo?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-11-21T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
+      "titulo": "10 destinos para disfrutar del Día de las Velitas en Colombia y encender la esperanza - Recomendaciones",
+      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN2NIZ2FlVHhWaDJ5UDBZZkhOTWVXdUozSHRnSEZGZUJ1T2lqM09jaEIydWEzYjczeEhxTWtrYTF3SUdEZS1icFYyRFV2SG5IN1hYWDdFVnY3b292ODJyeWtsZE1hTk80eUFpT3VOellBMlR1ZHlKZ3RkenVSRTRZb3k4ZG1QVUN3eVdlQzY2TnVfVEhtVjI2OEsyU0w3a0VvSVNIR1EtNnRkQkdOMjk2Q0Y5U3RNRmJEb0h0UkRTLWVTX00tSXBSNThBZkV5WXYyMTJj?oc=5",
+      "fuente": "Viaja por Colombia",
+      "fecha": "2026-11-20T08:00:00.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -214,22 +230,6 @@
       "fuente": "La Patria",
       "fecha": "2026-11-17T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "En el Quindío evidencian la falta de especialistas en psiquiatría y la alta demanda en salud mental",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjViWjg0VzVJMU5TQTR1NzFScnByRmJvZGFtcU8wSERRWnIwN2ZsS0NpYjJUaWJKdmJvYktaVERfNkJnQ01sX01veWVJTzVjQ1Y5Uk9JZVhDbnkxdWFmZE5NaXREc0gtZThPblVyamQzNkFxQnJibzNrTWNVX2RSWFhKRUVOTFM2SWQxQ0NLeDdvblN3dnVaMER4bzVzSGVZdlhWNHk0aHFka0ptMHB6bTF3THU5ZW1xVTBOcUNrMmtpZE1BMW1jLXRWZFF4bzDSAeMBQVVfeXFMTk5WOXh2aGZibVRUOVN0WU0tbW1ucHJWaVQ5MF9GMEpxSFhQaHlJcVF3SmhoZlJkRlYzMVNfSURkWVAtcnZHV0V2MVJzcE5aVDAtNnRMQXZ0NTB0NkY4RlZieFNHU0ZzUFNKSHJKZjlXczNjTmMzYm1YV0h3MDBxYnJubm9JM0tFQlZzN0daTFNTN05KU0w3d3NhdmljRUFxQXRQQzhwTWk1VUptMXBvWFFIbGRmUXVwdVF1alNrT0d1ZkR3SnZGNTdWR0pUQl9TQktsd1NNQW4yWXZOT3BrRGxKa00?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Confamiliar te lleva al Nevado del Ruíz",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjFCbWpRVThYenM4Q3c2eE9kQkdCSjhUdzNpM1otM0Nxb2xEVXU5Y2JrNmV6NlR4d0RTRkF5V2xpWkVzZ014dUs5RlpnZE9ZUEM5X3BfMzJFSjJmM3dCeWFoSG9iQU1NTFdiX1Rta2d1Q3llTGlIOS1FUVJnYVZ1MzlzLUp2aU9EVngw?oc=5",
-      "fuente": "Viaja por Colombia",
-      "fecha": "2026-11-16T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     }
   ]
