@@ -1,51 +1,59 @@
 {
-  "actualizado": "2026-12-11T16:14:57-05:00",
+  "actualizado": "2026-12-12T06:21:21-05:00",
   "clima": {
     "ahora": {
-      "temp": 21.4,
-      "humedad": 93,
-      "lluvia": 0.25,
-      "codigo": 55,
-      "viento": 2.4
+      "temp": 16.7,
+      "humedad": 91,
+      "lluvia": 0,
+      "codigo": 3,
+      "viento": 3.7
     },
     "dias": [
       {
-        "fecha": "2026-12-11",
-        "max": 26.3,
-        "min": 17.3,
-        "lluvia": 95,
-        "codigo": 80
-      },
-      {
         "fecha": "2026-12-12",
-        "max": 26,
-        "min": 15.6,
-        "lluvia": 88,
-        "codigo": 53
+        "max": 25.7,
+        "min": 16.5,
+        "lluvia": 47,
+        "codigo": 51
       },
       {
         "fecha": "2026-12-13",
-        "max": 26.9,
-        "min": 17.3,
-        "lluvia": 61,
-        "codigo": 53
+        "max": 26.6,
+        "min": 17,
+        "lluvia": 55,
+        "codigo": 55
       },
       {
         "fecha": "2026-12-14",
-        "max": 26.5,
-        "min": 17.7,
-        "lluvia": 37,
+        "max": 27,
+        "min": 18,
+        "lluvia": 25,
         "codigo": 51
+      },
+      {
+        "fecha": "2026-12-15",
+        "max": 26.9,
+        "min": 17.8,
+        "lluvia": 76,
+        "codigo": 53
       }
     ]
   },
   "noticias": [
     {
-      "titulo": "Vía Manizales-Murillo: pico y placa para este fin de semana 12 y 13 de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2MtS3RuUGRjMlRFV3g2X3UxMEE0ZElSYWRYanBzSG9idERVY2JlV09ONWstWnBYdXpTenFKd2xoRDdkNTEyX19ISGpBN1V1RVlPeTl3NmpMMTZmc2w4VkhBSzJsYWVzT0w2QlJtUXpXSkdIZS1FTEhNblFRc1VWVm1ha2RVTFM4SHpsOUtTa2dOWGFudDhsbjRKMFdsQjIzWFVZbEJfb1E5eXc?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-11T19:41:55.000Z",
+      "titulo": "Cinco destinos de montaña para visitar en Colombia | Señal Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4ONIBe0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4OA?oc=5",
+      "fuente": "Señal Colombia",
+      "fecha": "2026-12-12T04:08:39.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "En su libro el fotógrafo César Duque busca preservar la memoria de Filandia y contribuir a la recuperación de su turismo",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHpBSDc3MjJZYlZhR2laTEhkNTlTbW8yQzBUWTFyMGppbjQzTE10UkRwbEQ3YTJISzR0RVJVeVZVYUE5dmhieTBHeDN0RElNZUFmR3lBUzNITzRSMDZxUWR3R0gxV2NMYWctN3ZIT2RRbGVfWElkVFF3N0tESUNVZGtId2dUVWxCVmhrWVlSNy12SEdqZmdNRHl2LW4wR2hUb2NIV21LZ3F0UjFtdkE2MjBrR0NCajVGc3JfUWNvaWNsWjNzaHdLMDI0eG83MGRNdjFHSm41M0JyN3BrRzhrRGFsQ194SjduZ3ZaZ2JmZ3RHZw?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-11T15:27:51.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -81,6 +89,22 @@
       "idioma": "es"
     },
     {
+      "titulo": "«Es una vil mentira»: alcalde de Filandia desmiente un desplante del presidente a los alcaldes del Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczI5MkVZNmJpdGR4SzV6b28tN3B3MV9rQUltVXdBMUVyc01CNEtOZ2tFaDlxTHExM3lDaDFScVVzSFpjbV8yWWQxeGEwa2FycElhSzdLY1hCR3A3NVk5V0pKd1VicDBVSVZqMnpTYjJGY1d3OVAzb3kzbTZzSEQ2THdqS0tMNERBa3h6UzVFRHNoY2VCZy1UTnR3WVJvaGJQdWtRWk13UEdrTFIyZEdIYkhWazJ2ckh3Yk1pXzh1RlFra0lIazRncDZhRTJ3UG81Yll3?oc=5",
+      "fuente": "Minuto30",
+      "fecha": "2026-12-09T14:17:05.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Vía Manizales-Murillo: así funcionará el pico y placa este martes, 8 de diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV05CN3lJX3hmdUdBOFdyTFlHT2RQcV94bmVNNkhnTkwzbEYzZzQxQm92bWZzRVhRbXhsUVBWcGNJd0l5cW1nM19QZEIyUFBYZjltb0lNc1pxTzkxV0ZQdU1Pcmh1Z05jMHZvUURrRmx4bEFibUVjX0NRSmk2Mi1acjNaX1dVdXQ1ZjgxVVVidEdLNHg5bklQa1JxeE1SQVF1d2k4amZmaDRqbXM?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-07T21:00:11.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Dos municipios del Eje Cafetero entran a programa nacional para recuperar su atractivo turístico tras el sismo",
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnRQd2RRS2J1WHVRdmZWVDlrWFhWQnVEakpMY3ZfbXdOelA1bHpzbm9JcWhPNG1hakJPVFhCTUhCeGJLX1g3bkNFd1JZUXQ2UFVPV0VKeW1kcmc4cjFJVXBqV0VuQzI5c09vcVZDdklwZUFqb3QwNlJkblVuVDRpZUNTd0xJVWtXZmZMQ0RDanFBN3JIVlFFcFdvcTVnclBHWkR1bDd2SDN0YWNWbVpROElsNVBnUWJJRUVrRFAwTQ?oc=5",
       "fuente": "La Patria",
@@ -105,19 +129,19 @@
       "idioma": "es"
     },
     {
+      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-03T19:23:04.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "Personas con varias propiedades beneficiadas con subsidio de arrendamiento por terremoto en Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb2FrNzM2WlI3cWpib2Z2UjlnaEF6T2djRVpoMGRXbExOSWJrWFFjQm5sWGF6S0Jqc0xNM2JBQlpTczJVSk5IaFFORm1vbXNrYlhwS2NxOENSRFBOaVpiRmxzUmFVWWlWZlBpWWNRcEVEQmFhS09MdFI4NWw1WmlNd0trbnZIMWNERWVRaUhLNzcxc193NUQ0R1VqSnNQdkc5Qk5XY0kyTDhrOGNwU0tybk5pWkREOGxFRFJKM2I2REdzbWhTdndMdjIta9IB3wFBVV95cUxPSkNVenkyempmUU1MUlpycW9vYzBBQl9jZVlTcEY4RWFWVWZTLTlQOGphMVZLTjdzenJvbFhXbF9IbWRQTW1xN1J1d0FBaTFPTGVBUElSa1cwRnQ0bUVOSVg3Qlh4UENSbHpqYXRHZzY3SEUyaXppbEpXYkp2TmE0S3BqaUxlT1ZqM2NoSWRKRkt2b1dBeW9rQy1xa2JXWlNsUFptRG9UQjFqMGVpQnllVnlpRnR1LTFBVGtoREhwaThFc0w5d2hvYVV4T1M0cGRmZE8taWJaTGtzSjV2RktR?oc=5",
       "fuente": "Caracol Radio",
       "fecha": "2026-12-01T20:05:36.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El municipio del Eje Cafetero que enamora con sus termales y bellos paisajes, ideal para los amantes de la naturaleza",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm9EaXJ1VElQSkpVVmZZQVFqR3RpSGN4OC03UmowVlVkaGtFTjVLMHQzWnAzUC1Cal9JVTg2dEJSenU0WF85YXVFOHE3XzVrSWl3eVZ1SnRlRlBRdjBxa19qRnZGQV83aXRRLV80dWhXX2FwVjl3UGRaMlBWamltU3dEczRNOHQ5cms0WXZPaUJ5Y2lsQzlqMmctS3cwLS00UWo4VDA0bGVxeUlDZm9yWlhhOVVHcWxVRllIcUFtOFFjR1YwMlVRbTRSUzJNYVZfMDNIV0RfUFptN3JUMDJ5eFU5UzcwVWVaX3ZxMFFqR3BFWHdIS01Z?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-11-30T23:56:12.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -201,35 +225,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "10 destinos para disfrutar del Día de las Velitas en Colombia y encender la esperanza - Recomendaciones",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN2NIZ2FlVHhWaDJ5UDBZZkhOTWVXdUozSHRnSEZGZUJ1T2lqM09jaEIydWEzYjczeEhxTWtrYTF3SUdEZS1icFYyRFV2SG5IN1hYWDdFVnY3b292ODJyeWtsZE1hTk80eUFpT3VOellBMlR1ZHlKZ3RkenVSRTRZb3k4ZG1QVUN3eVdlQzY2TnVfVEhtVjI2OEsyU0w3a0VvSVNIR1EtNnRkQkdOMjk2Q0Y5U3RNRmJEb0h0UkRTLWVTX00tSXBSNThBZkV5WXYyMTJj?oc=5",
-      "fuente": "Viaja por Colombia",
-      "fecha": "2026-11-20T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "Cali recibió por primera vez a la Junta Directiva Nacional de Anato y fortalece alianza turística con el Eje Cafetero",
       "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQR0FDbXRpc2lmZURTUkpLc2lNVVB0cGRhTmtJRU9QRVFmcWl6cnZ6N3FZTG0zeHpvaDBpU09BWlZ1c2p1ZWJtN2VnZGFBdjBZSFFsemwwMm1pcVdPeHRYaDZkbkFfUjZmcFkwREFmS095bEFnclNrZmEtWFQ1SkItLVlaUUowcS1OT1hDYXUzaFFLZFZzRGxLNWdvQmdCZGJ5Ym1IQXAyQlRIZ00zMXNqV0lIU1FkY1M3Vk94YVRDQ3FYZU41TVY2S2x4UmZrRUlJdGtGTklQSXRjNUpqUDJ6TjRYZDJnU1dmc3FWVS1PNWJlbW1TVXV2a19oWWJkSnh3a2FN?oc=5",
       "fuente": "Alcaldía de Santiago de Cali",
       "fecha": "2026-11-19T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Instalan sensores inteligentes en fincas de Filandia para mejorar productividad",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3Qzc251SkNYRC1UcGV6bUgwbjFPbEktaXBleFVQa0dkejc1Sm9qbmYzeEhPWnZNcmM2RUxNcktBTTltbHB6bTF3cHZQM0o4VGlUVzB6U3E0R1JQU2pCSkotV0xBdkdYSnFGZDJZSTcyT0lzWm1uc1pTVEFCZnotQUxjaVBBdDY2cDZfMjNiRm0yQVpZcE9xUG9qVVc5VlpwZXY0Z2NmbDU5Y0NQYTgyUXpvSkc0U3dmN2c?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Sensores inteligentes llegan a cultivos de un municipio del Eje Cafetero para mejorar la producción",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONk9xbTh4Z1FlUXBpdTIyNVp2NWJxeXIyNUZ6ZlZCRjVwclRLYnNYLVE2VXhFbFlydFY3bHVIV2NnNXotY1VJbjVXSmxpcWNkUC02R0VweVllUm1VczlwUlNNb1Z4MlpLS25KQ1I4Zm9yS05FR09TZW1MaW1xajJTV2E2dWYyOENHMUlQaTREdVg3c0FlSDVCS09pZGhHcHRyUjhBS2hJcXFKcjlSREg1OGlYc2ZhOVJibDlGNzdMZ2NUUQ?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     }
   ]
