@@ -1,51 +1,67 @@
 {
-  "actualizado": "2026-12-13T13:14:55-05:00",
+  "actualizado": "2026-12-14T03:08:41-05:00",
   "clima": {
     "ahora": {
-      "temp": 27.1,
-      "humedad": 49,
-      "lluvia": 0.05,
-      "codigo": 51,
-      "viento": 6.8
+      "temp": 17.5,
+      "humedad": 82,
+      "lluvia": 0,
+      "codigo": 1,
+      "viento": 1.8
     },
     "dias": [
       {
-        "fecha": "2026-12-13",
-        "max": 27.3,
-        "min": 17.3,
-        "lluvia": 31,
-        "codigo": 51
-      },
-      {
         "fecha": "2026-12-14",
-        "max": 27.7,
-        "min": 17.4,
+        "max": 28.4,
+        "min": 16.6,
         "lluvia": 6,
         "codigo": 51
       },
       {
         "fecha": "2026-12-15",
-        "max": 27.2,
-        "min": 18,
-        "lluvia": 57,
-        "codigo": 51
+        "max": 27.8,
+        "min": 17.3,
+        "lluvia": 45,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-16",
-        "max": 26,
-        "min": 17.6,
-        "lluvia": 86,
-        "codigo": 80
+        "max": 26.9,
+        "min": 17.2,
+        "lluvia": 61,
+        "codigo": 55
+      },
+      {
+        "fecha": "2026-12-17",
+        "max": 25.3,
+        "min": 17.2,
+        "lluvia": 79,
+        "codigo": 53
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "#LoMásLeído\nEl Servicio Geológico identificó ocho municipios del Quindío que podrían verse afectados por ceniza y material piroclástico ante una eventual erupción del volcán🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOTZGYWdyNTRpSHllS09JYktPbjZFQVNNdVBiWlhtQzVVNm1DWDVZb0M2Q2hJSnNIWkhKNlBycGx2c2FmaFdDanMtbDlORi04dkZBSTluZGlydmUxaGFxSnhkYVZiWEtrb0MzSGpBWE9ZUmZZcHRQOUtia0Jmbmx5X2ZtRENDYjZQVlJ4M2ZOWmdUYkxrQV96d25MZlJJN2QyNGMyak9fVGduU0tVTVNrcmE2eEdLVlF3eVI2VTNBSkJBS3AwMDRtb1k3N3ZUcWgyeVZkVmMtZEFNVFNiY25sX05XUjlpU0tZTnh2UUdheXozaktrUWRENnVxNDF4ckhva3kw?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-13T01:31:17.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
     {
       "titulo": "Identifican pareja de cóndores andinos durante monitoreo ambiental en Villamaría",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk9aOXRxWlI2SFFNbFNiX3p3Z2U5aHhhc3NIUUkwQ1RzN0pwbklMMmxQNk5ZOUxQZmFWaVZuWG5mRUJDLThIdUJWMjBxTUtOX2k3a1lmX2t0bjA4UzNJU0lxQ2N1aTZEZjN5OVlBVXBCa19uUjhERVdWRV9XTFdMTTFheDZuYld2MTR0N3ZYSkhvYnQzVDAtdWd5ZkpqWWxZMGdtQkJTbldKSWhuM01mNQ?oc=5",
       "fuente": "BC Noticias Manizales",
       "fecha": "2026-12-12T16:55:41.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "La SAE destaca el uso de activos incautados para beneficio de las comunidades",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc1FhRVZGanExVVcyUXpEajAyM2tibnJNXzVwb2ZrZEt4SVFuZEg2RXBDZkozU2xEYnR2X2JEVF95NUY5bnF6MXFybW9NZnd5TmRvVFk1RWV2ZVpCeHlYTG1sSDhVT1EzRjNlY1JVME00R0NhaXhNQ2dSZnZMVDVqa2FoaksyY3E5UkNkTmhpNFpJM29zX29pQkRmVVhJaDdBYm05WmNEWGpCamtXYkVvWGhuU3BESk5ld2ZHRzBCYnNqNHlhZXlRV2JHLXQ?oc=5",
+      "fuente": "hoy diario del magdalena",
+      "fecha": "2026-12-12T14:47:00.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -65,11 +81,27 @@
       "idioma": "es"
     },
     {
+      "titulo": "En su libro el fotógrafo César Duque busca preservar la memoria de Filandia y contribuir a la recuperación de su turismo",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHpBSDc3MjJZYlZhR2laTEhkNTlTbW8yQzBUWTFyMGppbjQzTE10UkRwbEQ3YTJISzR0RVJVeVZVYUE5dmhieTBHeDN0RElNZUFmR3lBUzNITzRSMDZxUWR3R0gxV2NMYWctN3ZIT2RRbGVfWElkVFF3N0tESUNVZGtId2dUVWxCVmhrWVlSNy12SEdqZmdNRHl2LW4wR2hUb2NIV21LZ3F0UjFtdkE2MjBrR0NCajVGc3JfUWNvaWNsWjNzaHdLMDI0eG83MGRNdjFHSm41M0JyN3BrRzhrRGFsQ194SjduZ3ZaZ2JmZ3RHZw?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-11T03:31:35.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
       "titulo": "\"Me niego a creer que solamente seamos toros y caballos\": la idea de Tatán Mejía para la Feria de Manizales",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanJYYzhmTkJvSG0yWjNlNGhXNHdYSTdEc19SdHB3dHlYLXY4MkFTS21hTlR4SExNSzI2V0piaGVHUGVCc3pnMWt2MDB4b3VVZ0xHRWlteVhvTl9nX2E5c3FBZGF3UFh6RlJFRC1McVhNNTY0ZVhueG43dzQwNl84LU5FN0ZkdG1SbGdESFB5VnVYc2puemZVeVRCRmR0dm1lRjRobldaeGlKQmFMQUVWN3pyWFdEZVRnN2I3ZVNfY2prdw?oc=5",
       "fuente": "La Patria",
       "fecha": "2026-12-10T15:30:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Cuerpo Oficial de Bomberos de Manizales se capacitó en rescate de alta montaña: “Una formación exigente, en condiciones reales”",
+      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVXViRWZYdERqNVN4Rkp1NkFsSFpUbmdpenU5Y0xoZDVLbUVJcVV6cjlEaG83dkxJN1JuXzQ2cllJUFd6blNpbTRwaloycWFBQmF6cURMdDUwV0VIdS1CUmdLVjlJZEhJQ0hwTWRxeGVvQUdfa2RyeHFWV2ViWHJXQWVyN0lZMEN3UzhSQUdFMVo2U1dfWk9MRkRiQXRBLXk1Wk1zVzdvaXFOVC1PcHFCTUJsWjdwVGFpQVNVTy1qYkNtWmI4Vzc4cUdKY2pRWnF6MFNEOGdrT3NVRUFRbVlqZ1VFS1Z1RGZTMTJVNHFMaXhRSzg2RXVRVFhqX1c2SnV60gGbAkFVX3lxTE4zSEJQTl9SWjhkZ3MxNTRWS2FManV0VkQ0V2VQYjVpVlRlVUdZV01UeXNaQmxTOVk2TloyYi0wd2ZJUGR3UkxCVUk5Q25FLXAzZHctQ3pnNWdMSGxxTDBDQ1BBYmZ2bjIxRzBIWllYTDlBWlRiVjBsMXdDZDRJVE5vbjZqVklWV19PMkl4emc4el8zLU4xR0RseFZ6WFhFbzBjd3NwMk85NlRNRk5iSzd3dEFmS3RudWt6ZjI2WVRJWWNKUmZ2TnM2eUVtUmVqQzczblE1bXJ2RGVKbVlDdWprZEpPVFNDellCUWZ2VGN0YXdzUFJZVkFlNjlnQnUzRnBzWExFejBpR0l6SmJTNWFJcTZUbFlvcVNoYzQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-10T02:53:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -97,22 +129,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Alcaldes del Eje Cafetero cuestionan entrega de subsidios de arriendo a propietarios con capacidad económica",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbDBkY1BoZUxfLVFSTnRwc0Y3NzZybWpOYzBodUw4WUNUTTZFZi1zLXlLVG43TmYxTjRkTkFhYUVzU3N0YlBuTkxJM3R2ekVrckI5LVR5X1hvakpvOFdJUVFWRXdVcXRhbVdkWmR1ODAwdzVwT2pIcHc0UVVCamo3Z0x5VDUzd0oxaDg2QjZYclA2M0hvd0dvQ1A4VHRrVF8xSlVaTFlEYktVbEo0RHRpZUYtQV9lRzRCQ3FOY0N4QkJ5QQ?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-04T19:30:57.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
-      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
-      "fuente": "RED+ Noticias",
-      "fecha": "2026-12-03T19:23:04.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "Personas con varias propiedades beneficiadas con subsidio de arrendamiento por terremoto en Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb2FrNzM2WlI3cWpib2Z2UjlnaEF6T2djRVpoMGRXbExOSWJrWFFjQm5sWGF6S0Jqc0xNM2JBQlpTczJVSk5IaFFORm1vbXNrYlhwS2NxOENSRFBOaVpiRmxzUmFVWWlWZlBpWWNRcEVEQmFhS09MdFI4NWw1WmlNd0trbnZIMWNERWVRaUhLNzcxc193NUQ0R1VqSnNQdkc5Qk5XY0kyTDhrOGNwU0tybk5pWkREOGxFRFJKM2I2REdzbWhTdndMdjIta9IB3wFBVV95cUxPSkNVenkyempmUU1MUlpycW9vYzBBQl9jZVlTcEY4RWFWVWZTLTlQOGphMVZLTjdzenJvbFhXbF9IbWRQTW1xN1J1d0FBaTFPTGVBUElSa1cwRnQ0bUVOSVg3Qlh4UENSbHpqYXRHZzY3SEUyaXppbEpXYkp2TmE0S3BqaUxlT1ZqM2NoSWRKRkt2b1dBeW9rQy1xa2JXWlNsUFptRG9UQjFqMGVpQnllVnlpRnR1LTFBVGtoREhwaThFc0w5d2hvYVV4T1M0cGRmZE8taWJaTGtzSjV2RktR?oc=5",
       "fuente": "Caracol Radio",
@@ -121,11 +137,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Martes 1 de diciembre, las noticias más importantes de Armenia y Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2FxSXljOWZWS2g1TnpUdTlyX3FrSmdOd1MxeWhHS3dOLTUycjVueFpEWkJ0ZVplNUMyRTN5aHE2d2h3czVibXVteVQ4VG1OR3hRMHBLLUtNY2JGcU1Od1ZwVWdNb0w2TVNUa3FIc0pQQXdoSUhWSWFSNERkX193X0w2Qkh3SDFLMmNDRThubzV5dHphMUJZbjNCTEdoem16a0lCQ1J2bjl4Z9IBvgFBVV95cUxQa3hDZ0JjMnVrX2lQNmlyMkFET09xNkktZWU0b3lUWTdOVllqM0dreEFkZTRwSVFlOWRUQUhNZ3F5aWZ1SXRNRnBSdGdnbUxIdFpsUk1Wd3l3VG1UeVFqRFZpVS1vd0x1VDBvYmQtUHQ3WWtmOXRtVS12V3ZoWnVmenNKSWtJSHlGTXBIU3EwZDFOdVl5RXpNX3hsaFhydDdPTmVJb3hpMmlWaVpDSnpVU2oxdC0zQmxpRDZxOEVn?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-01T11:39:09.000Z",
-      "tema": "Filandia Quindío",
+      "titulo": "El municipio del Eje Cafetero que enamora con sus termales y bellos paisajes, ideal para los amantes de la naturaleza",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm9EaXJ1VElQSkpVVmZZQVFqR3RpSGN4OC03UmowVlVkaGtFTjVLMHQzWnAzUC1Cal9JVTg2dEJSenU0WF85YXVFOHE3XzVrSWl3eVZ1SnRlRlBRdjBxa19qRnZGQV83aXRRLV80dWhXX2FwVjl3UGRaMlBWamltU3dEczRNOHQ5cms0WXZPaUJ5Y2lsQzlqMmctS3cwLS00UWo4VDA0bGVxeUlDZm9yWlhhOVVHcWxVRllIcUFtOFFjR1YwMlVRbTRSUzJNYVZfMDNIV0RfUFptN3JUMDJ5eFU5UzcwVWVaX3ZxMFFqR3BFWHdIS01Z?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-30T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -214,22 +230,6 @@
       "fuente": "La FM",
       "fecha": "2026-11-23T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Cali recibió por primera vez a la Junta Directiva Nacional de Anato y fortalece alianza turística con el Eje Cafetero",
-      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQR0FDbXRpc2lmZURTUkpLc2lNVVB0cGRhTmtJRU9QRVFmcWl6cnZ6N3FZTG0zeHpvaDBpU09BWlZ1c2p1ZWJtN2VnZGFBdjBZSFFsemwwMm1pcVdPeHRYaDZkbkFfUjZmcFkwREFmS095bEFnclNrZmEtWFQ1SkItLVlaUUowcS1OT1hDYXUzaFFLZFZzRGxLNWdvQmdCZGJ5Ym1IQXAyQlRIZ00zMXNqV0lIU1FkY1M3Vk94YVRDQ3FYZU41TVY2S2x4UmZrRUlJdGtGTklQSXRjNUpqUDJ6TjRYZDJnU1dmc3FWVS1PNWJlbW1TVXV2a19oWWJkSnh3a2FN?oc=5",
-      "fuente": "Alcaldía de Santiago de Cali",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Instalan sensores inteligentes en fincas de Filandia para mejorar productividad",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3Qzc251SkNYRC1UcGV6bUgwbjFPbEktaXBleFVQa0dkejc1Sm9qbmYzeEhPWnZNcmM2RUxNcktBTTltbHB6bTF3cHZQM0o4VGlUVzB6U3E0R1JQU2pCSkotV0xBdkdYSnFGZDJZSTcyT0lzWm1uc1pTVEFCZnotQUxjaVBBdDY2cDZfMjNiRm0yQVpZcE9xUG9qVVc5VlpwZXY0Z2NmbDU5Y0NQYTgyUXpvSkc0U3dmN2c?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     }
   ]
