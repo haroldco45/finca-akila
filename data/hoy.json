@@ -1,51 +1,67 @@
 {
-  "actualizado": "2026-12-14T03:08:41-05:00",
+  "actualizado": "2026-12-15T00:30:08-05:00",
   "clima": {
     "ahora": {
-      "temp": 17.5,
-      "humedad": 82,
+      "temp": 19.2,
+      "humedad": 81,
       "lluvia": 0,
       "codigo": 1,
-      "viento": 1.8
+      "viento": 1.7
     },
     "dias": [
       {
-        "fecha": "2026-12-14",
-        "max": 28.4,
-        "min": 16.6,
-        "lluvia": 6,
+        "fecha": "2026-12-15",
+        "max": 28,
+        "min": 17,
+        "lluvia": 8,
         "codigo": 51
       },
       {
-        "fecha": "2026-12-15",
-        "max": 27.8,
-        "min": 17.3,
+        "fecha": "2026-12-16",
+        "max": 27.4,
+        "min": 17.5,
         "lluvia": 45,
         "codigo": 53
       },
       {
-        "fecha": "2026-12-16",
-        "max": 26.9,
-        "min": 17.2,
-        "lluvia": 61,
-        "codigo": 55
+        "fecha": "2026-12-17",
+        "max": 26.5,
+        "min": 17.7,
+        "lluvia": 79,
+        "codigo": 80
       },
       {
-        "fecha": "2026-12-17",
-        "max": 25.3,
-        "min": 17.2,
-        "lluvia": 79,
+        "fecha": "2026-12-18",
+        "max": 26.2,
+        "min": 17.1,
+        "lluvia": 83,
         "codigo": 53
       }
     ]
   },
   "noticias": [
     {
-      "titulo": "#LoMásLeído\nEl Servicio Geológico identificó ocho municipios del Quindío que podrían verse afectados por ceniza y material piroclástico ante una eventual erupción del volcán🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOTZGYWdyNTRpSHllS09JYktPbjZFQVNNdVBiWlhtQzVVNm1DWDVZb0M2Q2hJSnNIWkhKNlBycGx2c2FmaFdDanMtbDlORi04dkZBSTluZGlydmUxaGFxSnhkYVZiWEtrb0MzSGpBWE9ZUmZZcHRQOUtia0Jmbmx5X2ZtRENDYjZQVlJ4M2ZOWmdUYkxrQV96d25MZlJJN2QyNGMyak9fVGduU0tVTVNrcmE2eEdLVlF3eVI2VTNBSkJBS3AwMDRtb1k3N3ZUcWgyeVZkVmMtZEFNVFNiY25sX05XUjlpU0tZTnh2UUdheXozaktrUWRENnVxNDF4ckhva3kw?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-13T01:31:17.000Z",
-      "tema": "Filandia Quindío",
+      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
+      "fuente": "Risaraldahoy.com",
+      "fecha": "2026-12-15T02:38:36.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Tatán Mejía se despachó en contra de corridas de toros y cabalgata en Manizales",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZTVEZTM4TXBwNlhOQV9IX3hkOXBOTEVTLW1TaFNJSmxDdmkyNy1TdHpYb0NiNTh5eUpaaHJBOUxQMWNINlZacjF3YVktUEE0MzFFSTJ0UTVWTEpQa1FHLUpWc2lpakFxb2EwcFo5YWN1SUJYYnJYWFJVUkpVbEI1MG82d2J1TUxGM3h3ZElxTjlvcklqbWVDMlJ3cVYzUmhCRWtOcVcwUTFrZEJFQUFZUXA4VnBnU0k4ek5BUWQ0OGZzMEJ10gHKAUFVX3lxTE1Kb0JYWS1yM2ZxSWxfQ0U5TjNyNy12dkZyY1p6YnFlRkc0VUU0U0pKWGJqX2hMeEVIckRlS1I1dENYUENiOVNhZFNiQlZpWkxoeER6TUVJeWRoS0hLcENrc2NmU3FidzIyOUNWU0JoTUNXazY5ZTBGM0wtNGc2TERZQ2pFbFc0Q0hEUGNkcVJPVlB3elhOTVdBcU9DczJPMUhMLU1GN21EdFVSZTJTX05WOXMydWpoNFRtMkZpNG8tZmFWTy01ZW5jMkE?oc=5",
+      "fuente": "Besame.fm",
+      "fecha": "2026-12-15T00:51:17.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El municipio del Eje Cafetero que es ideal para los amantes de los lugares poco explorados, un destino con tradición",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEJIZ3V2akVBN1Y0TmhBeHlvVUpfcWR6dkN6ZFlUWTRYSnc1RC1pZEFKZldadHNBdXZJYVZtaUpzSFYxcWE1bGd6X0Y4MzhUOVR2eThKVExfb3JZYjBNMTdVOVk3dHd4dVBQLXQzZ2dINmtMdnotMFpvTEN6NWMxbkRycWk5NWZfelNuVUFGWVZxMzlNOU1WME1nNS1BRlRqb2xsV2VhaG1tYVFacTJVUW83dUJnaEVsbjBMNUUzdXJnRHZUSWZOdEI4NjN0dnFLYnhfZzdwU3FSWS00Ul9XS05FbGtDbktQMGMxVnFxR3M0U0lFLXc?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-14T23:27:45.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -97,22 +113,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "El Cuerpo Oficial de Bomberos de Manizales se capacitó en rescate de alta montaña: “Una formación exigente, en condiciones reales”",
-      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVXViRWZYdERqNVN4Rkp1NkFsSFpUbmdpenU5Y0xoZDVLbUVJcVV6cjlEaG83dkxJN1JuXzQ2cllJUFd6blNpbTRwaloycWFBQmF6cURMdDUwV0VIdS1CUmdLVjlJZEhJQ0hwTWRxeGVvQUdfa2RyeHFWV2ViWHJXQWVyN0lZMEN3UzhSQUdFMVo2U1dfWk9MRkRiQXRBLXk1Wk1zVzdvaXFOVC1PcHFCTUJsWjdwVGFpQVNVTy1qYkNtWmI4Vzc4cUdKY2pRWnF6MFNEOGdrT3NVRUFRbVlqZ1VFS1Z1RGZTMTJVNHFMaXhRSzg2RXVRVFhqX1c2SnV60gGbAkFVX3lxTE4zSEJQTl9SWjhkZ3MxNTRWS2FManV0VkQ0V2VQYjVpVlRlVUdZV01UeXNaQmxTOVk2TloyYi0wd2ZJUGR3UkxCVUk5Q25FLXAzZHctQ3pnNWdMSGxxTDBDQ1BBYmZ2bjIxRzBIWllYTDlBWlRiVjBsMXdDZDRJVE5vbjZqVklWV19PMkl4emc4el8zLU4xR0RseFZ6WFhFbzBjd3NwMk85NlRNRk5iSzd3dEFmS3RudWt6ZjI2WVRJWWNKUmZ2TnM2eUVtUmVqQzczblE1bXJ2RGVKbVlDdWprZEpPVFNDellCUWZ2VGN0YXdzUFJZVkFlNjlnQnUzRnBzWExFejBpR0l6SmJTNWFJcTZUbFlvcVNoYzQ?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-10T02:53:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Integrantes del Cuerpo Oficial de Bomberos de Manizales se graduaron en rescate de alta montaña y soporte vital básico",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWkhoTXg3QkJiblhUNFJrVF9yazFvWk84N0QwTENQRkQtbGpSV2xnVjB1dWdmdjlTQ2VjbUlvZVE0ZjFCYVF1dnlETmN2WEJlUGt1SlNhUlhCLXZQWk8xMTF3aE5memFoaWdzemtWTDR1ZE9kUWF4RWlIS1dRd2tBUy0xRHBnR2s5LV9aM1VpMjZKMWNnQzI5aThsbWJyTVo1MXBEVXpVVTlleWMzM3VIdXB3emdqRFJLb1ZBT1N4a2hfekZER2lTRkE5aTFQVTRBWVIzcHVYbllUMVd3NWNJYm9WUFdjUUlsdnFvd0RsOWg2REF2eUVn?oc=5",
-      "fuente": "Centro de Información – Alcaldía de Manizales",
-      "fecha": "2026-12-09T16:22:49.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
       "titulo": "Dos municipios del Eje Cafetero entran a programa nacional para recuperar su atractivo turístico tras el sismo",
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnRQd2RRS2J1WHVRdmZWVDlrWFhWQnVEakpMY3ZfbXdOelA1bHpzbm9JcWhPNG1hakJPVFhCTUhCeGJLX1g3bkNFd1JZUXQ2UFVPV0VKeW1kcmc4cjFJVXBqV0VuQzI5c09vcVZDdklwZUFqb3QwNlJkblVuVDRpZUNTd0xJVWtXZmZMQ0RDanFBN3JIVlFFcFdvcTVnclBHWkR1bDd2SDN0YWNWbVpROElsNVBnUWJJRUVrRFAwTQ?oc=5",
       "fuente": "La Patria",
@@ -137,26 +137,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "El municipio del Eje Cafetero que enamora con sus termales y bellos paisajes, ideal para los amantes de la naturaleza",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm9EaXJ1VElQSkpVVmZZQVFqR3RpSGN4OC03UmowVlVkaGtFTjVLMHQzWnAzUC1Cal9JVTg2dEJSenU0WF85YXVFOHE3XzVrSWl3eVZ1SnRlRlBRdjBxa19qRnZGQV83aXRRLV80dWhXX2FwVjl3UGRaMlBWamltU3dEczRNOHQ5cms0WXZPaUJ5Y2lsQzlqMmctS3cwLS00UWo4VDA0bGVxeUlDZm9yWlhhOVVHcWxVRllIcUFtOFFjR1YwMlVRbTRSUzJNYVZfMDNIV0RfUFptN3JUMDJ5eFU5UzcwVWVaX3ZxMFFqR3BFWHdIS01Z?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-11-30T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "Manos que no dejan morir la cestería: este municipio turístico del Eje Cafetero mantiene vivo el oficio",
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTFfZ09yZHBzcEtwT01KRUJNXzJaSHFJM01YSUZtZTZ0cFM1dDJzNDVQbnhkMV9ydWYtRmVzRXRJUFJLcGs0NVZsYkNoV0dNZmE1cWdPV1J4a0RrdGJuYkM2OFk5WnFEZDVtZklwZTAyOUc2RzhDU2xWYjBpNG9yRnEtRGJETkZybUxiUHA4VEVXdDgzOThLY0hLbUhLRlV4VzVWM0Y5Z2NjeHJ4SEhLd3JIbllMTG8?oc=5",
       "fuente": "La Patria",
       "fecha": "2026-11-29T17:15:18.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Argos dona 12 toneladas de cemento a Manizales Comparte para reparar viviendas afectadas por el sismo",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1LY2NZbTJmT013VDBEUFdvZ2JRVjhlc3JoU1BVbEZqQXlmNXlQTkgzTDRmMW9WSmYzbTNkLVRfZUplTUhJV3ZaSTQxZFliVjZkQnA2QlVvNWhZelVlTGJ1c3VndVhhbFZLN1A4ZEdrM2xWaDR6Q3RJUDdva1lIZy1aMzZCNVNEbDFzc3VYRWRKeU44Ung3MG5ya3BrSVJ1ajl2SkZsMHNrTG1ud1E5MjBVT0FmcTZvSjR1QVlmWFFLWWdzSTNxUVZHemk?oc=5",
-      "fuente": "BC Noticias Manizales",
-      "fecha": "2026-11-28T15:52:34.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -229,6 +213,22 @@
       "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTW5lR0dmVlV1NnlYZHFzdXdTNEk4VzJlMmpNSzFBQzNKZkxTRE85M0FNUERyd1I3X0xWNTA0aFRoLTBRTVVQXzUyYnF4N3VHQ0psVVRHR2RndXVXdjA2Sjl1MUhUdk5NSFhjdUFDWVVMVjAta1BURlJCUzdHR0NTZkdva0lDVnZCV3hJd0p0aXMwbnJNeklvSUhn0gGaAUFVX3lxTE9BRENrZWxNRmpvZHRDU3ZQYWJYUk9lenBRYlR6b3owX1N2RzVCaVo1VDR6dC1lU3lDT0lnZVo3UVpld3RQRHNpYnJYQUo2R0lTVHk4VC1ydFIyd05GaEduTkFqOGRwUEM3UEstLWlYR0R0UUhfblgya0huRndFeHBNcWwxd2JCSjFsM0Z4Q2dCYXJVSW5IOWoteEE?oc=5",
       "fuente": "La FM",
       "fecha": "2026-11-23T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Día Nacional de la Orquídea: 15 tipos registrados por los guardaparques en la Sierra Nevada de Santa Marta",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWMtakVXWkN3Vjh2bURDZThiQWpmd091cjhBQUp6dHBJQVFYanc2LUpIQXlFWFFHQno3ME5jSUxWZWd2eXMxQVBMbDMwYXZaMWV0dHZ1azNQeEgyREd2OHVORS1odzZiVmdkUXd2Q1Z1ZnJjT1dOVGVTZEVRWWtDbjdHcXdyWDJLQzl0Q0ZJdmNUQWFiSzFjTWxSbFJkR2FYYmZzLWwxUWtoWjF5VkxQaUJra2tjbmg5OFF0RmRB?oc=5",
+      "fuente": "Parques Nacionales Naturales de Colombia",
+      "fecha": "2026-11-22T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "La restricción aplica de 5:00 a.m. a 4:00 p.m. vía Manizales-Murillo: así funcionará el pico y placa ambiental. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVlVpbUs2X1JjWEdVcHVka3ZfdGVmclZTT2R3S0FTM0laSHhTYzNFT2M4SUYySnFZc19TZU96STJ6Mno5aTNya0pfNTJXbDZaNVQ5VEwzRzdHd0h3M3NmdzFFX09QTklRUV95N3VTb01pVkR2U2F0WEJOVjhYc2hEMjlQekR5UW9HbjVuOWt2Z21RaE5mRXB5dDRpOGF3TDdTOUNqS1BPT1dMTTJOaHpyWnlOWjVsekxGM1pERnplZHdSOTBrYTFNakctemExTjNBQ1oyRlJZZnpRUmhSMHYwaENSdWRZV0VRVjZhVGNtczVPOTRKN0tFaU1DYmo?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-11-21T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     }
