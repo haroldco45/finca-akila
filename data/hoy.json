@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-15T20:29:10-05:00",
+  "actualizado": "2026-12-16T07:50:38-05:00",
   "clima": {
     "ahora": {
-      "temp": 22.1,
-      "humedad": 72,
+      "temp": 21.2,
+      "humedad": 76,
       "lluvia": 0,
-      "codigo": 0,
-      "viento": 0.8
+      "codigo": 3,
+      "viento": 4.9
     },
     "dias": [
       {
-        "fecha": "2026-12-15",
-        "max": 28.3,
-        "min": 17,
-        "lluvia": 8,
-        "codigo": 51
-      },
-      {
         "fecha": "2026-12-16",
-        "max": 28.4,
-        "min": 17.5,
-        "lluvia": 45,
-        "codigo": 51
+        "max": 28.7,
+        "min": 17.4,
+        "lluvia": 26,
+        "codigo": 55
       },
       {
         "fecha": "2026-12-17",
-        "max": 27.2,
-        "min": 18,
-        "lluvia": 63,
+        "max": 28,
+        "min": 17.5,
+        "lluvia": 79,
         "codigo": 53
       },
       {
         "fecha": "2026-12-18",
-        "max": 26.9,
-        "min": 17.4,
-        "lluvia": 85,
+        "max": 26.1,
+        "min": 15.8,
+        "lluvia": 89,
+        "codigo": 80
+      },
+      {
+        "fecha": "2026-12-19",
+        "max": 26.4,
+        "min": 16.3,
+        "lluvia": 86,
         "codigo": 80
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONHhiZTZSbWdvYzFzSUh5eXRTZ1VxeElzX3AzTUhnTkNTOWZuZ1M1czM4MV9SRm1BdUVma1ZibVpHZjN5V0VIVGxIeHlKVXRtY3JoWmZWZzF0VlllMzYyZkMxckVGZC1BX1ZBYVVuSUZIZ0IwVmUybVM0ZERIeF9QMG54VGFvNzVZaWV6Y1FCSTBUVS1tT3pjUXVPVWQzdHlJUkJDZ1BYYW53R1FIdHBOSXdEWEE?oc=5",
+      "fuente": "El Expreso",
+      "fecha": "2026-12-16T02:34:56.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "El reto del Eje Cafetero para atraer turistas en esta temporada de Navidad tras el terremoto de 7,4",
       "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnBMem5Nb0VvcHJkSDM0bzhTWFo4RFNhODY5dmZRNVN5ZE9Rak43bU1qMkVWS0lUVHl0MHgyX2FMQ09QS2RzWVFFY2RFVWgtVWI4QzkzRUxTT3hBZFZHOHlGLUhHdlgzR2l0WXIwUmtqMlFjS05CSC10SEF2VlprdTBRT2s5OVIyLWc1S2ZJMFhDSkZpNjExN3k5WXM5d2c2aWhrY053NzdoTTVYVTU2T0FldDZfeFlSWUJEYnA1ak5xWnlQVW56Q2JSV0xhV3hEcG5nWkVZd0xxMnJQQnRWLXlVUmkwb2NVRFHSAe8BQVVfeXFMUEdpTURzSGlMZFEwTFhWU29iTmthTlhnNGdRWlVFZ0VLX0czZVNjOEM5M3JuaVZ3QjRpR29RWFI4djFHQVp1bkZzRW1WV2ZvRkxSWldCM29ncXJBSUdYX3RhTU9uUzQ2TXBSa2dhdTU5MURUeDktb20xcEUxVzFndC1pdHdlZlk4cms4a25fMWowSmxENXF6UlJJa0FYVnNXYy1rbjhaNmFMY3RNSTRJSWoxWC0zTGVuYWRReG0xYkdHWGFPZEpRaVF3VFI1Q05vcmw5YWRIc0p4SG9IcXZONS00NHVlR3pKaTFXbktUZ2c?oc=5",
@@ -54,14 +62,6 @@
       "fuente": "Revista Diners Colombia",
       "fecha": "2026-12-15T19:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
-      "fuente": "Risaraldahoy.com",
-      "fecha": "2026-12-15T02:38:36.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -105,11 +105,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Martes 1 de diciembre, las noticias más importantes de Armenia y Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2FxSXljOWZWS2g1TnpUdTlyX3FrSmdOd1MxeWhHS3dOLTUycjVueFpEWkJ0ZVplNUMyRTN5aHE2d2h3czVibXVteVQ4VG1OR3hRMHBLLUtNY2JGcU1Od1ZwVWdNb0w2TVNUa3FIc0pQQXdoSUhWSWFSNERkX193X0w2Qkh3SDFLMmNDRThubzV5dHphMUJZbjNCTEdoem16a0lCQ1J2bjl4Z9IBvgFBVV95cUxQa3hDZ0JjMnVrX2lQNmlyMkFET09xNkktZWU0b3lUWTdOVllqM0dreEFkZTRwSVFlOWRUQUhNZ3F5aWZ1SXRNRnBSdGdnbUxIdFpsUk1Wd3l3VG1UeVFqRFZpVS1vd0x1VDBvYmQtUHQ3WWtmOXRtVS12V3ZoWnVmenNKSWtJSHlGTXBIU3EwZDFOdVl5RXpNX3hsaFhydDdPTmVJb3hpMmlWaVpDSnpVU2oxdC0zQmxpRDZxOEVn?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-01T11:39:09.000Z",
-      "tema": "Filandia Quindío",
+      "titulo": "Dosquebradas tendrá cierres viales por desfiles, cabalgatas y actividades navideñas en los primeros 12 días de diciembre. Conozca las vías alternas. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVEplaW5SWmZENlp4M09uVjZYY0VqaWVRTnV4ZWF2V2I2d242eDk1SExONXZJdTVuRTZteVFpVzYzbjFUMlJONkNsU1J3Mmh3LThEMFpLWENVbm85UnUxYmZBYS0yN0dGSTNxRW9NRzJ1LWlYTTkxMzUxdDFlM1E2WWRKcWpVUEtzWXFEdldFRzJaeXZyRE02TnVraTJ5bTVxQ0FxSENqUHJmWHFOaEI4NWhQdW9oNzlrZE10cWVDMkh6TE16THNCMk9Dc0dCNGxOOV9FcXBCd2FEbE5ZdUtGLXp0bThyMHdvMEs3NUNiMA?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-02T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -156,7 +156,7 @@
       "titulo": "El Hospital Mental de Filandia se consolida como centro de referencia en salud mental y atención post-sismo del Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdWRnZG1rNGtmTnl6b1hkRlRwMmwyRVBpQUhFSlBqMG1iN19XQThFUnR2TU0yVm9aMXpJUVNWa0NncndRZFJ0UEZUWjZGcnRYMGJZdHU0NjlVNHBNQTlydWtNRlREcWNRMUNKdW5TWEp5WE1fYWdKTVd4OXdmblh6N0kwOWZhZmRyQ2REdm1oUHc0UTRQaTRoVndRNEdkOUxkdm5SMTJOUVZpZmI4clUwMXVJR05LdGpmbXR3UFNlTWlRSjIwUEpPOFdXMUl2Q0ZhOHNyZVhQUjZGcmhIaVVkQWFYLW1LYzQyc3prcTlDWQ?oc=5",
       "fuente": "Crónica del Quindio",
-      "fecha": "2026-11-26T05:02:46.000Z",
+      "fecha": "2026-11-26T08:00:00.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
