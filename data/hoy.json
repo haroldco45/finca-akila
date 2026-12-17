@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-17T03:43:49-05:00",
+  "actualizado": "2026-12-17T10:38:56-05:00",
   "clima": {
     "ahora": {
-      "temp": 19,
-      "humedad": 88,
+      "temp": 25.2,
+      "humedad": 59,
       "lluvia": 0,
-      "codigo": 3,
-      "viento": 0.4
+      "codigo": 1,
+      "viento": 8.2
     },
     "dias": [
       {
         "fecha": "2026-12-17",
-        "max": 28.4,
-        "min": 18.1,
-        "lluvia": 52,
+        "max": 28.9,
+        "min": 17.2,
+        "lluvia": 43,
         "codigo": 53
       },
       {
         "fecha": "2026-12-18",
-        "max": 26.3,
-        "min": 17,
-        "lluvia": 94,
-        "codigo": 53
+        "max": 27.2,
+        "min": 16.8,
+        "lluvia": 90,
+        "codigo": 80
       },
       {
         "fecha": "2026-12-19",
-        "max": 25.7,
-        "min": 16.6,
-        "lluvia": 92,
-        "codigo": 81
+        "max": 26.5,
+        "min": 17,
+        "lluvia": 100,
+        "codigo": 80
       },
       {
         "fecha": "2026-12-20",
-        "max": 26.2,
-        "min": 16.8,
-        "lluvia": 75,
-        "codigo": 51
+        "max": 26.6,
+        "min": 17,
+        "lluvia": 73,
+        "codigo": 53
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Pausan obras en accesos a Buenavista y Filandia",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEdxN2Q4dXlRNUtibkFpQVh4U3pzVjE5YlI4V3pSLUVqM1NmZ05NbWpaQ3pNbEM3WU5Ick8zWFRWQzdlLUE4STRwU25zVURwNXgtdUdIeXlKV0draUxRTkpjRkpvVXJxZWFvWklCQnhyaUdRTS0wVXV4MFJ1YTIxc3dRbUNXeTF2aVhraS1B?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-12-17T13:50:44.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
     {
       "titulo": "Parque del Café: diversión y cultura cafetera en el corazón del Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2tnUTlOTmFCOUt5U0JrMlAwVHl0Mk0tbkhONEt3SXZvM3BoYS1RS1hLeWNrU2xYeUdrWHFKUjloZUxfcEhJWkl1aXFZb2Z3Q3ZHVDV4NnVkU1h6a1dyalZseldMc0JjRjBoTmZGYjhNOEtmTEEza1J4eENjTUVpNzNqaWE5YnQzSktNT0V2SFZwc3ZJYWxlMUtkYTdoSWlweVFIN1hPOWVLOEdXZnRhTA?oc=5",
@@ -97,6 +105,22 @@
       "idioma": "es"
     },
     {
+      "titulo": "El municipio del Eje Cafetero que es ideal para los amantes de los lugares poco explorados, un destino con tradición",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEJIZ3V2akVBN1Y0TmhBeHlvVUpfcWR6dkN6ZFlUWTRYSnc1RC1pZEFKZldadHNBdXZJYVZtaUpzSFYxcWE1bGd6X0Y4MzhUOVR2eThKVExfb3JZYjBNMTdVOVk3dHd4dVBQLXQzZ2dINmtMdnotMFpvTEN6NWMxbkRycWk5NWZfelNuVUFGWVZxMzlNOU1WME1nNS1BRlRqb2xsV2VhaG1tYVFacTJVUW83dUJnaEVsbjBMNUUzdXJnRHZUSWZOdEI4NjN0dnFLYnhfZzdwU3FSWS00Ul9XS05FbGtDbktQMGMxVnFxR3M0U0lFLXc?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-14T23:27:45.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Identifican pareja de cóndores andinos durante monitoreo ambiental en Villamaría",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk9aOXRxWlI2SFFNbFNiX3p3Z2U5aHhhc3NIUUkwQ1RzN0pwbklMMmxQNk5ZOUxQZmFWaVZuWG5mRUJDLThIdUJWMjBxTUtOX2k3a1lmX2t0bjA4UzNJU0lxQ2N1aTZEZjN5OVlBVXBCa19uUjhERVdWRV9XTFdMTTFheDZuYld2MTR0N3ZYSkhvYnQzVDAtdWd5ZkpqWWxZMGdtQkJTbldKSWhuM01mNQ?oc=5",
+      "fuente": "BC Noticias Manizales",
+      "fecha": "2026-12-12T16:55:41.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Cinco destinos de montaña para visitar en Colombia | Señal Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4ONIBe0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4OA?oc=5",
       "fuente": "Señal Colombia",
@@ -113,14 +137,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "El pequeño pueblo del Eje Cafetero que enamora por sus bellos paisajes y es ideal para los deportes extremos",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaWUxQ0lwZEpoYVB5ZmdCT3UyRXhxWnE3V2hUdU1WekhlZjN0MExSZ2VwVGRYZEN2alA1Z0NvTWdQU0gxUThDOXo1Q2FUN3dPTms0V29LMF9oeDBjUkJPVGdXN1JaRUtBcEg4RmlFdUxFeF9iU3c2OXRHaXFUV3Y5X1dIYTJfRjFEcXpwd2tFVUhCempvdHlEUUpFT1E3UWdTYWotS0JzVm5OUE1XNFVkNGtEcVFIT0p1TC1yZEhYR0QzT1k2TEZqb3FiSHM2eUI0TENmdk9ldWxkUVlLQVZINjhKR3BXWjBJWEc1dA?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-10T23:41:46.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "\"Me niego a creer que solamente seamos toros y caballos\": la idea de Tatán Mejía para la Feria de Manizales",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanJYYzhmTkJvSG0yWjNlNGhXNHdYSTdEc19SdHB3dHlYLXY4MkFTS21hTlR4SExNSzI2V0piaGVHUGVCc3pnMWt2MDB4b3VVZ0xHRWlteVhvTl9nX2E5c3FBZGF3UFh6RlJFRC1McVhNNTY0ZVhueG43dzQwNl84LU5FN0ZkdG1SbGdESFB5VnVYc2puemZVeVRCRmR0dm1lRjRobldaeGlKQmFMQUVWN3pyWFdEZVRnN2I3ZVNfY2prdw?oc=5",
       "fuente": "La Patria",
@@ -129,18 +145,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Dos municipios del Eje Cafetero entran a programa nacional para recuperar su atractivo turístico tras el sismo",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnRQd2RRS2J1WHVRdmZWVDlrWFhWQnVEakpMY3ZfbXdOelA1bHpzbm9JcWhPNG1hakJPVFhCTUhCeGJLX1g3bkNFd1JZUXQ2UFVPV0VKeW1kcmc4cjFJVXBqV0VuQzI5c09vcVZDdklwZUFqb3QwNlJkblVuVDRpZUNTd0xJVWtXZmZMQ0RDanFBN3JIVlFFcFdvcTVnclBHWkR1bDd2SDN0YWNWbVpROElsNVBnUWJJRUVrRFAwTQ?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-07T19:20:33.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "Eje Cafetero en diciembre: alumbrados artesanales, novenas y tradición para viajar en familia",
       "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRjlfNWl6S2tKLU82TWVLd2YxaXBvWElkTFZTSUVMRXBKZGRYbHBRSGR0c3ZNZmJlT29zT3F0YVNDbEFQNVV1ZjNSOFFTQ2VCYy05WUE3QUloQXFYM1VKOEtPZEoxQ2JvbEpObUtoYVBBa3FQV1RFazZmSWFJLWxtdjUzNW9DdjYwQVhES3U1SmhGcVVYVzNvbUhWWjVYUWZWQ2F4c2VocWxqVEl6ZVJFYVBnRGZUdUZBRVkyM0xsYlRMQzZvaWh5ddIB1gFBVV95cUxQZlU1a3JreG1hQi1Za2tlS2dyenU3SjVrSFlVMDFzdmM3TjlCTzMzUU45LVJnZjJSM3N2VVM5a1lHNll4WE9VQ1Q4ZlV2ZTZVWWMtN0c3QUNSRVJHNm5hT2Y4UFhUYm9QX1h0QWVhRnFXU0lmRmh3Qm1qZUo4Q3g3T2pyajJtOWpSaUxYcUhjSHVoQXZUVHQwalhyZzloSU1zVTJ4b1Z1NDczaEVlMm52dFhveXJjWGVweXBpNllST002MW8tR3FJSWRneGkydnBIM1YxM2NR?oc=5",
       "fuente": "Blu Radio",
-      "fecha": "2026-12-07T15:26:10.000Z",
+      "fecha": "2026-12-07T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
@@ -181,14 +189,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTFfZ09yZHBzcEtwT01KRUJNXzJaSHFJM01YSUZtZTZ0cFM1dDJzNDVQbnhkMV9ydWYtRmVzRXRJUFJLcGs0NVZsYkNoV0dNZmE1cWdPV1J4a0RrdGJuYkM2OFk5WnFEZDVtZklwZTAyOUc2RzhDU2xWYjBpNG9yRnEtRGJETkZybUxiUHA4VEVXdDgzOThLY0hLbUhLRlV4VzVWM0Y5Z2NjeHJ4SEhLd3JIbllMTG8?oc=5",
       "fuente": "La Patria",
       "fecha": "2026-11-29T17:15:18.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Argos dona 12 toneladas de cemento a Manizales Comparte para reparar viviendas afectadas por el sismo",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1LY2NZbTJmT013VDBEUFdvZ2JRVjhlc3JoU1BVbEZqQXlmNXlQTkgzTDRmMW9WSmYzbTNkLVRfZUplTUhJV3ZaSTQxZFliVjZkQnA2QlVvNWhZelVlTGJ1c3VndVhhbFZLN1A4ZEdrM2xWaDR6Q3RJUDdva1lIZy1aMzZCNVNEbDFzc3VYRWRKeU44Ung3MG5ya3BrSVJ1ajl2SkZsMHNrTG1ud1E5MjBVT0FmcTZvSjR1QVlmWFFLWWdzSTNxUVZHemk?oc=5",
-      "fuente": "BC Noticias Manizales",
-      "fecha": "2026-11-28T08:00:00.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
