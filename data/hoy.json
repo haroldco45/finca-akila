@@ -1,45 +1,61 @@
 {
-  "actualizado": "2026-12-16T21:04:35-05:00",
+  "actualizado": "2026-12-17T03:43:49-05:00",
   "clima": {
     "ahora": {
-      "temp": 21.4,
-      "humedad": 76,
-      "lluvia": 0.03,
-      "codigo": 51,
-      "viento": 1.1
+      "temp": 19,
+      "humedad": 88,
+      "lluvia": 0,
+      "codigo": 3,
+      "viento": 0.4
     },
     "dias": [
       {
-        "fecha": "2026-12-16",
-        "max": 28.4,
-        "min": 17.4,
-        "lluvia": 26,
-        "codigo": 51
-      },
-      {
         "fecha": "2026-12-17",
-        "max": 28.2,
-        "min": 18.3,
-        "lluvia": 59,
-        "codigo": 51
+        "max": 28.4,
+        "min": 18.1,
+        "lluvia": 52,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-18",
-        "max": 26.5,
-        "min": 18.1,
-        "lluvia": 97,
+        "max": 26.3,
+        "min": 17,
+        "lluvia": 94,
         "codigo": 53
       },
       {
         "fecha": "2026-12-19",
-        "max": 26.9,
-        "min": 16.3,
-        "lluvia": 94,
-        "codigo": 80
+        "max": 25.7,
+        "min": 16.6,
+        "lluvia": 92,
+        "codigo": 81
+      },
+      {
+        "fecha": "2026-12-20",
+        "max": 26.2,
+        "min": 16.8,
+        "lluvia": 75,
+        "codigo": 51
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Parque del Café: diversión y cultura cafetera en el corazón del Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2tnUTlOTmFCOUt5U0JrMlAwVHl0Mk0tbkhONEt3SXZvM3BoYS1RS1hLeWNrU2xYeUdrWHFKUjloZUxfcEhJWkl1aXFZb2Z3Q3ZHVDV4NnVkU1h6a1dyalZseldMc0JjRjBoTmZGYjhNOEtmTEEza1J4eENjTUVpNzNqaWE5YnQzSktNT0V2SFZwc3ZJYWxlMUtkYTdoSWlweVFIN1hPOWVLOEdXZnRhTA?oc=5",
+      "fuente": "Diario del Sur",
+      "fecha": "2026-12-16T05:36:50.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El terremoto destruyó el Museo del Disco y de la Música en Filandia, Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbmJtWjhsbzlHRkNQdUZXTDdnaHN4Z3lldVlZQ1VtRGZsbnFmVm8wNnZ1SVZTOWR0bjZNVk5zSksyT1hxNlB5TjdJSlNtTW95cm9IYm5VNXdSV01JZjk0T2kzS2lRR29JajhlNHhPMkIwbjQzb0ZZMjlBY0dad3VFYVVJOENtcFdCcVY5Z2t1bV90WHBmblRNRW1ncWRtNEpYcUhEU0VNay1rX1VSOEpSVnh6NHhVUQ?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-16T02:40:51.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
     {
       "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
       "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONHhiZTZSbWdvYzFzSUh5eXRTZ1VxeElzX3AzTUhnTkNTOWZuZ1M1czM4MV9SRm1BdUVma1ZibVpHZjN5V0VIVGxIeHlKVXRtY3JoWmZWZzF0VlllMzYyZkMxckVGZC1BX1ZBYVVuSUZIZ0IwVmUybVM0ZERIeF9QMG54VGFvNzVZaWV6Y1FCSTBUVS1tT3pjUXVPVWQzdHlJUkJDZ1BYYW53R1FIdHBOSXdEWEE?oc=5",
@@ -54,6 +70,14 @@
       "fuente": "El Tiempo",
       "fecha": "2026-12-15T19:27:58.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Embajador de Japón entregó una biblioteca en Filandia",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGQ1S044UEhRdlI1RV8xcU12QWRSek9ENzhsdmw2VXMxU2NkR2FqR083ODZJYXBIZU50UzlvQzd5bFJNdkJEMFlOazJfSjRkcE8yV3Azellma1QxdzB3Z2E1MDhub21YaDd5ckxCdHNtMXlLZFBOY1M4Z05LdjcxU3ZQS3Q2UHVERlQtOWlkbUV6MVl2Q2pFRA?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-15T19:07:04.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -89,11 +113,27 @@
       "idioma": "es"
     },
     {
+      "titulo": "El pequeño pueblo del Eje Cafetero que enamora por sus bellos paisajes y es ideal para los deportes extremos",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaWUxQ0lwZEpoYVB5ZmdCT3UyRXhxWnE3V2hUdU1WekhlZjN0MExSZ2VwVGRYZEN2alA1Z0NvTWdQU0gxUThDOXo1Q2FUN3dPTms0V29LMF9oeDBjUkJPVGdXN1JaRUtBcEg4RmlFdUxFeF9iU3c2OXRHaXFUV3Y5X1dIYTJfRjFEcXpwd2tFVUhCempvdHlEUUpFT1E3UWdTYWotS0JzVm5OUE1XNFVkNGtEcVFIT0p1TC1yZEhYR0QzT1k2TEZqb3FiSHM2eUI0TENmdk9ldWxkUVlLQVZINjhKR3BXWjBJWEc1dA?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-10T23:41:46.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "\"Me niego a creer que solamente seamos toros y caballos\": la idea de Tatán Mejía para la Feria de Manizales",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanJYYzhmTkJvSG0yWjNlNGhXNHdYSTdEc19SdHB3dHlYLXY4MkFTS21hTlR4SExNSzI2V0piaGVHUGVCc3pnMWt2MDB4b3VVZ0xHRWlteVhvTl9nX2E5c3FBZGF3UFh6RlJFRC1McVhNNTY0ZVhueG43dzQwNl84LU5FN0ZkdG1SbGdESFB5VnVYc2puemZVeVRCRmR0dm1lRjRobldaeGlKQmFMQUVWN3pyWFdEZVRnN2I3ZVNfY2prdw?oc=5",
       "fuente": "La Patria",
       "fecha": "2026-12-10T15:30:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Dos municipios del Eje Cafetero entran a programa nacional para recuperar su atractivo turístico tras el sismo",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnRQd2RRS2J1WHVRdmZWVDlrWFhWQnVEakpMY3ZfbXdOelA1bHpzbm9JcWhPNG1hakJPVFhCTUhCeGJLX1g3bkNFd1JZUXQ2UFVPV0VKeW1kcmc4cjFJVXBqV0VuQzI5c09vcVZDdklwZUFqb3QwNlJkblVuVDRpZUNTd0xJVWtXZmZMQ0RDanFBN3JIVlFFcFdvcTVnclBHWkR1bDd2SDN0YWNWbVpROElsNVBnUWJJRUVrRFAwTQ?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-07T19:20:33.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -105,11 +145,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
-      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
-      "fuente": "RED+ Noticias",
-      "fecha": "2026-12-03T19:23:04.000Z",
-      "tema": "turismo Eje Cafetero",
+      "titulo": "Habrá restricciones para jinetes y asistentes en cabalgata de ciudad del Eje Cafetero: conozca cuáles son 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmVuX0FTOGtWOXBzNEgtUndmSEc1NXFpUlNuOV9rY2M5S0gwVzhOMmc2eTNZNWNha3k0WmtaaVpDNHZab2lGU1MtQzExVFh0UFBqVGN4NVZySWYzZE0yaENpQXI2eWE1VWh4X1ZOeDV4NThGZUllWVlnNUk3R2hjTFRMNGdjM1RqVU03OWphcTZSTDVLR0s2MlJnbW1JUlBOV2VKN1poT1FXSTNuY2dQRHVURkJrSmFkN21NWmJ6NkZFczhBSElvQ004V3oycW1XMW5MQzduRGFLVThXWVRneC1JcUpRX2xG?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-03T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -137,18 +177,18 @@
       "idioma": "es"
     },
     {
-      "titulo": "Alcaldes de Filandia y Circasia denuncian subsidio de arrendamiento a ricos propietarios de sus municipios",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLXpxRFJuSi1Rd3RaQ2g3Z1RCWjNvYlFCeVdtZWlicTg2ZkR2QnM4bFVjZXZvaFhTUlN4YnFsUXNlb1dqVEdHdnNlZzN5UFZkSW4zX0M5ZUs0eGpYLWh4MHFJZjNVci15WkZtbDJWeEZMVlZ6aHJ5VnNyaWxpSTNiU0lvRFZDemN4RG5GUFk4aXZNVVhlSjVaZ1NkTmVGWGpJOGNUSEh2eGtfZ1c0WWUwM2pTY1hDTV9ITTNDT0FsdHFqaWhIR05VUktvSzR1NTdwQ3Buc1NaQy05WktQNzdr?oc=5",
-      "fuente": "El Quindiano",
-      "fecha": "2026-12-01T04:52:08.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "Manos que no dejan morir la cestería: este municipio turístico del Eje Cafetero mantiene vivo el oficio",
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTFfZ09yZHBzcEtwT01KRUJNXzJaSHFJM01YSUZtZTZ0cFM1dDJzNDVQbnhkMV9ydWYtRmVzRXRJUFJLcGs0NVZsYkNoV0dNZmE1cWdPV1J4a0RrdGJuYkM2OFk5WnFEZDVtZklwZTAyOUc2RzhDU2xWYjBpNG9yRnEtRGJETkZybUxiUHA4VEVXdDgzOThLY0hLbUhLRlV4VzVWM0Y5Z2NjeHJ4SEhLd3JIbllMTG8?oc=5",
       "fuente": "La Patria",
       "fecha": "2026-11-29T17:15:18.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Argos dona 12 toneladas de cemento a Manizales Comparte para reparar viviendas afectadas por el sismo",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1LY2NZbTJmT013VDBEUFdvZ2JRVjhlc3JoU1BVbEZqQXlmNXlQTkgzTDRmMW9WSmYzbTNkLVRfZUplTUhJV3ZaSTQxZFliVjZkQnA2QlVvNWhZelVlTGJ1c3VndVhhbFZLN1A4ZEdrM2xWaDR6Q3RJUDdva1lIZy1aMzZCNVNEbDFzc3VYRWRKeU44Ung3MG5ya3BrSVJ1ajl2SkZsMHNrTG1ud1E5MjBVT0FmcTZvSjR1QVlmWFFLWWdzSTNxUVZHemk?oc=5",
+      "fuente": "BC Noticias Manizales",
+      "fecha": "2026-11-28T08:00:00.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -177,14 +217,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "0,027 % de ejecución lleva el Fondo Milagro más de tres meses después del terremoto en el Eje Cafetero",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakJvZ2hqaWNFanYtUlIyTDZiV1BrUFBqWTRjTDJMRFdoeC15N2lEZHA2bGpKVGpsR2s2WDEtTXBzMk1mUVZ5TS16OEVfVHMyTHhoS01RTjlWU2NtUHE0U2Y4YUZ4NTY0SFo3dGJxLUxaeGtEdmNQczZ3enk0NWN3b3J0dE1YX1dZM1cwM3l4NDZ2M25USEtB?oc=5",
-      "fuente": "CiudadRegion",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "PNN los Nevados inicia su ultimo cierre temporal del 2026",
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODZIazFFLTFOd2NUcE1JNXlDaFliRTVjTC11eTlZbDkzWjFZQWRWSDRIOS05bC14bDZBTVlwdGVqbWVsOENhbXV1RGt5a29tTXlWNTZCc3BXNHhfLXp1eEdoQ3J5MTNPd2dxZGRUaXFFQXV1ckY1aXJ2UVo2eG95bWNQbmpJTUR1Z01BWWpuY1lGc0RPWjRmWXVTUGFQVnpyWjVlYmxyWmJrNHY2MlFKZXp3dXFYeG8?oc=5",
       "fuente": "Parques Nacionales Naturales de Colombia",
@@ -197,38 +229,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONE9qQm1RaEctZ1dMMDdvSkU5ZVFTOXp5cHF3WFY4LU1FU2R4dFVlaEJCaUZGbTc4Mnd6YjFDWkt3SlhGNU53RFp4UzFEajJCdWRaUFpzdkdjX0JqQWFhVHZESk1PVDdkNnJNZEhQcHJZT2U3MUFvczMzemJkTmY0WHluQUNtOV9zZjVvZERLNkZJU0tQLUJuTjU3cVE4T3FITHJFQ3lWS1Q5aEJpcC1aOW1NbVpISVZN?oc=5",
       "fuente": "Parques Nacionales Naturales de Colombia",
       "fecha": "2026-11-24T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Así se prepara el turismo en el Eje Cafetero para la temporada de fin de año tras terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2c0cEJjU0t5c21UQXdTZWJ5cWljRUE0UGRwbm0tdjVFb3NpbEhHS0JmZDhlUzJXdHpCTFFvRjJhTlRLTTJBd2U0SzNuRC11b0Vrcmx3VzZTM1B4bjFZUXpMcTRRYXBXcURRQjdZZjIzTWk1eGtnbC1KTTFuWDYxUmxIYU1hUGFranB4R3FvUloyRTFTZi1TWFJvR2daMXROV2xGMzR3QURfOU9YZkM5NWFRTWszdkNxYWltNlpZVzFvVzg50gHYAUFVX3lxTE1oMk8wc253TEp0NlFoX2NXbnhVTGlHd3dyamhnVy1iM09DSmpLWk9NdnU4aWRNdTg1Y05HSkMzMjdER04xWnZsbjNaM0JHdVAyczJNbHpBd0NEVU9lSTVZekdzM01xNkJzV241UmQtaUV5azJqS2k0dFRjODE4RFBMY210a3NfUnQ4X1lCZHFLRC0zcFIzYlo1d0VjRXhDcW93SHZ6cFNjUURKMW4zUWJzQURTS2J3blpnb2FhQnYyUFNoZWFUYXZuT0lqNXpHTDRmUW1FeWN2WQ?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-11-23T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Turismo en el Eje Cafetero busca reactivarse para fin de año",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTdLeDV3TVZSS25xYW1ZLXBWX21MZElvOWNtdGhxRmFNSlpEQUJYWklRQXVGa091cGExdGNwUTU2MHJJUG5zUDh0RU9sY1VLR0JYVll0RVFoNjlKN0gzY2V4bmR6ZEw5T1VhcDVrUFRndmRDY2hmYnJtUVk1cG1DcUtHbk9JampmN3kyVTI0X1dZXzZTNWNhaUdndjhDZ9IBqAFBVV95cUxONVJ1aW1ldjZVWERpNklIS01qWEpyZnRDSFJGOV9uWTE2MWxJdnQxYW9tcmdCMUVXckdHd29UWTJPcGFnenZqZFZpZGlzLXZGNW53ZGh4MjdDa3IxMWVGZVNURzQ1R1hLZHh3cDBXdG9xR0JmM1dja0xPbFlQM1JuazJjRFBRZFlVNlJXa2dTUUY5aGRucnlGUkI4Z29EdWxmUWtBNFB5a3M?oc=5",
-      "fuente": "Diario Occidente",
-      "fecha": "2026-11-23T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Así se prepara el turismo en el Eje Cafetero para la temporada de fin deaño tras terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTRlS0dlT1lZZUV3SWJ0Vm1Rd1hsMXJkNDFJYmlsUDJabFJXbUY1Q3EySFpyYk44TGxlYjd3RkZtaUtvaF83VGl3Y3dqX3VkUXpWaUdTTUY2UUM2SjVzQm50RkdjRjh6NlpiczV4UlpyQzdOc05VcGNTTjhjMC14bjRCa3NMRGRHb2hnWURNSWNPcXlYWHZOMGdUV1JRWEtVWlEzUnd6TUtFcnhJMlRtVS1DXzBjRUhVcEpuZzlubkw?oc=5",
-      "fuente": "HSB Noticias",
-      "fecha": "2026-11-23T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Una ruta para el oso andino: la iniciativa que busca salvar la especie y conectar los bosques de Risaralda",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTW5lR0dmVlV1NnlYZHFzdXdTNEk4VzJlMmpNSzFBQzNKZkxTRE85M0FNUERyd1I3X0xWNTA0aFRoLTBRTVVQXzUyYnF4N3VHQ0psVVRHR2RndXVXdjA2Sjl1MUhUdk5NSFhjdUFDWVVMVjAta1BURlJCUzdHR0NTZkdva0lDVnZCV3hJd0p0aXMwbnJNeklvSUhn0gGaAUFVX3lxTE9BRENrZWxNRmpvZHRDU3ZQYWJYUk9lenBRYlR6b3owX1N2RzVCaVo1VDR6dC1lU3lDT0lnZVo3UVpld3RQRHNpYnJYQUo2R0lTVHk4VC1ydFIyd05GaEduTkFqOGRwUEM3UEstLWlYR0R0UUhfblgya0huRndFeHBNcWwxd2JCSjFsM0Z4Q2dCYXJVSW5IOWoteEE?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-11-23T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     }
