@@ -1,50 +1,58 @@
 {
-  "actualizado": "2026-12-17T10:38:56-05:00",
+  "actualizado": "2026-12-17T15:20:23-05:00",
   "clima": {
     "ahora": {
-      "temp": 25.2,
-      "humedad": 59,
-      "lluvia": 0,
-      "codigo": 1,
-      "viento": 8.2
+      "temp": 27.1,
+      "humedad": 55,
+      "lluvia": 0.1,
+      "codigo": 51,
+      "viento": 4.5
     },
     "dias": [
       {
         "fecha": "2026-12-17",
-        "max": 28.9,
-        "min": 17.2,
+        "max": 28.7,
+        "min": 18.3,
         "lluvia": 43,
-        "codigo": 53
+        "codigo": 51
       },
       {
         "fecha": "2026-12-18",
-        "max": 27.2,
-        "min": 16.8,
+        "max": 27.6,
+        "min": 17.6,
         "lluvia": 90,
         "codigo": 80
       },
       {
         "fecha": "2026-12-19",
-        "max": 26.5,
-        "min": 17,
+        "max": 26.1,
+        "min": 16.8,
         "lluvia": 100,
         "codigo": 80
       },
       {
         "fecha": "2026-12-20",
         "max": 26.6,
-        "min": 17,
+        "min": 15,
         "lluvia": 73,
-        "codigo": 53
+        "codigo": 55
       }
     ]
   },
   "noticias": [
     {
-      "titulo": "Pausan obras en accesos a Buenavista y Filandia",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEdxN2Q4dXlRNUtibkFpQVh4U3pzVjE5YlI4V3pSLUVqM1NmZ05NbWpaQ3pNbEM3WU5Ick8zWFRWQzdlLUE4STRwU25zVURwNXgtdUdIeXlKV0draUxRTkpjRkpvVXJxZWFvWklCQnhyaUdRTS0wVXV4MFJ1YTIxc3dRbUNXeTF2aVhraS1B?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-12-17T13:50:44.000Z",
+      "titulo": "Este fue el pueblo colombiano que se metió entre los más importantes del mundo y no está en Antioquia",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEhfcXFWcEk2XzhUbFhwbC1kbDAtUUNSTHhyTUc4ZGpQMUZoRlJxMzRyQU0tel9kQ2hJOEZGdXk0TE85N0k1cVA4ZzItQlFRQmpvTk52NFVwSVk1RzNTM3JPLTlFSFpyQ0gxTTZCc2lvcV9tTUFsRUNjeWpwSXlrdDh6VlhCNFJ6bXBIX25BV1ZFM1ppWHJYdVQ4eVh0Tm1QLXRfMTBGR0dpWl9jdHBGQkE1LTA3ckNOdXRfaVptMFVOVHk5Ni1oVQ?oc=5",
+      "fuente": "Las2orillas",
+      "fecha": "2026-12-17T20:02:23.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Por temporada turística, suspenderán obras viales en Filandia y Buenavista en el Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHlOZnkyVDE0YU0tSkRLbHFSYXRKYUJ4dXdUdjlIV1dpekdrNVBJLTVlS0JDSUxVdnE5WjNJaUlVZDFXaHFxR3J4VWNqeUpZWm5zM2VfblNqaGh3RDVYdmJXb2h6bG5FODZISjR6RjN5eDcwLTJkRzlWWVh6Qlk5LXZvTkZneFZTWExXc2xUcG1SQk8wNGpRdVFPenYwS0NRSm1Edmh6aW1qMjFmbGxHWmgtYUloYlFtdk5iUXE3UdIB0wFBVV95cUxNVVBoZjRjZUpPV1dURi1WMTQzVXNLb3RnZmlmbG1WcU00MVFMUFkzamtLTlF0TkhfTHg1eE9qOGgzaW5YR3JBYk9qQUJEYzFpYktZWmVBTVB2ZmlyelNBaG1YOXhlRGQ2VGppSFVWd1phZW04MnJ5SGl5a3BsZHlGRzBrejBhVnBtYzA0Q3VKdWNiSGphTlVqWDN2OUJnRmRpbWd4cDY2d25FNFRUZUhqWThBblh3VkI5d016T0ZjOXpzTUd0em51XzJhNkVDbU8xYjF3?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-17T18:38:50.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -113,14 +121,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Identifican pareja de cóndores andinos durante monitoreo ambiental en Villamaría",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk9aOXRxWlI2SFFNbFNiX3p3Z2U5aHhhc3NIUUkwQ1RzN0pwbklMMmxQNk5ZOUxQZmFWaVZuWG5mRUJDLThIdUJWMjBxTUtOX2k3a1lmX2t0bjA4UzNJU0lxQ2N1aTZEZjN5OVlBVXBCa19uUjhERVdWRV9XTFdMTTFheDZuYld2MTR0N3ZYSkhvYnQzVDAtdWd5ZkpqWWxZMGdtQkJTbldKSWhuM01mNQ?oc=5",
-      "fuente": "BC Noticias Manizales",
-      "fecha": "2026-12-12T16:55:41.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
       "titulo": "Cinco destinos de montaña para visitar en Colombia | Señal Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4ONIBe0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4OA?oc=5",
       "fuente": "Señal Colombia",
@@ -161,6 +161,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-03T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "Dosquebradas tendrá cierres viales por desfiles, cabalgatas y actividades navideñas en los primeros 12 días de diciembre. Conozca las vías alternas. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVEplaW5SWmZENlp4M09uVjZYY0VqaWVRTnV4ZWF2V2I2d242eDk1SExONXZJdTVuRTZteVFpVzYzbjFUMlJONkNsU1J3Mmh3LThEMFpLWENVbm85UnUxYmZBYS0yN0dGSTNxRW9NRzJ1LWlYTTkxMzUxdDFlM1E2WWRKcWpVUEtzWXFEdldFRzJaeXZyRE02TnVraTJ5bTVxQ0FxSENqUHJmWHFOaEI4NWhQdW9oNzlrZE10cWVDMkh6TE16THNCMk9Dc0dCNGxOOV9FcXBCd2FEbE5ZdUtGLXp0bThyMHdvMEs3NUNiMA?oc=5",
       "fuente": "Facebook",
@@ -188,7 +196,7 @@
       "titulo": "Manos que no dejan morir la cestería: este municipio turístico del Eje Cafetero mantiene vivo el oficio",
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTFfZ09yZHBzcEtwT01KRUJNXzJaSHFJM01YSUZtZTZ0cFM1dDJzNDVQbnhkMV9ydWYtRmVzRXRJUFJLcGs0NVZsYkNoV0dNZmE1cWdPV1J4a0RrdGJuYkM2OFk5WnFEZDVtZklwZTAyOUc2RzhDU2xWYjBpNG9yRnEtRGJETkZybUxiUHA4VEVXdDgzOThLY0hLbUhLRlV4VzVWM0Y5Z2NjeHJ4SEhLd3JIbllMTG8?oc=5",
       "fuente": "La Patria",
-      "fecha": "2026-11-29T17:15:18.000Z",
+      "fecha": "2026-11-29T08:00:00.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -201,14 +209,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "No queda en el Eje Cafetero: el pueblo de Cundinamarca que se destaca por su producción de café",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVkZMdUNXbngxc3pkRnN0Y1RxekpHa2ozNS1vNTdKSk9WN3lQTy1YUnluR0RpQzRjalI2alpuaHBia25ITXZQSzUxODZtYWJBMF9vX2NJd0JVZ0s5aUkyR0FpS0hiR1RtdU8tMVdvN1pCR2JUTVl4c0lPTmVYUzBMWE1oT1VZbDNFS1p1QTA2QU9sVEptS1I4blNueGJRbms5clE2MlA5LU4xY2M2MzRNUHhwR0ZmejVNUE9LQ0NzdmlZdi1oTnRTWUZPdUM0dGxtU2VEUGJCeVk2QQ?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-11-27T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "El Hospital Mental de Filandia se consolida como centro de referencia en salud mental y atención post-sismo del Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdWRnZG1rNGtmTnl6b1hkRlRwMmwyRVBpQUhFSlBqMG1iN19XQThFUnR2TU0yVm9aMXpJUVNWa0NncndRZFJ0UEZUWjZGcnRYMGJZdHU0NjlVNHBNQTlydWtNRlREcWNRMUNKdW5TWEp5WE1fYWdKTVd4OXdmblh6N0kwOWZhZmRyQ2REdm1oUHc0UTRQaTRoVndRNEdkOUxkdm5SMTJOUVZpZmI4clUwMXVJR05LdGpmbXR3UFNlTWlRSjIwUEpPOFdXMUl2Q0ZhOHNyZVhQUjZGcmhIaVVkQWFYLW1LYzQyc3prcTlDWQ?oc=5",
       "fuente": "Crónica del Quindio",
@@ -217,16 +217,16 @@
       "idioma": "es"
     },
     {
-      "titulo": "PNN los Nevados inicia su ultimo cierre temporal del 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODZIazFFLTFOd2NUcE1JNXlDaFliRTVjTC11eTlZbDkzWjFZQWRWSDRIOS05bC14bDZBTVlwdGVqbWVsOENhbXV1RGt5a29tTXlWNTZCc3BXNHhfLXp1eEdoQ3J5MTNPd2dxZGRUaXFFQXV1ckY1aXJ2UVo2eG95bWNQbmpJTUR1Z01BWWpuY1lGc0RPWjRmWXVTUGFQVnpyWjVlYmxyWmJrNHY2MlFKZXp3dXFYeG8?oc=5",
-      "fuente": "Parques Nacionales Naturales de Colombia",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
+      "titulo": "0,027 % de ejecución lleva el Fondo Milagro más de tres meses después del terremoto en el Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakJvZ2hqaWNFanYtUlIyTDZiV1BrUFBqWTRjTDJMRFdoeC15N2lEZHA2bGpKVGpsR2s2WDEtTXBzMk1mUVZ5TS16OEVfVHMyTHhoS01RTjlWU2NtUHE0U2Y4YUZ4NTY0SFo3dGJxLUxaeGtEdmNQczZ3enk0NWN3b3J0dE1YX1dZM1cwM3l4NDZ2M25USEtB?oc=5",
+      "fuente": "CiudadRegion",
+      "fecha": "2026-11-25T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
-      "titulo": "Parques Nacionales abrirá convocatoria para que colombianos se vinculen como guardaparques voluntarios",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONE9qQm1RaEctZ1dMMDdvSkU5ZVFTOXp5cHF3WFY4LU1FU2R4dFVlaEJCaUZGbTc4Mnd6YjFDWkt3SlhGNU53RFp4UzFEajJCdWRaUFpzdkdjX0JqQWFhVHZESk1PVDdkNnJNZEhQcHJZT2U3MUFvczMzemJkTmY0WHluQUNtOV9zZjVvZERLNkZJU0tQLUJuTjU3cVE4T3FITHJFQ3lWS1Q5aEJpcC1aOW1NbVpISVZN?oc=5",
+      "titulo": "PNN los Nevados inicia su ultimo cierre temporal del 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODZIazFFLTFOd2NUcE1JNXlDaFliRTVjTC11eTlZbDkzWjFZQWRWSDRIOS05bC14bDZBTVlwdGVqbWVsOENhbXV1RGt5a29tTXlWNTZCc3BXNHhfLXp1eEdoQ3J5MTNPd2dxZGRUaXFFQXV1ckY1aXJ2UVo2eG95bWNQbmpJTUR1Z01BWWpuY1lGc0RPWjRmWXVTUGFQVnpyWjVlYmxyWmJrNHY2MlFKZXp3dXFYeG8?oc=5",
       "fuente": "Parques Nacionales Naturales de Colombia",
       "fecha": "2026-11-24T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
