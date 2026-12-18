@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-17T23:13:44-05:00",
+  "actualizado": "2026-12-18T05:43:16-05:00",
   "clima": {
     "ahora": {
-      "temp": 18.6,
-      "humedad": 78,
+      "temp": 17.4,
+      "humedad": 85,
       "lluvia": 0,
-      "codigo": 1,
-      "viento": 2
+      "codigo": 2,
+      "viento": 0.5
     },
     "dias": [
       {
-        "fecha": "2026-12-17",
-        "max": 28.6,
-        "min": 18,
-        "lluvia": 16,
-        "codigo": 51
-      },
-      {
         "fecha": "2026-12-18",
-        "max": 27.1,
-        "min": 16.9,
+        "max": 26.7,
+        "min": 17,
         "lluvia": 68,
-        "codigo": 95
+        "codigo": 55
       },
       {
         "fecha": "2026-12-19",
-        "max": 26.5,
-        "min": 17.8,
+        "max": 25.8,
+        "min": 17,
         "lluvia": 89,
-        "codigo": 53
+        "codigo": 51
       },
       {
         "fecha": "2026-12-20",
-        "max": 26.5,
-        "min": 16.7,
+        "max": 26.6,
+        "min": 16.2,
         "lluvia": 66,
-        "codigo": 53
+        "codigo": 51
+      },
+      {
+        "fecha": "2026-12-21",
+        "max": 26.5,
+        "min": 17.5,
+        "lluvia": 89,
+        "codigo": 80
       }
     ]
   },
@@ -54,6 +54,22 @@
       "fuente": "Caracol Radio",
       "fecha": "2026-12-17T18:38:50.000Z",
       "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Vías a Filandia y Buenavista: Quindío pausa obras para evitar trancones en diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYTZ0Qm1SaUVPWmhXRXp4NHdYelVXWE05T3ZtLU40bmZWX3c5TC1OQ0ZmSWNYbjRpZDhvdVFCRmh4Ti1icEMtTXctUFB0ai04S0FEZmhPRG95SzllN2kxNjA1QjR2SUEtV1hMMmtqM3VfOC05Q0RvdUt2Wm5LNW5tdV80YklCY2JGUzFqUGJ6N2x2Z0laajQ1dzBYZ1d1YVBxdWRQYWR4ZzFHdkVEd1RRTVBsQlFDOU0?oc=5",
+      "fuente": "El Pereirano",
+      "fecha": "2026-12-16T20:21:13.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Parque del Café: diversión y cultura cafetera en el corazón del Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2tnUTlOTmFCOUt5U0JrMlAwVHl0Mk0tbkhONEt3SXZvM3BoYS1RS1hLeWNrU2xYeUdrWHFKUjloZUxfcEhJWkl1aXFZb2Z3Q3ZHVDV4NnVkU1h6a1dyalZseldMc0JjRjBoTmZGYjhNOEtmTEEza1J4eENjTUVpNzNqaWE5YnQzSktNT0V2SFZwc3ZJYWxlMUtkYTdoSWlweVFIN1hPOWVLOEdXZnRhTA?oc=5",
+      "fuente": "Diario del Sur",
+      "fecha": "2026-12-16T05:36:50.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -78,14 +94,6 @@
       "fuente": "El Tiempo",
       "fecha": "2026-12-15T19:27:58.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Embajador de Japón entregó una biblioteca en Filandia",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGQ1S044UEhRdlI1RV8xcU12QWRSek9ENzhsdmw2VXMxU2NkR2FqR083ODZJYXBIZU50UzlvQzd5bFJNdkJEMFlOazJfSjRkcE8yV3Azellma1QxdzB3Z2E1MDhub21YaDd5ckxCdHNtMXlLZFBOY1M4Z05LdjcxU3ZQS3Q2UHVERlQtOWlkbUV6MVl2Q2pFRA?oc=5",
-      "fuente": "El Quindiano",
-      "fecha": "2026-12-15T19:07:04.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -201,6 +209,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "No queda en el Eje Cafetero: el pueblo de Cundinamarca que se destaca por su producción de café",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVkZMdUNXbngxc3pkRnN0Y1RxekpHa2ozNS1vNTdKSk9WN3lQTy1YUnluR0RpQzRjalI2alpuaHBia25ITXZQSzUxODZtYWJBMF9vX2NJd0JVZ0s5aUkyR0FpS0hiR1RtdU8tMVdvN1pCR2JUTVl4c0lPTmVYUzBMWE1oT1VZbDNFS1p1QTA2QU9sVEptS1I4blNueGJRbms5clE2MlA5LU4xY2M2MzRNUHhwR0ZmejVNUE9LQ0NzdmlZdi1oTnRTWUZPdUM0dGxtU2VEUGJCeVk2QQ?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-27T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "El Hospital Mental de Filandia se consolida como centro de referencia en salud mental y atención post-sismo del Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdWRnZG1rNGtmTnl6b1hkRlRwMmwyRVBpQUhFSlBqMG1iN19XQThFUnR2TU0yVm9aMXpJUVNWa0NncndRZFJ0UEZUWjZGcnRYMGJZdHU0NjlVNHBNQTlydWtNRlREcWNRMUNKdW5TWEp5WE1fYWdKTVd4OXdmblh6N0kwOWZhZmRyQ2REdm1oUHc0UTRQaTRoVndRNEdkOUxkdm5SMTJOUVZpZmI4clUwMXVJR05LdGpmbXR3UFNlTWlRSjIwUEpPOFdXMUl2Q0ZhOHNyZVhQUjZGcmhIaVVkQWFYLW1LYzQyc3prcTlDWQ?oc=5",
       "fuente": "Crónica del Quindio",
@@ -214,22 +230,6 @@
       "fuente": "Parques Nacionales Naturales de Colombia",
       "fecha": "2026-11-24T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Parques Nacionales abrirá convocatoria para que colombianos se vinculen como guardaparques voluntarios",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONE9qQm1RaEctZ1dMMDdvSkU5ZVFTOXp5cHF3WFY4LU1FU2R4dFVlaEJCaUZGbTc4Mnd6YjFDWkt3SlhGNU53RFp4UzFEajJCdWRaUFpzdkdjX0JqQWFhVHZESk1PVDdkNnJNZEhQcHJZT2U3MUFvczMzemJkTmY0WHluQUNtOV9zZjVvZERLNkZJU0tQLUJuTjU3cVE4T3FITHJFQ3lWS1Q5aEJpcC1aOW1NbVpISVZN?oc=5",
-      "fuente": "Parques Nacionales Naturales de Colombia",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Así se prepara el turismo en el Eje Cafetero para la temporada de fin deaño tras terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWjJvN3BHMnV6R3c3RjhvZzJ3VUJJWlBEV3lEb2wwQnYza2JpaUhad2pqWDhZaWVvZ3E5cXFZTzNDX2VzTUZLMVNDeGV4UTVwRkJPY3EyeTdDVW1DWHc2VS1GZ2ZMZzVFQzM0bmp0eXFUdnBNY01faWhZOXVlQi1vbGJrUk9SeDB5S0NjY2pKVk40eDBXNmI5eG41eFBaa2lHd1E2bExwcGstYkpCV0FHcHRRbzRJWGVtY2hWdFE1RGZveWxhejB5Tw?oc=5",
-      "fuente": "Diario del Cauca",
-      "fecha": "2026-11-23T21:24:16.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     }
   ]
