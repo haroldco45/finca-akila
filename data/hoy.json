@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-18T05:43:16-05:00",
+  "actualizado": "2026-12-18T11:37:40-05:00",
   "clima": {
     "ahora": {
-      "temp": 17.4,
-      "humedad": 85,
-      "lluvia": 0,
-      "codigo": 2,
-      "viento": 0.5
+      "temp": 25.9,
+      "humedad": 57,
+      "lluvia": 0.05,
+      "codigo": 51,
+      "viento": 6.4
     },
     "dias": [
       {
         "fecha": "2026-12-18",
-        "max": 26.7,
-        "min": 17,
-        "lluvia": 68,
-        "codigo": 55
+        "max": 27.7,
+        "min": 17.1,
+        "lluvia": 83,
+        "codigo": 80
       },
       {
         "fecha": "2026-12-19",
         "max": 25.8,
-        "min": 17,
-        "lluvia": 89,
-        "codigo": 51
+        "min": 17.3,
+        "lluvia": 84,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-20",
-        "max": 26.6,
-        "min": 16.2,
-        "lluvia": 66,
+        "max": 27.2,
+        "min": 16.6,
+        "lluvia": 35,
         "codigo": 51
       },
       {
         "fecha": "2026-12-21",
-        "max": 26.5,
-        "min": 17.5,
-        "lluvia": 89,
-        "codigo": 80
+        "max": 26,
+        "min": 17.1,
+        "lluvia": 96,
+        "codigo": 55
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Daniel Fuentes, jefe de la Unidad de Tránsito, se refirió a las restricciones para movilizarse en el Parque Nacional Natural Los Nevados en esta temporada. \n\n📹 Santiago Rincón ✍🏽",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVGhjOUZQRWl4NTg4ZFVxbktCMTdmVVNlVlNMeVpaTXE3dnF0bXB6QzFSclQ4a1VWdlBBVjB3RGVBVzhIazZPeXZTVXhfaXZEbFlaZFlMX1NwT0dEU1N3UnRHdzM4SzdtV0RzeWxhRkJIZmI0NUJiek5SaC1pMWw4NzRkdGZSN29Ja0tpc0tuaFgwUldTTUhfdTktVk5EZDBtLU82SVJoYWRzMlZxOHVfVTJhYU82MkdSTE03TW1LRVYwNVZhZ0Vaa2tlQlNva29TaTJlZm4yY2ZJell0N25IRlVvcjVPS3ZDOC1aeUViaw?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-18T15:31:46.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "Este fue el pueblo colombiano que se metió entre los más importantes del mundo y no está en Antioquia",
       "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEhfcXFWcEk2XzhUbFhwbC1kbDAtUUNSTHhyTUc4ZGpQMUZoRlJxMzRyQU0tel9kQ2hJOEZGdXk0TE85N0k1cVA4ZzItQlFRQmpvTk52NFVwSVk1RzNTM3JPLTlFSFpyQ0gxTTZCc2lvcV9tTUFsRUNjeWpwSXlrdDh6VlhCNFJ6bXBIX25BV1ZFM1ppWHJYdVQ4eVh0Tm1QLXRfMTBGR0dpWl9jdHBGQkE1LTA3ckNOdXRfaVptMFVOVHk5Ni1oVQ?oc=5",
@@ -73,14 +81,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "El terremoto destruyó el Museo del Disco y de la Música en Filandia, Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbmJtWjhsbzlHRkNQdUZXTDdnaHN4Z3lldVlZQ1VtRGZsbnFmVm8wNnZ1SVZTOWR0bjZNVk5zSksyT1hxNlB5TjdJSlNtTW95cm9IYm5VNXdSV01JZjk0T2kzS2lRR29JajhlNHhPMkIwbjQzb0ZZMjlBY0dad3VFYVVJOENtcFdCcVY5Z2t1bV90WHBmblRNRW1ncWRtNEpYcUhEU0VNay1rX1VSOEpSVnh6NHhVUQ?oc=5",
-      "fuente": "El Quindiano",
-      "fecha": "2026-12-16T02:40:51.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
       "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONHhiZTZSbWdvYzFzSUh5eXRTZ1VxeElzX3AzTUhnTkNTOWZuZ1M1czM4MV9SRm1BdUVma1ZibVpHZjN5V0VIVGxIeHlKVXRtY3JoWmZWZzF0VlllMzYyZkMxckVGZC1BX1ZBYVVuSUZIZ0IwVmUybVM0ZERIeF9QMG54VGFvNzVZaWV6Y1FCSTBUVS1tT3pjUXVPVWQzdHlJUkJDZ1BYYW53R1FIdHBOSXdEWEE?oc=5",
       "fuente": "El Expreso",
@@ -94,6 +94,14 @@
       "fuente": "El Tiempo",
       "fecha": "2026-12-15T19:27:58.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Embajador de Japón entregó una biblioteca en Filandia",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGQ1S044UEhRdlI1RV8xcU12QWRSek9ENzhsdmw2VXMxU2NkR2FqR083ODZJYXBIZU50UzlvQzd5bFJNdkJEMFlOazJfSjRkcE8yV3Azellma1QxdzB3Z2E1MDhub21YaDd5ckxCdHNtMXlLZFBOY1M4Z05LdjcxU3ZQS3Q2UHVERlQtOWlkbUV6MVl2Q2pFRA?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-15T19:07:04.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -206,14 +214,6 @@
       "fuente": "Facebook",
       "fecha": "2026-11-28T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "No queda en el Eje Cafetero: el pueblo de Cundinamarca que se destaca por su producción de café",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVkZMdUNXbngxc3pkRnN0Y1RxekpHa2ozNS1vNTdKSk9WN3lQTy1YUnluR0RpQzRjalI2alpuaHBia25ITXZQSzUxODZtYWJBMF9vX2NJd0JVZ0s5aUkyR0FpS0hiR1RtdU8tMVdvN1pCR2JUTVl4c0lPTmVYUzBMWE1oT1VZbDNFS1p1QTA2QU9sVEptS1I4blNueGJRbms5clE2MlA5LU4xY2M2MzRNUHhwR0ZmejVNUE9LQ0NzdmlZdi1oTnRTWUZPdUM0dGxtU2VEUGJCeVk2QQ?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-11-27T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
