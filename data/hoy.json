@@ -1,40 +1,40 @@
 {
-  "actualizado": "2026-12-19T00:36:31-05:00",
+  "actualizado": "2026-12-19T06:35:17-05:00",
   "clima": {
     "ahora": {
-      "temp": 17.5,
-      "humedad": 93,
-      "lluvia": 0,
-      "codigo": 3,
-      "viento": 1.5
+      "temp": 18.4,
+      "humedad": 85,
+      "lluvia": 0.05,
+      "codigo": 51,
+      "viento": 1.8
     },
     "dias": [
       {
         "fecha": "2026-12-19",
-        "max": 26.9,
-        "min": 17.3,
-        "lluvia": 85,
-        "codigo": 80
+        "max": 27.1,
+        "min": 15.8,
+        "lluvia": 97,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-20",
-        "max": 27.3,
-        "min": 16.1,
-        "lluvia": 37,
+        "max": 27.1,
+        "min": 16.9,
+        "lluvia": 39,
         "codigo": 51
       },
       {
         "fecha": "2026-12-21",
-        "max": 26.2,
-        "min": 17.6,
-        "lluvia": 94,
+        "max": 25.9,
+        "min": 17.2,
+        "lluvia": 97,
         "codigo": 53
       },
       {
         "fecha": "2026-12-22",
-        "max": 25,
-        "min": 16.9,
-        "lluvia": 78,
+        "max": 25.3,
+        "min": 17,
+        "lluvia": 73,
         "codigo": 51
       }
     ]
@@ -61,6 +61,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHlOZnkyVDE0YU0tSkRLbHFSYXRKYUJ4dXdUdjlIV1dpekdrNVBJLTVlS0JDSUxVdnE5WjNJaUlVZDFXaHFxR3J4VWNqeUpZWm5zM2VfblNqaGh3RDVYdmJXb2h6bG5FODZISjR6RjN5eDcwLTJkRzlWWVh6Qlk5LXZvTkZneFZTWExXc2xUcG1SQk8wNGpRdVFPenYwS0NRSm1Edmh6aW1qMjFmbGxHWmgtYUloYlFtdk5iUXE3UdIB0wFBVV95cUxNVVBoZjRjZUpPV1dURi1WMTQzVXNLb3RnZmlmbG1WcU00MVFMUFkzamtLTlF0TkhfTHg1eE9qOGgzaW5YR3JBYk9qQUJEYzFpYktZWmVBTVB2ZmlyelNBaG1YOXhlRGQ2VGppSFVWd1phZW04MnJ5SGl5a3BsZHlGRzBrejBhVnBtYzA0Q3VKdWNiSGphTlVqWDN2OUJnRmRpbWd4cDY2d25FNFRUZUhqWThBblh3VkI5d016T0ZjOXpzTUd0em51XzJhNkVDbU8xYjF3?oc=5",
       "fuente": "Caracol Radio",
       "fecha": "2026-12-17T18:38:50.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Pausan obras en accesos a Buenavista y Filandia",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEdxN2Q4dXlRNUtibkFpQVh4U3pzVjE5YlI4V3pSLUVqM1NmZ05NbWpaQ3pNbEM3WU5Ick8zWFRWQzdlLUE4STRwU25zVURwNXgtdUdIeXlKV0draUxRTkpjRkpvVXJxZWFvWklCQnhyaUdRTS0wVXV4MFJ1YTIxc3dRbUNXeTF2aVhraS1B?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-12-17T13:50:23.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -97,6 +105,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "El municipio del Eje Cafetero que es ideal para los amantes de los lugares poco explorados, un destino con tradición",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEJIZ3V2akVBN1Y0TmhBeHlvVUpfcWR6dkN6ZFlUWTRYSnc1RC1pZEFKZldadHNBdXZJYVZtaUpzSFYxcWE1bGd6X0Y4MzhUOVR2eThKVExfb3JZYjBNMTdVOVk3dHd4dVBQLXQzZ2dINmtMdnotMFpvTEN6NWMxbkRycWk5NWZfelNuVUFGWVZxMzlNOU1WME1nNS1BRlRqb2xsV2VhaG1tYVFacTJVUW83dUJnaEVsbjBMNUUzdXJnRHZUSWZOdEI4NjN0dnFLYnhfZzdwU3FSWS00Ul9XS05FbGtDbktQMGMxVnFxR3M0U0lFLXc?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-14T23:27:45.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "Cinco destinos de montaña para visitar en Colombia | Señal Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4ONIBe0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4OA?oc=5",
       "fuente": "Señal Colombia",
@@ -118,6 +134,22 @@
       "fuente": "La Patria",
       "fecha": "2026-12-10T15:30:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "En su libro el fotógrafo César Duque busca preservar la memoria de Filandia y contribuir a la recuperación de su turismo",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHpBSDc3MjJZYlZhR2laTEhkNTlTbW8yQzBUWTFyMGppbjQzTE10UkRwbEQ3YTJISzR0RVJVeVZVYUE5dmhieTBHeDN0RElNZUFmR3lBUzNITzRSMDZxUWR3R0gxV2NMYWctN3ZIT2RRbGVfWElkVFF3N0tESUNVZGtId2dUVWxCVmhrWVlSNy12SEdqZmdNRHl2LW4wR2hUb2NIV21LZ3F0UjFtdkE2MjBrR0NCajVGc3JfUWNvaWNsWjNzaHdLMDI0eG83MGRNdjFHSm41M0JyN3BrRzhrRGFsQ194SjduZ3ZaZ2JmZ3RHZw?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-10T08:00:00.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Integrantes del Cuerpo Oficial de Bomberos de Manizales se graduaron en rescate de alta montaña y soporte vital básico",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWkhoTXg3QkJiblhUNFJrVF9yazFvWk84N0QwTENQRkQtbGpSV2xnVjB1dWdmdjlTQ2VjbUlvZVE0ZjFCYVF1dnlETmN2WEJlUGt1SlNhUlhCLXZQWk8xMTF3aE5memFoaWdzemtWTDR1ZE9kUWF4RWlIS1dRd2tBUy0xRHBnR2s5LV9aM1VpMjZKMWNnQzI5aThsbWJyTVo1MXBEVXpVVTlleWMzM3VIdXB3emdqRFJLb1ZBT1N4a2hfekZER2lTRkE5aTFQVTRBWVIzcHVYbllUMVd3NWNJYm9WUFdjUUlsdnFvd0RsOWg2REF2eUVn?oc=5",
+      "fuente": "Centro de Información – Alcaldía de Manizales",
+      "fecha": "2026-12-09T16:22:49.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -169,14 +201,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Alcaldes de Filandia y Circasia denuncian subsidio de arrendamiento a ricos propietarios de sus municipios",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLXpxRFJuSi1Rd3RaQ2g3Z1RCWjNvYlFCeVdtZWlicTg2ZkR2QnM4bFVjZXZvaFhTUlN4YnFsUXNlb1dqVEdHdnNlZzN5UFZkSW4zX0M5ZUs0eGpYLWh4MHFJZjNVci15WkZtbDJWeEZMVlZ6aHJ5VnNyaWxpSTNiU0lvRFZDemN4RG5GUFk4aXZNVVhlSjVaZ1NkTmVGWGpJOGNUSEh2eGtfZ1c0WWUwM2pTY1hDTV9ITTNDT0FsdHFqaWhIR05VUktvSzR1NTdwQ3Buc1NaQy05WktQNzdr?oc=5",
-      "fuente": "El Quindiano",
-      "fecha": "2026-12-01T04:52:08.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "Manos que no dejan morir la cestería: este municipio turístico del Eje Cafetero mantiene vivo el oficio",
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTFfZ09yZHBzcEtwT01KRUJNXzJaSHFJM01YSUZtZTZ0cFM1dDJzNDVQbnhkMV9ydWYtRmVzRXRJUFJLcGs0NVZsYkNoV0dNZmE1cWdPV1J4a0RrdGJuYkM2OFk5WnFEZDVtZklwZTAyOUc2RzhDU2xWYjBpNG9yRnEtRGJETkZybUxiUHA4VEVXdDgzOThLY0hLbUhLRlV4VzVWM0Y5Z2NjeHJ4SEhLd3JIbllMTG8?oc=5",
       "fuente": "La Patria",
@@ -206,30 +230,6 @@
       "fuente": "Crónica del Quindio",
       "fecha": "2026-11-26T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "PNN los Nevados inicia su ultimo cierre temporal del 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODZIazFFLTFOd2NUcE1JNXlDaFliRTVjTC11eTlZbDkzWjFZQWRWSDRIOS05bC14bDZBTVlwdGVqbWVsOENhbXV1RGt5a29tTXlWNTZCc3BXNHhfLXp1eEdoQ3J5MTNPd2dxZGRUaXFFQXV1ckY1aXJ2UVo2eG95bWNQbmpJTUR1Z01BWWpuY1lGc0RPWjRmWXVTUGFQVnpyWjVlYmxyWmJrNHY2MlFKZXp3dXFYeG8?oc=5",
-      "fuente": "Parques Nacionales Naturales de Colombia",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Parques Nacionales abrirá convocatoria para que colombianos se vinculen como guardaparques voluntarios",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONE9qQm1RaEctZ1dMMDdvSkU5ZVFTOXp5cHF3WFY4LU1FU2R4dFVlaEJCaUZGbTc4Mnd6YjFDWkt3SlhGNU53RFp4UzFEajJCdWRaUFpzdkdjX0JqQWFhVHZESk1PVDdkNnJNZEhQcHJZT2U3MUFvczMzemJkTmY0WHluQUNtOV9zZjVvZERLNkZJU0tQLUJuTjU3cVE4T3FITHJFQ3lWS1Q5aEJpcC1aOW1NbVpISVZN?oc=5",
-      "fuente": "Parques Nacionales Naturales de Colombia",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Así se prepara el turismo en el Eje Cafetero para la temporada de fin de año tras terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2c0cEJjU0t5c21UQXdTZWJ5cWljRUE0UGRwbm0tdjVFb3NpbEhHS0JmZDhlUzJXdHpCTFFvRjJhTlRLTTJBd2U0SzNuRC11b0Vrcmx3VzZTM1B4bjFZUXpMcTRRYXBXcURRQjdZZjIzTWk1eGtnbC1KTTFuWDYxUmxIYU1hUGFranB4R3FvUloyRTFTZi1TWFJvR2daMXROV2xGMzR3QURfOU9YZkM5NWFRTWszdkNxYWltNlpZVzFvVzg50gHYAUFVX3lxTE1oMk8wc253TEp0NlFoX2NXbnhVTGlHd3dyamhnVy1iM09DSmpLWk9NdnU4aWRNdTg1Y05HSkMzMjdER04xWnZsbjNaM0JHdVAyczJNbHpBd0NEVU9lSTVZekdzM01xNkJzV241UmQtaUV5azJqS2k0dFRjODE4RFBMY210a3NfUnQ4X1lCZHFLRC0zcFIzYlo1d0VjRXhDcW93SHZ6cFNjUURKMW4zUWJzQURTS2J3blpnb2FhQnYyUFNoZWFUYXZuT0lqNXpHTDRmUW1FeWN2WQ?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-11-23T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     }
   ]
