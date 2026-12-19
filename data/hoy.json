@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-19T11:37:16-05:00",
+  "actualizado": "2026-12-19T15:02:56-05:00",
   "clima": {
     "ahora": {
-      "temp": 26.3,
-      "humedad": 52,
-      "lluvia": 0,
-      "codigo": 3,
-      "viento": 8
+      "temp": 24.4,
+      "humedad": 65,
+      "lluvia": 0.18,
+      "codigo": 53,
+      "viento": 2.1
     },
     "dias": [
       {
         "fecha": "2026-12-19",
-        "max": 28.1,
+        "max": 27.9,
         "min": 16.3,
         "lluvia": 93,
-        "codigo": 80
+        "codigo": 53
       },
       {
         "fecha": "2026-12-20",
         "max": 27.8,
-        "min": 16,
+        "min": 16.4,
         "lluvia": 41,
         "codigo": 51
       },
       {
         "fecha": "2026-12-21",
-        "max": 27.1,
-        "min": 17.8,
+        "max": 26.6,
+        "min": 16.7,
         "lluvia": 94,
-        "codigo": 55
+        "codigo": 53
       },
       {
         "fecha": "2026-12-22",
-        "max": 25.4,
-        "min": 16.7,
+        "max": 25.2,
+        "min": 16.9,
         "lluvia": 73,
         "codigo": 51
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "¿Sube a Los Nevados en diciembre o en Ferias? Cambia el pico y placa y cuatro animales le enseñan a cuidarlos",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZ2TW9ENjJLTERmNHVydHBPSGRtQWlYSF9FeGZFQndvZTByLW5pd2t6VlhSQ0hIa280LXlOa2gtcVZuSTVUU0pvcEc3eW5mY1RBNHhTX0VjUThZcHdTQWM1M2thV25Bd0kwRkdZdWJuYWtNdy1jRzVySHpFZHFzTmlaLTQ5X283WjgwQnMtbEZPYjYwbGFyWnMyWjF0b1AydkI5WkRfRkJVUEkzbV9KMWtpV0RMU184?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-19T18:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "La Patria Manizales. . Daniel Fuentes, jefe de la Unidad de Tránsito, se refirió a las restricciones para movilizarse en el Parque Nacional Natural Los Nevados en esta temporada. \n\n📹 Santiago Rincón ✍🏽",
       "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUVVwT1JtUGhFUXcySlFfZTF3LXhtcllKNHItTmxYTi1PNENHWWJQTDlBZ3hOQlplRFBFTUl5dXc0Vl8wMmN4a3dNTDZFMlJLdTZBWVdpX0tzVE4yaUVUZHZrNkMxWXduSUZEQVFxQWZzZVlIaEh5Qlo1dUxwSUxISFQtZXF3VGNLY0xtSGhtSVpNNEphNk9INmdNeG53TGhnZ2pYTVN0NTMtSTJRX01fRWlIM0JwRHNoOGgxV0FtRm9PSGVEeTNobnVyYXhMVzVnMXFpTHZXX1BNNEdPX2c3Rm9uVXp2Tk5sdjhiOTRpbi0?oc=5",
@@ -65,10 +73,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Vías a Filandia y Buenavista: Quindío pausa obras para evitar trancones en diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYTZ0Qm1SaUVPWmhXRXp4NHdYelVXWE05T3ZtLU40bmZWX3c5TC1OQ0ZmSWNYbjRpZDhvdVFCRmh4Ti1icEMtTXctUFB0ai04S0FEZmhPRG95SzllN2kxNjA1QjR2SUEtV1hMMmtqM3VfOC05Q0RvdUt2Wm5LNW5tdV80YklCY2JGUzFqUGJ6N2x2Z0laajQ1dzBYZ1d1YVBxdWRQYWR4ZzFHdkVEd1RRTVBsQlFDOU0?oc=5",
-      "fuente": "El Pereirano",
-      "fecha": "2026-12-16T20:21:13.000Z",
+      "titulo": "Pausan obras en accesos a Buenavista y Filandia",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEdxN2Q4dXlRNUtibkFpQVh4U3pzVjE5YlI4V3pSLUVqM1NmZ05NbWpaQ3pNbEM3WU5Ick8zWFRWQzdlLUE4STRwU25zVURwNXgtdUdIeXlKV0draUxRTkpjRkpvVXJxZWFvWklCQnhyaUdRTS0wVXV4MFJ1YTIxc3dRbUNXeTF2aVhraS1B?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-12-17T13:50:23.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -117,14 +125,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4ONIBe0FVX3lxTE9wd2IxZ1VlRGoyd3ZXQnMzUG9EdGdIZl9rYkNDcTViWTJnVzZ6bnUtX0wtcXlWNDAtXzQzY1JqUHFOUmZvR0pOYUFVajlpRkRDVGkwRklTT0t0aUtGOV9pbUEwcWtnWUtYSnMzSjR4UlhQVDQwUlpfUEY4OA?oc=5",
       "fuente": "Señal Colombia",
       "fecha": "2026-12-12T04:08:39.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Vía Manizales-Murillo: pico y placa para este fin de semana 12 y 13 de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2MtS3RuUGRjMlRFV3g2X3UxMEE0ZElSYWRYanBzSG9idERVY2JlV09ONWstWnBYdXpTenFKd2xoRDdkNTEyX19ISGpBN1V1RVlPeTl3NmpMMTZmc2w4VkhBSzJsYWVzT0w2QlJtUXpXSkdIZS1FTEhNblFRc1VWVm1ha2RVTFM4SHpsOUtTa2dOWGFudDhsbjRKMFdsQjIzWFVZbEJfb1E5eXc?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-11T19:41:55.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
