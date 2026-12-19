@@ -1,40 +1,40 @@
 {
-  "actualizado": "2026-12-18T15:56:38-05:00",
+  "actualizado": "2026-12-18T19:11:49-05:00",
   "clima": {
     "ahora": {
-      "temp": 24.1,
-      "humedad": 68,
-      "lluvia": 0.1,
+      "temp": 20.8,
+      "humedad": 80,
+      "lluvia": 0.03,
       "codigo": 51,
-      "viento": 7.5
+      "viento": 0.9
     },
     "dias": [
       {
         "fecha": "2026-12-18",
         "max": 28.5,
         "min": 17.1,
-        "lluvia": 83,
+        "lluvia": 67,
         "codigo": 55
       },
       {
         "fecha": "2026-12-19",
         "max": 26.5,
         "min": 17.4,
-        "lluvia": 84,
+        "lluvia": 90,
         "codigo": 53
       },
       {
         "fecha": "2026-12-20",
         "max": 27.7,
         "min": 16.9,
-        "lluvia": 35,
+        "lluvia": 29,
         "codigo": 51
       },
       {
         "fecha": "2026-12-21",
         "max": 26.1,
         "min": 17.4,
-        "lluvia": 96,
+        "lluvia": 90,
         "codigo": 80
       }
     ]
@@ -110,14 +110,6 @@
       "fuente": "Besame.fm",
       "fecha": "2026-12-15T00:51:17.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El municipio del Eje Cafetero que es ideal para los amantes de los lugares poco explorados, un destino con tradición",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEJIZ3V2akVBN1Y0TmhBeHlvVUpfcWR6dkN6ZFlUWTRYSnc1RC1pZEFKZldadHNBdXZJYVZtaUpzSFYxcWE1bGd6X0Y4MzhUOVR2eThKVExfb3JZYjBNMTdVOVk3dHd4dVBQLXQzZ2dINmtMdnotMFpvTEN6NWMxbkRycWk5NWZfelNuVUFGWVZxMzlNOU1WME1nNS1BRlRqb2xsV2VhaG1tYVFacTJVUW83dUJnaEVsbjBMNUUzdXJnRHZUSWZOdEI4NjN0dnFLYnhfZzdwU3FSWS00Ul9XS05FbGtDbktQMGMxVnFxR3M0U0lFLXc?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-14T23:27:45.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -214,6 +206,14 @@
       "fuente": "Facebook",
       "fecha": "2026-11-28T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "No queda en el Eje Cafetero: el pueblo de Cundinamarca que se destaca por su producción de café",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVkZMdUNXbngxc3pkRnN0Y1RxekpHa2ozNS1vNTdKSk9WN3lQTy1YUnluR0RpQzRjalI2alpuaHBia25ITXZQSzUxODZtYWJBMF9vX2NJd0JVZ0s5aUkyR0FpS0hiR1RtdU8tMVdvN1pCR2JUTVl4c0lPTmVYUzBMWE1oT1VZbDNFS1p1QTA2QU9sVEptS1I4blNueGJRbms5clE2MlA5LU4xY2M2MzRNUHhwR0ZmejVNUE9LQ0NzdmlZdi1oTnRTWUZPdUM0dGxtU2VEUGJCeVk2QQ?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-27T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
