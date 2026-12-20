@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-20T03:36:29-05:00",
+  "actualizado": "2026-12-20T10:05:09-05:00",
   "clima": {
     "ahora": {
-      "temp": 16.3,
-      "humedad": 80,
+      "temp": 24.7,
+      "humedad": 56,
       "lluvia": 0,
-      "codigo": 1,
-      "viento": 3.3
+      "codigo": 3,
+      "viento": 7.2
     },
     "dias": [
       {
         "fecha": "2026-12-20",
-        "max": 27.7,
-        "min": 16.3,
-        "lluvia": 24,
-        "codigo": 51
-      },
-      {
-        "fecha": "2026-12-21",
-        "max": 27.4,
-        "min": 17.1,
-        "lluvia": 84,
+        "max": 28.5,
+        "min": 17.8,
+        "lluvia": 41,
         "codigo": 53
       },
       {
+        "fecha": "2026-12-21",
+        "max": 28.1,
+        "min": 16.7,
+        "lluvia": 85,
+        "codigo": 55
+      },
+      {
         "fecha": "2026-12-22",
-        "max": 24.1,
-        "min": 17,
-        "lluvia": 78,
-        "codigo": 51
+        "max": 26,
+        "min": 16.7,
+        "lluvia": 75,
+        "codigo": 55
       },
       {
         "fecha": "2026-12-23",
-        "max": 26.6,
-        "min": 16.9,
-        "lluvia": 39,
+        "max": 27.2,
+        "min": 16.7,
+        "lluvia": 43,
         "codigo": 51
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Con cuatro especies emblemáticas del ecosistema como protagonistas de una serie de pódcasts educativos, la Gobernación de Caldas y la Universidad Católica de Manizales lanzaron campañas para proteger el Parque Nacional Natural Los Nevados. Además, en diciembre la cosa cambia en la vía a Murillo. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2t4Q2pPRGcwaUZSMlRvS05nTE11MmZDdl9LOUc3UVd0M1ZYSmdrbThTRlB0NDM4dkd6eDRsNVdZSkczX1lnLWROcl93LUg0TmZGY2V6cXJpUDNxeGNNVWlyVndwMmd2Q2hJWjU4YVBua3RBeERZR2dqU3NBem5zZWlILTZ0R1hhSEYweVZ0czlyNWhwMDJyRE12bFF0VU56OWtvcXNpM21xcnJNdGxDMU1qQXJqMWJpMjlxSVBVTkFzQ0N4aGdqdERWTGpoNm5EWll1c2wtbjl5ZWkxYkJNTGRTc3FybTF4aGc?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-20T13:21:42.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "Cinco parques temáticos para visitar el Eje Cafetero: así impulsan el turismo",
       "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcm5SOHZWX1VEQnZ3NXo4QURmOTBlbGZobkJvZ20xYkc5bzVPeGF3N1Y4MlQ2NWJ6SEZYRlFRUXBZSlNJSFE2bk9mVy1DVXMxZUYxa0lnS2hsMWdlS2tGYld1WGJCUGdFVmx6UUpWVWtuR3FwZXk5QkIxZ05xdENQQTEwWkF0WjVJeW5tb25MaVM4RWxjejVFdlAtS0NrUzQyLXFGRHVIS3VrS3JJWW1HcFlSLVjSAcgBQVVfeXFMUHRhdl9VM0JBVkN2NEMzNFFJcHNQRHZPU25XMW11U2RSX3A0c0FETzU3NVNSQk9waVkwOXBCd09GdktUS2ozQmNseVRYMVNVclkzM2lrYXU1SmJUZU9zdVlWMVluQkdoM0xtNWVmZHJKNC12WU5nbU5aOE9JUTlVNEJsbzBRdG1Rell5M3lrT2RvQk5KSDJGaUlHNloyN3laX3lMdlR1SzRiNzBvbDlkZHRObVdMRUJUZTVOWGVIX2JLbUFWS3JXLTk?oc=5",
@@ -110,14 +118,6 @@
       "fuente": "Revista Diners Colombia",
       "fecha": "2026-12-15T19:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Tatán Mejía se despachó en contra de corridas de toros y cabalgata en Manizales",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZTVEZTM4TXBwNlhOQV9IX3hkOXBOTEVTLW1TaFNJSmxDdmkyNy1TdHpYb0NiNTh5eUpaaHJBOUxQMWNINlZacjF3YVktUEE0MzFFSTJ0UTVWTEpQa1FHLUpWc2lpakFxb2EwcFo5YWN1SUJYYnJYWFJVUkpVbEI1MG82d2J1TUxGM3h3ZElxTjlvcklqbWVDMlJ3cVYzUmhCRWtOcVcwUTFrZEJFQUFZUXA4VnBnU0k4ek5BUWQ0OGZzMEJ10gHKAUFVX3lxTE1Kb0JYWS1yM2ZxSWxfQ0U5TjNyNy12dkZyY1p6YnFlRkc0VUU0U0pKWGJqX2hMeEVIckRlS1I1dENYUENiOVNhZFNiQlZpWkxoeER6TUVJeWRoS0hLcENrc2NmU3FidzIyOUNWU0JoTUNXazY5ZTBGM0wtNGc2TERZQ2pFbFc0Q0hEUGNkcVJPVlB3elhOTVdBcU9DczJPMUhMLU1GN21EdFVSZTJTX05WOXMydWpoNFRtMkZpNG8tZmFWTy01ZW5jMkE?oc=5",
-      "fuente": "Besame.fm",
-      "fecha": "2026-12-15T00:51:17.000Z",
-      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
