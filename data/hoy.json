@@ -1,39 +1,39 @@
 {
-  "actualizado": "2026-12-19T18:17:50-05:00",
+  "actualizado": "2026-12-19T21:09:52-05:00",
   "clima": {
     "ahora": {
-      "temp": 20.3,
-      "humedad": 96,
-      "lluvia": 0.08,
-      "codigo": 51,
-      "viento": 2.1
+      "temp": 19.4,
+      "humedad": 83,
+      "lluvia": 0,
+      "codigo": 3,
+      "viento": 3.6
     },
     "dias": [
       {
         "fecha": "2026-12-19",
-        "max": 27.9,
+        "max": 27.8,
         "min": 16.3,
         "lluvia": 99,
         "codigo": 53
       },
       {
         "fecha": "2026-12-20",
-        "max": 27.8,
-        "min": 16.4,
+        "max": 27.7,
+        "min": 16.3,
         "lluvia": 25,
         "codigo": 51
       },
       {
         "fecha": "2026-12-21",
-        "max": 26.6,
-        "min": 16.7,
+        "max": 27.4,
+        "min": 17.1,
         "lluvia": 97,
         "codigo": 53
       },
       {
         "fecha": "2026-12-22",
-        "max": 25.2,
-        "min": 16.9,
+        "max": 24.1,
+        "min": 17,
         "lluvia": 84,
         "codigo": 51
       }
@@ -52,7 +52,7 @@
       "titulo": "¿Sube a Los Nevados en diciembre o en Ferias? Cambia el pico y placa y cuatro animales le enseñan a cuidarlos",
       "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZ2TW9ENjJLTERmNHVydHBPSGRtQWlYSF9FeGZFQndvZTByLW5pd2t6VlhSQ0hIa280LXlOa2gtcVZuSTVUU0pvcEc3eW5mY1RBNHhTX0VjUThZcHdTQWM1M2thV25Bd0kwRkdZdWJuYWtNdy1jRzVySHpFZHFzTmlaLTQ5X283WjgwQnMtbEZPYjYwbGFyWnMyWjF0b1AydkI5WkRfRkJVUEkzbV9KMWtpV0RMU184?oc=5",
       "fuente": "La Patria",
-      "fecha": "2026-12-19T18:00:00.000Z",
+      "fecha": "2026-12-19T18:02:46.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -81,18 +81,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Pausan obras en accesos a Buenavista y Filandia",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEdxN2Q4dXlRNUtibkFpQVh4U3pzVjE5YlI4V3pSLUVqM1NmZ05NbWpaQ3pNbEM3WU5Ick8zWFRWQzdlLUE4STRwU25zVURwNXgtdUdIeXlKV0draUxRTkpjRkpvVXJxZWFvWklCQnhyaUdRTS0wVXV4MFJ1YTIxc3dRbUNXeTF2aVhraS1B?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-12-17T13:50:23.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONHhiZTZSbWdvYzFzSUh5eXRTZ1VxeElzX3AzTUhnTkNTOWZuZ1M1czM4MV9SRm1BdUVma1ZibVpHZjN5V0VIVGxIeHlKVXRtY3JoWmZWZzF0VlllMzYyZkMxckVGZC1BX1ZBYVVuSUZIZ0IwVmUybVM0ZERIeF9QMG54VGFvNzVZaWV6Y1FCSTBUVS1tT3pjUXVPVWQzdHlJUkJDZ1BYYW53R1FIdHBOSXdEWEE?oc=5",
-      "fuente": "El Expreso",
-      "fecha": "2026-12-16T02:34:56.000Z",
+      "titulo": "Ordenan cierre temporal en zona del parque nacional Old Providence; estos son los motivos",
+      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMDhabnRTXzVzUXVYZ04ya3dlbFRCaVlsVk9QRWFXN2lTdkhXd1ZZelFuVEo4ZWVZSjhvN1EzOUhXRG9nb3IyS25MeXJsQWx3aVNzUDhSdnNQUHVIMWVORVZFRjV2bEc0VllHNGhUbVczQlFuV3lEa0pycVIzNk1JZ3ltekJ5T0NhNlIxcXl3UjJvQUc0US1vTjJCdS0xZ3hfVTltVEZIeEc5cHoyQVJfRU9Kalg4SFM1NXN5b0tMNVJxeWFBbHNhc3VEcTRnUm1mVEE?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-17T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -206,6 +198,14 @@
       "fuente": "Caracol Radio",
       "fecha": "2026-12-01T08:00:00.000Z",
       "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Ciudadanos cuestionan el regreso de las cabalgatas a Ibagué",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWllUUG44a2dzTkZfWXZWdE11MTdyc194eWhtY0FNNDRIeG9TYmd4ZExqekttTWE2aDBLa2FqZDFpc0ZaSU41bW5oTDhKX2h4dklrbDhyZGZKUmxrMkR2UWNWbzZHVTFlOW1ZRjZLVkpKbFlnOVdZMVlYbzU0clpWUkZRWkVyTjRUcUlsZ3ZUZHQ?oc=5",
+      "fuente": "El Olfato",
+      "fecha": "2026-12-01T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
