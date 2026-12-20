@@ -1,53 +1,45 @@
 {
-  "actualizado": "2026-12-20T10:05:09-05:00",
+  "actualizado": "2026-12-20T14:28:13-05:00",
   "clima": {
     "ahora": {
-      "temp": 24.7,
-      "humedad": 56,
+      "temp": 28.1,
+      "humedad": 46,
       "lluvia": 0,
-      "codigo": 3,
-      "viento": 7.2
+      "codigo": 2,
+      "viento": 3.5
     },
     "dias": [
       {
         "fecha": "2026-12-20",
-        "max": 28.5,
+        "max": 28.2,
         "min": 17.8,
         "lluvia": 41,
         "codigo": 53
       },
       {
         "fecha": "2026-12-21",
-        "max": 28.1,
-        "min": 16.7,
+        "max": 28.4,
+        "min": 17,
         "lluvia": 85,
-        "codigo": 55
+        "codigo": 53
       },
       {
         "fecha": "2026-12-22",
-        "max": 26,
-        "min": 16.7,
+        "max": 25.8,
+        "min": 17.3,
         "lluvia": 75,
-        "codigo": 55
+        "codigo": 53
       },
       {
         "fecha": "2026-12-23",
-        "max": 27.2,
-        "min": 16.7,
+        "max": 26.3,
+        "min": 16.1,
         "lluvia": 43,
         "codigo": 51
       }
     ]
   },
   "noticias": [
-    {
-      "titulo": "Con cuatro especies emblemáticas del ecosistema como protagonistas de una serie de pódcasts educativos, la Gobernación de Caldas y la Universidad Católica de Manizales lanzaron campañas para proteger el Parque Nacional Natural Los Nevados. Además, en diciembre la cosa cambia en la vía a Murillo. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2t4Q2pPRGcwaUZSMlRvS05nTE11MmZDdl9LOUc3UVd0M1ZYSmdrbThTRlB0NDM4dkd6eDRsNVdZSkczX1lnLWROcl93LUg0TmZGY2V6cXJpUDNxeGNNVWlyVndwMmd2Q2hJWjU4YVBua3RBeERZR2dqU3NBem5zZWlILTZ0R1hhSEYweVZ0czlyNWhwMDJyRE12bFF0VU56OWtvcXNpM21xcnJNdGxDMU1qQXJqMWJpMjlxSVBVTkFzQ0N4aGdqdERWTGpoNm5EWll1c2wtbjl5ZWkxYkJNTGRTc3FybTF4aGc?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-20T13:21:42.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
     {
       "titulo": "Cinco parques temáticos para visitar el Eje Cafetero: así impulsan el turismo",
       "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcm5SOHZWX1VEQnZ3NXo4QURmOTBlbGZobkJvZ20xYkc5bzVPeGF3N1Y4MlQ2NWJ6SEZYRlFRUXBZSlNJSFE2bk9mVy1DVXMxZUYxa0lnS2hsMWdlS2tGYld1WGJCUGdFVmx6UUpWVWtuR3FwZXk5QkIxZ05xdENQQTEwWkF0WjVJeW5tb25MaVM4RWxjejVFdlAtS0NrUzQyLXFGRHVIS3VrS3JJWW1HcFlSLVjSAcgBQVVfeXFMUHRhdl9VM0JBVkN2NEMzNFFJcHNQRHZPU25XMW11U2RSX3A0c0FETzU3NVNSQk9waVkwOXBCd09GdktUS2ozQmNseVRYMVNVclkzM2lrYXU1SmJUZU9zdVlWMVluQkdoM0xtNWVmZHJKNC12WU5nbU5aOE9JUTlVNEJsbzBRdG1Rell5M3lrT2RvQk5KSDJGaUlHNloyN3laX3lMdlR1SzRiNzBvbDlkZHRObVdMRUJUZTVOWGVIX2JLbUFWS3JXLTk?oc=5",
@@ -230,6 +222,14 @@
       "fuente": "Facebook",
       "fecha": "2026-11-28T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Hospital Mental de Filandia se consolida como centro de referencia en salud mental y atención post-sismo del Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdWRnZG1rNGtmTnl6b1hkRlRwMmwyRVBpQUhFSlBqMG1iN19XQThFUnR2TU0yVm9aMXpJUVNWa0NncndRZFJ0UEZUWjZGcnRYMGJZdHU0NjlVNHBNQTlydWtNRlREcWNRMUNKdW5TWEp5WE1fYWdKTVd4OXdmblh6N0kwOWZhZmRyQ2REdm1oUHc0UTRQaTRoVndRNEdkOUxkdm5SMTJOUVZpZmI4clUwMXVJR05LdGpmbXR3UFNlTWlRSjIwUEpPOFdXMUl2Q0ZhOHNyZVhQUjZGcmhIaVVkQWFYLW1LYzQyc3prcTlDWQ?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-11-26T08:00:00.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     }
   ]
