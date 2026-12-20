@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-20T14:28:13-05:00",
+  "actualizado": "2026-12-20T17:42:39-05:00",
   "clima": {
     "ahora": {
-      "temp": 28.1,
-      "humedad": 46,
+      "temp": 24.2,
+      "humedad": 64,
       "lluvia": 0,
-      "codigo": 2,
-      "viento": 3.5
+      "codigo": 1,
+      "viento": 0.7
     },
     "dias": [
       {
