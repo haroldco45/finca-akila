@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-21T03:29:29-05:00",
+  "actualizado": "2026-12-21T13:09:08-05:00",
   "clima": {
     "ahora": {
-      "temp": 17.6,
-      "humedad": 80,
-      "lluvia": 0,
-      "codigo": 1,
-      "viento": 1.1
+      "temp": 28.4,
+      "humedad": 42,
+      "lluvia": 0.03,
+      "codigo": 51,
+      "viento": 5.8
     },
     "dias": [
       {
         "fecha": "2026-12-21",
-        "max": 28.3,
-        "min": 16.8,
-        "lluvia": 73,
+        "max": 28.5,
+        "min": 17.3,
+        "lluvia": 84,
         "codigo": 51
       },
       {
         "fecha": "2026-12-22",
-        "max": 25.4,
-        "min": 17.1,
-        "lluvia": 92,
-        "codigo": 51
+        "max": 26,
+        "min": 17.2,
+        "lluvia": 80,
+        "codigo": 55
       },
       {
         "fecha": "2026-12-23",
-        "max": 27.2,
-        "min": 16.6,
-        "lluvia": 47,
+        "max": 26.9,
+        "min": 17,
+        "lluvia": 33,
         "codigo": 51
       },
       {
         "fecha": "2026-12-24",
-        "max": 27.2,
-        "min": 17.3,
-        "lluvia": 47,
-        "codigo": 51
+        "max": 27.1,
+        "min": 17.2,
+        "lluvia": 49,
+        "codigo": 53
       }
     ]
   },
@@ -65,6 +65,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
+      "fuente": "Tolima Online",
+      "fecha": "2026-12-18T18:59:14.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "La Patria Manizales. . Daniel Fuentes, jefe de la Unidad de Tránsito, se refirió a las restricciones para movilizarse en el Parque Nacional Natural Los Nevados en esta temporada. \n\n📹 Santiago Rincón ✍🏽",
       "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUVVwT1JtUGhFUXcySlFfZTF3LXhtcllKNHItTmxYTi1PNENHWWJQTDlBZ3hOQlplRFBFTUl5dXc0Vl8wMmN4a3dNTDZFMlJLdTZBWVdpX0tzVE4yaUVUZHZrNkMxWXduSUZEQVFxQWZzZVlIaEh5Qlo1dUxwSUxISFQtZXF3VGNLY0xtSGhtSVpNNEphNk9INmdNeG53TGhnZ2pYTVN0NTMtSTJRX01fRWlIM0JwRHNoOGgxV0FtRm9PSGVEeTNobnVyYXhMVzVnMXFpTHZXX1BNNEdPX2c3Rm9uVXp2Tk5sdjhiOTRpbi0?oc=5",
       "fuente": "Facebook",
@@ -73,11 +81,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
-      "fuente": "Tolima Online",
-      "fecha": "2026-12-18T15:11:05.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
+      "titulo": "Gobernación suspenderá las obras en las vías de Filandia y Buenavista durante la temporada",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGtVZjQ5dnRFSFpNakJsUXE2RnMydVdjc2dscS04WWhISDRmVjhtZXdsZEw5QUx2b0hHZ3ZSdS04N3hibE5VZlZFeTlGTENHWDQ2aTluNHZUN2JvU01MSEVmTldKMVBmcWtkQmZhQmk4azdOR3J1SllHTV9CMkFoYmFOWVE3OUtGRjF4YWh3WWtPMTNNR0ZsdklXU3N2ajROSnlnWVZaMU9xUlV0WXJSZ04zY09HeDMxUzdNT2N6ZllpcUVsN015Vg?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-12-18T05:01:50.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -93,14 +101,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHlOZnkyVDE0YU0tSkRLbHFSYXRKYUJ4dXdUdjlIV1dpekdrNVBJLTVlS0JDSUxVdnE5WjNJaUlVZDFXaHFxR3J4VWNqeUpZWm5zM2VfblNqaGh3RDVYdmJXb2h6bG5FODZISjR6RjN5eDcwLTJkRzlWWVh6Qlk5LXZvTkZneFZTWExXc2xUcG1SQk8wNGpRdVFPenYwS0NRSm1Edmh6aW1qMjFmbGxHWmgtYUloYlFtdk5iUXE3UdIB0wFBVV95cUxNVVBoZjRjZUpPV1dURi1WMTQzVXNLb3RnZmlmbG1WcU00MVFMUFkzamtLTlF0TkhfTHg1eE9qOGgzaW5YR3JBYk9qQUJEYzFpYktZWmVBTVB2ZmlyelNBaG1YOXhlRGQ2VGppSFVWd1phZW04MnJ5SGl5a3BsZHlGRzBrejBhVnBtYzA0Q3VKdWNiSGphTlVqWDN2OUJnRmRpbWd4cDY2d25FNFRUZUhqWThBblh3VkI5d016T0ZjOXpzTUd0em51XzJhNkVDbU8xYjF3?oc=5",
       "fuente": "Caracol Radio",
       "fecha": "2026-12-17T18:38:50.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Pausan obras en accesos a Buenavista y Filandia",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEdxN2Q4dXlRNUtibkFpQVh4U3pzVjE5YlI4V3pSLUVqM1NmZ05NbWpaQ3pNbEM3WU5Ick8zWFRWQzdlLUE4STRwU25zVURwNXgtdUdIeXlKV0draUxRTkpjRkpvVXJxZWFvWklCQnhyaUdRTS0wVXV4MFJ1YTIxc3dRbUNXeTF2aVhraS1B?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-12-17T13:50:23.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
