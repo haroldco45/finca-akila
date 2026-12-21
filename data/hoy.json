@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-20T20:52:05-05:00",
+  "actualizado": "2026-12-21T03:29:29-05:00",
   "clima": {
     "ahora": {
-      "temp": 20.5,
-      "humedad": 72,
+      "temp": 17.6,
+      "humedad": 80,
       "lluvia": 0,
       "codigo": 1,
-      "viento": 3.6
+      "viento": 1.1
     },
     "dias": [
       {
-        "fecha": "2026-12-20",
-        "max": 28.2,
-        "min": 17.8,
-        "lluvia": 41,
-        "codigo": 53
-      },
-      {
         "fecha": "2026-12-21",
-        "max": 28.4,
-        "min": 17,
-        "lluvia": 90,
-        "codigo": 53
+        "max": 28.3,
+        "min": 16.8,
+        "lluvia": 73,
+        "codigo": 51
       },
       {
         "fecha": "2026-12-22",
-        "max": 25.8,
-        "min": 17.3,
-        "lluvia": 90,
-        "codigo": 53
+        "max": 25.4,
+        "min": 17.1,
+        "lluvia": 92,
+        "codigo": 51
       },
       {
         "fecha": "2026-12-23",
-        "max": 26.3,
-        "min": 16.1,
-        "lluvia": 37,
+        "max": 27.2,
+        "min": 16.6,
+        "lluvia": 47,
+        "codigo": 51
+      },
+      {
+        "fecha": "2026-12-24",
+        "max": 27.2,
+        "min": 17.3,
+        "lluvia": 47,
         "codigo": 51
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "TURISMO 2027: ¿ESTÁ PREPARADO EL EJE CAFETERO PARA LO QUE VIENE?",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWpBMWJuNEJtcDExUnhFajlYdEtxNWFRS2tYck9oQXl6RXYwWk1sNnpJSzVXdkJKNzlWVEg2R1d4S01vUnUxVmhMY2tJYnFxN1ZLMVpuRHpicGdrSjF4b2QwTFB5QTR3Q19YdlBnS2RWZDVuZWd1MHhuQmdZUktIRm1IRHlfeHZISE5QQkZKdnltZzdwczVRZmpyOVRaSVVBdXRJ?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-21T03:30:55.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
     {
       "titulo": "Cinco parques temáticos para visitar el Eje Cafetero: así impulsan el turismo",
       "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcm5SOHZWX1VEQnZ3NXo4QURmOTBlbGZobkJvZ20xYkc5bzVPeGF3N1Y4MlQ2NWJ6SEZYRlFRUXBZSlNJSFE2bk9mVy1DVXMxZUYxa0lnS2hsMWdlS2tGYld1WGJCUGdFVmx6UUpWVWtuR3FwZXk5QkIxZ05xdENQQTEwWkF0WjVJeW5tb25MaVM4RWxjejVFdlAtS0NrUzQyLXFGRHVIS3VrS3JJWW1HcFlSLVjSAcgBQVVfeXFMUHRhdl9VM0JBVkN2NEMzNFFJcHNQRHZPU25XMW11U2RSX3A0c0FETzU3NVNSQk9waVkwOXBCd09GdktUS2ozQmNseVRYMVNVclkzM2lrYXU1SmJUZU9zdVlWMVluQkdoM0xtNWVmZHJKNC12WU5nbU5aOE9JUTlVNEJsbzBRdG1Rell5M3lrT2RvQk5KSDJGaUlHNloyN3laX3lMdlR1SzRiNzBvbDlkZHRObVdMRUJUZTVOWGVIX2JLbUFWS3JXLTk?oc=5",
@@ -61,6 +69,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUVVwT1JtUGhFUXcySlFfZTF3LXhtcllKNHItTmxYTi1PNENHWWJQTDlBZ3hOQlplRFBFTUl5dXc0Vl8wMmN4a3dNTDZFMlJLdTZBWVdpX0tzVE4yaUVUZHZrNkMxWXduSUZEQVFxQWZzZVlIaEh5Qlo1dUxwSUxISFQtZXF3VGNLY0xtSGhtSVpNNEphNk9INmdNeG53TGhnZ2pYTVN0NTMtSTJRX01fRWlIM0JwRHNoOGgxV0FtRm9PSGVEeTNobnVyYXhMVzVnMXFpTHZXX1BNNEdPX2c3Rm9uVXp2Tk5sdjhiOTRpbi0?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-12-18T15:31:40.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
+      "fuente": "Tolima Online",
+      "fecha": "2026-12-18T15:11:05.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -94,14 +110,6 @@
       "fuente": "Revista Semana",
       "fecha": "2026-12-17T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El reto del Eje Cafetero para atraer turistas en esta temporada de Navidad tras el terremoto de 7,4",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnBMem5Nb0VvcHJkSDM0bzhTWFo4RFNhODY5dmZRNVN5ZE9Rak43bU1qMkVWS0lUVHl0MHgyX2FMQ09QS2RzWVFFY2RFVWgtVWI4QzkzRUxTT3hBZFZHOHlGLUhHdlgzR2l0WXIwUmtqMlFjS05CSC10SEF2VlprdTBRT2s5OVIyLWc1S2ZJMFhDSkZpNjExN3k5WXM5d2c2aWhrY053NzdoTTVYVTU2T0FldDZfeFlSWUJEYnA1ak5xWnlQVW56Q2JSV0xhV3hEcG5nWkVZd0xxMnJQQnRWLXlVUmkwb2NVRFHSAe8BQVVfeXFMUEdpTURzSGlMZFEwTFhWU29iTmthTlhnNGdRWlVFZ0VLX0czZVNjOEM5M3JuaVZ3QjRpR29RWFI4djFHQVp1bkZzRW1WV2ZvRkxSWldCM29ncXJBSUdYX3RhTU9uUzQ2TXBSa2dhdTU5MURUeDktb20xcEUxVzFndC1pdHdlZlk4cms4a25fMWowSmxENXF6UlJJa0FYVnNXYy1rbjhaNmFMY3RNSTRJSWoxWC0zTGVuYWRReG0xYkdHWGFPZEpRaVF3VFI1Q05vcmw5YWRIc0p4SG9IcXZONS00NHVlR3pKaTFXbktUZ2c?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-15T19:27:58.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -222,14 +230,6 @@
       "fuente": "Facebook",
       "fecha": "2026-11-28T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El Hospital Mental de Filandia se consolida como centro de referencia en salud mental y atención post-sismo del Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdWRnZG1rNGtmTnl6b1hkRlRwMmwyRVBpQUhFSlBqMG1iN19XQThFUnR2TU0yVm9aMXpJUVNWa0NncndRZFJ0UEZUWjZGcnRYMGJZdHU0NjlVNHBNQTlydWtNRlREcWNRMUNKdW5TWEp5WE1fYWdKTVd4OXdmblh6N0kwOWZhZmRyQ2REdm1oUHc0UTRQaTRoVndRNEdkOUxkdm5SMTJOUVZpZmI4clUwMXVJR05LdGpmbXR3UFNlTWlRSjIwUEpPOFdXMUl2Q0ZhOHNyZVhQUjZGcmhIaVVkQWFYLW1LYzQyc3prcTlDWQ?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-11-26T08:00:00.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     }
   ]
