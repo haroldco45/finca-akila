@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-22T10:14:45-05:00",
+  "actualizado": "2026-12-22T15:58:47-05:00",
   "clima": {
     "ahora": {
       "temp": 24.7,
-      "humedad": 54,
-      "lluvia": 0,
-      "codigo": 3,
-      "viento": 5.7
+      "humedad": 59,
+      "lluvia": 0.03,
+      "codigo": 51,
+      "viento": 1
     },
     "dias": [
       {
@@ -46,6 +46,14 @@
       "fuente": "BC Noticias Manizales",
       "fecha": "2026-12-22T12:54:07.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "TURISMO 2027: ¿ESTÁ PREPARADO EL EJE CAFETERO PARA LO QUE VIENE?",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWpBMWJuNEJtcDExUnhFajlYdEtxNWFRS2tYck9oQXl6RXYwWk1sNnpJSzVXdkJKNzlWVEg2R1d4S01vUnUxVmhMY2tJYnFxN1ZLMVpuRHpicGdrSjF4b2QwTFB5QTR3Q19YdlBnS2RWZDVuZWd1MHhuQmdZUktIRm1IRHlfeHZISE5QQkZKdnltZzdwczVRZmpyOVRaSVVBdXRJ?oc=5",
+      "fuente": "El Quindiano",
+      "fecha": "2026-12-21T03:46:04.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -124,7 +132,7 @@
       "titulo": "El municipio del Eje Cafetero que es ideal para los amantes de los lugares poco explorados, un destino con tradición",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEJIZ3V2akVBN1Y0TmhBeHlvVUpfcWR6dkN6ZFlUWTRYSnc1RC1pZEFKZldadHNBdXZJYVZtaUpzSFYxcWE1bGd6X0Y4MzhUOVR2eThKVExfb3JZYjBNMTdVOVk3dHd4dVBQLXQzZ2dINmtMdnotMFpvTEN6NWMxbkRycWk5NWZfelNuVUFGWVZxMzlNOU1WME1nNS1BRlRqb2xsV2VhaG1tYVFacTJVUW83dUJnaEVsbjBMNUUzdXJnRHZUSWZOdEI4NjN0dnFLYnhfZzdwU3FSWS00Ul9XS05FbGtDbktQMGMxVnFxR3M0U0lFLXc?oc=5",
       "fuente": "Revista Semana",
-      "fecha": "2026-12-14T23:27:45.000Z",
+      "fecha": "2026-12-14T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
@@ -185,26 +193,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
-      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
-      "fuente": "RED+ Noticias",
-      "fecha": "2026-12-03T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "Dosquebradas tendrá cierres viales por desfiles, cabalgatas y actividades navideñas en los primeros 12 días de diciembre. Conozca las vías alternas. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVEplaW5SWmZENlp4M09uVjZYY0VqaWVRTnV4ZWF2V2I2d242eDk1SExONXZJdTVuRTZteVFpVzYzbjFUMlJONkNsU1J3Mmh3LThEMFpLWENVbm85UnUxYmZBYS0yN0dGSTNxRW9NRzJ1LWlYTTkxMzUxdDFlM1E2WWRKcWpVUEtzWXFEdldFRzJaeXZyRE02TnVraTJ5bTVxQ0FxSENqUHJmWHFOaEI4NWhQdW9oNzlrZE10cWVDMkh6TE16THNCMk9Dc0dCNGxOOV9FcXBCd2FEbE5ZdUtGLXp0bThyMHdvMEs3NUNiMA?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-12-02T08:00:00.000Z",
-      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Ciudad del Eje Cafetero tendrá cierres viales por desfiles y actividades navideñas: conozca las vías alternas",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1NTOHNKTjJGTHJVVDlhdlJJRXY1UVYtVnlULXRLYjItWDNhRHU1NmpzVFdoMkkwVk1UZGYzY3lrZ1dlU0tUeEhKZUc4TkRyYVRlblN1YUh5RlVUMnNXXzZRYmlXcDZGOWRfd3JMelRVQXZiUDk4STh4UzVCTE5YTnhadnZwaW5QaXZ5MTZOVFFmcHdIMlVsVWw5WHBjSmpoRW1vNE5TOEFGY1U2T0VFYjBfV3RORGI5Sk1PTA?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-01T22:53:50.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
@@ -214,6 +206,14 @@
       "fuente": "Caracol Radio",
       "fecha": "2026-12-01T08:00:00.000Z",
       "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Ciudad del Eje Cafetero tendrá cierres viales por desfiles y actividades navideñas: conozca las vías alternas",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1NTOHNKTjJGTHJVVDlhdlJJRXY1UVYtVnlULXRLYjItWDNhRHU1NmpzVFdoMkkwVk1UZGYzY3lrZ1dlU0tUeEhKZUc4TkRyYVRlblN1YUh5RlVUMnNXXzZRYmlXcDZGOWRfd3JMelRVQXZiUDk4STh4UzVCTE5YTnhadnZwaW5QaXZ5MTZOVFFmcHdIMlVsVWw5WHBjSmpoRW1vNE5TOEFGY1U2T0VFYjBfV3RORGI5Sk1PTA?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-01T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
