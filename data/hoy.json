@@ -1,51 +1,51 @@
 {
-  "actualizado": "2026-12-22T02:26:11-05:00",
+  "actualizado": "2026-12-22T10:14:45-05:00",
   "clima": {
     "ahora": {
-      "temp": 17.3,
-      "humedad": 90,
-      "lluvia": 0.38,
-      "codigo": 80,
-      "viento": 2.1
+      "temp": 24.7,
+      "humedad": 54,
+      "lluvia": 0,
+      "codigo": 3,
+      "viento": 5.7
     },
     "dias": [
       {
         "fecha": "2026-12-22",
-        "max": 26.5,
-        "min": 17.3,
-        "lluvia": 71,
-        "codigo": 80
+        "max": 26.8,
+        "min": 17.9,
+        "lluvia": 67,
+        "codigo": 51
       },
       {
         "fecha": "2026-12-23",
-        "max": 27,
-        "min": 16.8,
-        "lluvia": 43,
+        "max": 27.1,
+        "min": 16.6,
+        "lluvia": 20,
         "codigo": 51
       },
       {
         "fecha": "2026-12-24",
-        "max": 27.5,
+        "max": 28.2,
         "min": 17.4,
         "lluvia": 57,
-        "codigo": 80
+        "codigo": 51
       },
       {
         "fecha": "2026-12-25",
-        "max": 26.3,
-        "min": 16.9,
-        "lluvia": 99,
-        "codigo": 80
+        "max": 26.5,
+        "min": 16.6,
+        "lluvia": 96,
+        "codigo": 81
       }
     ]
   },
   "noticias": [
     {
-      "titulo": "TURISMO 2027: ¿ESTÁ PREPARADO EL EJE CAFETERO PARA LO QUE VIENE?",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWpBMWJuNEJtcDExUnhFajlYdEtxNWFRS2tYck9oQXl6RXYwWk1sNnpJSzVXdkJKNzlWVEg2R1d4S01vUnUxVmhMY2tJYnFxN1ZLMVpuRHpicGdrSjF4b2QwTFB5QTR3Q19YdlBnS2RWZDVuZWd1MHhuQmdZUktIRm1IRHlfeHZISE5QQkZKdnltZzdwczVRZmpyOVRaSVVBdXRJ?oc=5",
-      "fuente": "El Quindiano",
-      "fecha": "2026-12-21T03:30:55.000Z",
-      "tema": "turismo Eje Cafetero",
+      "titulo": "Caldas presenta cuatro campañas para proteger el Parque Nacional Natural Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVM3NUlLanNXY1pyRXdETV8wclpZY0RaYmlNN0o1UUs1VXBtM19IcmZ3aGgwdTUxZzlUTFBSVUtRQUZwSW1UV1ptNllTWUVabFN1UVppVFRHTGtVNXVIc0c0Q1lodXEwaEdUclE1eHhUMEpDa0NubEpDUlZuMGMyUEhsMXktcEo0Z2thS2FEdW54ZDd4Sk9SN1lRM3lEdVNxeHlUMTBYRzVsa1FaQUdveGg5bmNoQQ?oc=5",
+      "fuente": "BC Noticias Manizales",
+      "fecha": "2026-12-22T12:54:07.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -105,6 +105,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "El reto del Eje Cafetero para atraer turistas en esta temporada de Navidad tras el terremoto de 7,4",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnBMem5Nb0VvcHJkSDM0bzhTWFo4RFNhODY5dmZRNVN5ZE9Rak43bU1qMkVWS0lUVHl0MHgyX2FMQ09QS2RzWVFFY2RFVWgtVWI4QzkzRUxTT3hBZFZHOHlGLUhHdlgzR2l0WXIwUmtqMlFjS05CSC10SEF2VlprdTBRT2s5OVIyLWc1S2ZJMFhDSkZpNjExN3k5WXM5d2c2aWhrY053NzdoTTVYVTU2T0FldDZfeFlSWUJEYnA1ak5xWnlQVW56Q2JSV0xhV3hEcG5nWkVZd0xxMnJQQnRWLXlVUmkwb2NVRFHSAe8BQVVfeXFMUEdpTURzSGlMZFEwTFhWU29iTmthTlhnNGdRWlVFZ0VLX0czZVNjOEM5M3JuaVZ3QjRpR29RWFI4djFHQVp1bkZzRW1WV2ZvRkxSWldCM29ncXJBSUdYX3RhTU9uUzQ2TXBSa2dhdTU5MURUeDktb20xcEUxVzFndC1pdHdlZlk4cms4a25fMWowSmxENXF6UlJJa0FYVnNXYy1rbjhaNmFMY3RNSTRJSWoxWC0zTGVuYWRReG0xYkdHWGFPZEpRaVF3VFI1Q05vcmw5YWRIc0p4SG9IcXZONS00NHVlR3pKaTFXbktUZ2c?oc=5",
+      "fuente": "El Tiempo",
+      "fecha": "2026-12-15T19:27:58.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "Consacá, entre los mejores destinos rurales del mundo en 2026",
       "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0t2NWR3aG5rbXJpTnd5d2hWMWp3amZqUGcwcEw3Z2hoby1pcGppTGNacGRhazFVakFHTDZxeTJSVXFvQzZ0ck5uU3F3ZG5sZ2cwbnBOX3g0UUNnUnZ6WFJOVnZrWVZIS3dkUXBMRUlISlQwSm5rSUU0di1oQkZpdkI5NmJtNDBoQzVOTGZtMFVwM29UWlNuX0stQQ?oc=5",
       "fuente": "Revista Diners Colombia",
@@ -124,7 +132,7 @@
       "titulo": "Cinco destinos de montaña para visitar en Colombia | Señal Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQQ253NlRFeFdVeERZMmVncTVoRWFBMXZkdXlkUW1FblVXT2Vva3dUTHFtX3JGa1EtSEFtLU5pXzlKdTQ5bmIyeUt4dHFpZWxRaWx4ak1Gd2xWSGh1RUU4RWFobU5PendlZGdFSU5TZjg4NGpQV2lz0gF7QVVfeXFMT3B3YjFnVWVEajJ3dldCczNQb0R0Z0hmX2tiQ0NxNWJZMmdXNnpudS1fTC1xeVY0MC1fNDNjUmpQcU5SZm9HSk5hQVVqOWlGRENUaTBGSVNPS3RpS0Y5X2ltQTBxa2dZS1hKczNKNHhSWFBUNDBSWl9QRjg4?oc=5",
       "fuente": "Señal Colombia",
-      "fecha": "2026-12-12T04:08:39.000Z",
+      "fecha": "2026-12-11T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -193,19 +201,19 @@
       "idioma": "es"
     },
     {
+      "titulo": "Ciudad del Eje Cafetero tendrá cierres viales por desfiles y actividades navideñas: conozca las vías alternas",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1NTOHNKTjJGTHJVVDlhdlJJRXY1UVYtVnlULXRLYjItWDNhRHU1NmpzVFdoMkkwVk1UZGYzY3lrZ1dlU0tUeEhKZUc4TkRyYVRlblN1YUh5RlVUMnNXXzZRYmlXcDZGOWRfd3JMelRVQXZiUDk4STh4UzVCTE5YTnhadnZwaW5QaXZ5MTZOVFFmcHdIMlVsVWw5WHBjSmpoRW1vNE5TOEFGY1U2T0VFYjBfV3RORGI5Sk1PTA?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-01T22:53:50.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "Personas con varias propiedades beneficiadas con subsidio de arrendamiento por terremoto en Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb2FrNzM2WlI3cWpib2Z2UjlnaEF6T2djRVpoMGRXbExOSWJrWFFjQm5sWGF6S0Jqc0xNM2JBQlpTczJVSk5IaFFORm1vbXNrYlhwS2NxOENSRFBOaVpiRmxzUmFVWWlWZlBpWWNRcEVEQmFhS09MdFI4NWw1WmlNd0trbnZIMWNERWVRaUhLNzcxc193NUQ0R1VqSnNQdkc5Qk5XY0kyTDhrOGNwU0tybk5pWkREOGxFRFJKM2I2REdzbWhTdndMdjIta9IB3wFBVV95cUxPSkNVenkyempmUU1MUlpycW9vYzBBQl9jZVlTcEY4RWFWVWZTLTlQOGphMVZLTjdzenJvbFhXbF9IbWRQTW1xN1J1d0FBaTFPTGVBUElSa1cwRnQ0bUVOSVg3Qlh4UENSbHpqYXRHZzY3SEUyaXppbEpXYkp2TmE0S3BqaUxlT1ZqM2NoSWRKRkt2b1dBeW9rQy1xa2JXWlNsUFptRG9UQjFqMGVpQnllVnlpRnR1LTFBVGtoREhwaThFc0w5d2hvYVV4T1M0cGRmZE8taWJaTGtzSjV2RktR?oc=5",
       "fuente": "Caracol Radio",
       "fecha": "2026-12-01T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Ciudad del Eje Cafetero tendrá cierres viales por desfiles y actividades navideñas: conozca las vías alternas",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1NTOHNKTjJGTHJVVDlhdlJJRXY1UVYtVnlULXRLYjItWDNhRHU1NmpzVFdoMkkwVk1UZGYzY3lrZ1dlU0tUeEhKZUc4TkRyYVRlblN1YUh5RlVUMnNXXzZRYmlXcDZGOWRfd3JMelRVQXZiUDk4STh4UzVCTE5YTnhadnZwaW5QaXZ5MTZOVFFmcHdIMlVsVWw5WHBjSmpoRW1vNE5TOEFGY1U2T0VFYjBfV3RORGI5Sk1PTA?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-01T08:00:00.000Z",
-      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -222,14 +230,6 @@
       "fuente": "La Patria",
       "fecha": "2026-11-29T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "#LoMásVisto | Las exigencias judiciales que prohíben el consumo de licor y obligan a practicar pruebas de alcoholemia a todos los jinetes llevaron a los organizadores a cancelar uno de los eventos más multitudinarios de la Feria de Manizales. La decisión también compromete la atención de más de 180 niños. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObWlKTTJZX2EtMkI3Tk9xN01fZy1YcEZYcDJRSXZ3VVN1ZVZmTXA0RENvaDR5UnR4aHg5ODVJOGlXQWF4R0N6OGpUSEg3S1lQbXZHb2FSbmphM2hybTdQeTVWajIyMEpNcHZnSXM2aGxaSTlhOXVyeW1JLWxVX0F5b2JPOWM2TTJDbXF5bUhjZ3R4QTdreEFZUHJrUEhtR2tBUWJKZUx0bGgzSTNkWnQ0TDVKVWNzR2ZrQXI4bnFDNUJLZ0RPaXFzVVF6Vkk5T3dWVmpDY2Z2SkVQVUdadVJxNUZkVVFXMDlIQ1VxTGhn?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-11-28T08:00:00.000Z",
-      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     }
   ]
