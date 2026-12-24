@@ -1,45 +1,61 @@
 {
-  "actualizado": "2026-12-24T10:50:52-05:00",
+  "actualizado": "2026-12-24T16:04:16-05:00",
   "clima": {
     "ahora": {
-      "temp": 25.8,
-      "humedad": 47,
+      "temp": 28.3,
+      "humedad": 40,
       "lluvia": 0,
       "codigo": 1,
-      "viento": 7.2
+      "viento": 2.8
     },
     "dias": [
       {
         "fecha": "2026-12-24",
-        "max": 28.7,
+        "max": 29.1,
         "min": 17,
         "lluvia": 46,
-        "codigo": 53
+        "codigo": 51
       },
       {
         "fecha": "2026-12-25",
-        "max": 26.1,
-        "min": 17.2,
+        "max": 26.6,
+        "min": 17.4,
         "lluvia": 96,
-        "codigo": 95
+        "codigo": 81
       },
       {
         "fecha": "2026-12-26",
-        "max": 25.4,
-        "min": 16.2,
+        "max": 25.5,
+        "min": 16.7,
         "lluvia": 85,
         "codigo": 53
       },
       {
         "fecha": "2026-12-27",
         "max": 26.2,
-        "min": 16.6,
+        "min": 17.2,
         "lluvia": 69,
         "codigo": 53
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "El Gobierno Nacional invitó a visitar el Eje Cafetero para apoyar la reactivación tras el terremoto",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmRfRlAzcEU3ZzFQSHlkbTFRSE1Qb2FrdzFHbkx4cW1BdFFzN29wZnhlem95NmRhNmdMUkl2eGtkUkkzS1Q4TmMtclpSSXpseHFVRVVZbE5lbm9tQnVwUmM4cmE3R0ZTLVNsVURWdlRMbmJzWDI3Ym1qcnU2dFgzYjB4SWVjUUNWOFB1MFpudmpWNmJ3encyY3hTemRBSjVMZjFnR2hGbjFQUDZSaHdfc0JPcFlhSjhKMUVoeUhYdWl0LUZEbEZ0Z1AxZGw5a1nSAeMBQVVfeXFMTVZTX0Q1WDNrdTZEbkZCdHMySnNiWHpSZTU3OEZXUmpxUk5MWUU5aTJHNnVNLVdwSVlERkg1MFBMLXBVYk85LXNsN0hwSHhNTmR3aDNqM21uTlp5WTF1OWkwU25UTWVlMkxXQ2twODlnYndfbXluVmphNHp1Vm1fVHRwa3RpUFNqSEIta1lJNDVqVjZJRHExM0ZhNm1naEVHV0h1LXowbXp2TlJWcHJYMTZSWmxNTVY4VFdrUG10YU00a0pXVmMxejdCekN2ZXlMeHdsWWdrbHQ5U3NBWE41X2VRdjQ?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-24T20:28:32.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Esta Navidad, disfruta tus Parques Nacionales Naturales",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZ2QzdKU3Z3a1lVSGZWdEczU0Q1blFNejU4Smh5YlpaVTFsYnN3VHdRSHJyTTctYUg5X3llcjllNG80XzZtNl9aQ2hkTWQxYWZBRHZhNDUtSnMxTXJ0eTY4SXU3SXJJc0MyOUhhYjA3VF9kY3NXdWV0aWlQaFRVYnZlVWNHMGt1YW0xM2dOcGh6T3ZVYVVYRExVM1d3WHNobnpRdjVwWFh2ZkxZdC0zcV9MWQ?oc=5",
+      "fuente": "Parques Nacionales Naturales de Colombia",
+      "fecha": "2026-12-24T18:15:22.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "Parques y UNGRD refuerzan respuesta ante emergencias",
       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVBJLUJMeUowNFp3TjY4NVozbmlLYlFDOGltSWlkY0dqYVYwblM4dk1VMHBjYUVNdHVDZ3BiRzFXZWcwdl9EenlNMndxbnp5ZnJvcExhOTFxd1Nla3FXTlFHVmRxSlBXbENHTm9EZDR4SHgycW9VNDJsRVBRUWptVXRsNFFEemdYei1pbUQxQ1BiTXBkR1lDeW1yLU5Mbk02VzFnZg?oc=5",
@@ -49,11 +65,27 @@
       "idioma": "es"
     },
     {
+      "titulo": "Vía Manizales - Murillo: pico y placa para la próxima semana, 28 de diciembre del 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ01CMWd5YlJfYkhPY1F6bHBGTWJkMDZ1SUxXUVVPdFVoeDNfMHdpTXJjYVNUTFB6dUtWZ19TaGZ4Y3M0LUFDcEpEWG0xakE0WTJCcEJ6NnNOU2Y0d0lmMU9QMkFsUm8wQV9ReHVDMlpxRmVDQmVBNzR6OHFsVjN6OUFHTHR1cXpOV04yLV9QZHFrV2JWSFRjS2pISXFySjd4MVFzZnVnaVB0MHNEUkdN?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-23T18:43:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "El Quindío reporta que más del 97 % de su oferta turística opera con normalidad y proyecta una ocupación de entre el 75 % y el 80 % para fin de año.🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUGh1QWdfa29vdEhVNktLX0xyUXJtTHFrcGhNVldWODM3TDluTUd3Rmt5N1o1eEpBY1BSTU16MkJfMXlDSnpwODRmMkI1ekNpNUNQamtmcmVwdHI5ZkxRQ3RmWHkwQkVHUTFTZWNzeVY2NmU1QXdKd1BKdGZRODdDeWxLaEQwSHJ3T0wwbUZIUGxULXpnOTdTVXhXR3YxbEhVcHBXTXhYdk1LN3NvWjZoWkpOZGNsN1E4ZnhUcDhUZ25Yb1NXeDBXbzd4NjZidkZwOTU2ZmVWM3BvR21abVFObEx6U1dITzdpc2d4c0VCSlZ0Z2F3N0E?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-12-22T23:42:20.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "La restricción aplica de 5:00 a.m. a 4:00 p.m. vía Manizales-Murillo: así funcionará el pico y placa ambiental. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUWxFYUowazlhaTV2WXZpOXktQ3NzbGZvVFFFeVdBNHhjMlJNUnEtQlZRYXlpanExdE84NDVBODVsR2sxenA5Uk5uR1dWbkxBT0h6ZURvdW9QTlhzd3NIM2I4dldEU2tpTFlBTU5LOC02LXZEdUM4a2pndDBzTDRFalMtZUxNeGhiV3laVUpwMVZfZV9QcnpyLXlWNEV0Q0VtVWdCcjQ2VGh3WGFobjB1eWdZTkY2MkhmRk1GQjRnUHV2NHVfZ2h1TThackNvdVltaWlWZlYyY2RReEwyZG1NV1VIN2lLTjhteE5fdEZ2TzJ2UlFZZEpzM3EzdlU?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-22T18:59:42.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -78,30 +110,6 @@
       "fuente": "El Espectador",
       "fecha": "2026-12-19T20:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "¿Sube a Los Nevados en diciembre o en Ferias? Cambia el pico y placa y cuatro animales le enseñan a cuidarlos",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZ2TW9ENjJLTERmNHVydHBPSGRtQWlYSF9FeGZFQndvZTByLW5pd2t6VlhSQ0hIa280LXlOa2gtcVZuSTVUU0pvcEc3eW5mY1RBNHhTX0VjUThZcHdTQWM1M2thV25Bd0kwRkdZdWJuYWtNdy1jRzVySHpFZHFzTmlaLTQ5X283WjgwQnMtbEZPYjYwbGFyWnMyWjF0b1AydkI5WkRfRkJVUEkzbV9KMWtpV0RMU184?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-19T18:02:46.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Turismo en el Eje Cafetero busca reactivarse para fin de año",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTdLeDV3TVZSS25xYW1ZLXBWX21MZElvOWNtdGhxRmFNSlpEQUJYWklRQXVGa091cGExdGNwUTU2MHJJUG5zUDh0RU9sY1VLR0JYVll0RVFoNjlKN0gzY2V4bmR6ZEw5T1VhcDVrUFRndmRDY2hmYnJtUVk1cG1DcUtHbk9JampmN3kyVTI0X1dZXzZTNWNhaUdndjhDZ9IBqAFBVV95cUxONVJ1aW1ldjZVWERpNklIS01qWEpyZnRDSFJGOV9uWTE2MWxJdnQxYW9tcmdCMUVXckdHd29UWTJPcGFnenZqZFZpZGlzLXZGNW53ZGh4MjdDa3IxMWVGZVNURzQ1R1hLZHh3cDBXdG9xR0JmM1dja0xPbFlQM1JuazJjRFBRZFlVNlJXa2dTUUY5aGRucnlGUkI4Z29EdWxmUWtBNFB5a3M?oc=5",
-      "fuente": "Diario Occidente",
-      "fecha": "2026-12-19T13:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La Patria Manizales. . Daniel Fuentes, jefe de la Unidad de Tránsito, se refirió a las restricciones para movilizarse en el Parque Nacional Natural Los Nevados en esta temporada. \n\n📹 @santiagoelrin",
-      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTXpPUGx4bHFNSHp0S1NqSnFWU0tabFRtcDhyeEZLdjBGT2JRNHlZczRsNVJJVWhKMkM5WkpwSlRKVFRGck1Gbkg4SEdmbmdIRlpVUWNQeEM2NGlzdGRZMk5LLUhDX2xzOWstR2xRdVBSQzZ3d2VVb1pXSWEteFVvV3hTbU0xa183ekNqYVhlbXkwaHN1LXhjMlluemZiczc1cUtGWHQzdzgzdTRLcTdOSll2bEh1dm5McVlYT2pTbUp1Y0F4Ty1PNnoxalRfNzBLbmVLazE0czBHYkZtdThleVBUcC01c0hCRHM1ejNvRHM?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-18T15:15:12.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -132,8 +140,16 @@
       "titulo": "El reto del Eje Cafetero para atraer turistas en esta temporada de Navidad tras el terremoto de 7,4",
       "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnBMem5Nb0VvcHJkSDM0bzhTWFo4RFNhODY5dmZRNVN5ZE9Rak43bU1qMkVWS0lUVHl0MHgyX2FMQ09QS2RzWVFFY2RFVWgtVWI4QzkzRUxTT3hBZFZHOHlGLUhHdlgzR2l0WXIwUmtqMlFjS05CSC10SEF2VlprdTBRT2s5OVIyLWc1S2ZJMFhDSkZpNjExN3k5WXM5d2c2aWhrY053NzdoTTVYVTU2T0FldDZfeFlSWUJEYnA1ak5xWnlQVW56Q2JSV0xhV3hEcG5nWkVZd0xxMnJQQnRWLXlVUmkwb2NVRFHSAe8BQVVfeXFMUEdpTURzSGlMZFEwTFhWU29iTmthTlhnNGdRWlVFZ0VLX0czZVNjOEM5M3JuaVZ3QjRpR29RWFI4djFHQVp1bkZzRW1WV2ZvRkxSWldCM29ncXJBSUdYX3RhTU9uUzQ2TXBSa2dhdTU5MURUeDktb20xcEUxVzFndC1pdHdlZlk4cms4a25fMWowSmxENXF6UlJJa0FYVnNXYy1rbjhaNmFMY3RNSTRJSWoxWC0zTGVuYWRReG0xYkdHWGFPZEpRaVF3VFI1Q05vcmw5YWRIc0p4SG9IcXZONS00NHVlR3pKaTFXbktUZ2c?oc=5",
       "fuente": "El Tiempo",
-      "fecha": "2026-12-15T19:27:58.000Z",
+      "fecha": "2026-12-15T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
+      "fuente": "Risaraldahoy.com",
+      "fecha": "2026-12-15T02:38:36.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -149,14 +165,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQQ253NlRFeFdVeERZMmVncTVoRWFBMXZkdXlkUW1FblVXT2Vva3dUTHFtX3JGa1EtSEFtLU5pXzlKdTQ5bmIyeUt4dHFpZWxRaWx4ak1Gd2xWSGh1RUU4RWFobU5PendlZGdFSU5TZjg4NGpQV2lz0gF7QVVfeXFMT3B3YjFnVWVEajJ3dldCczNQb0R0Z0hmX2tiQ0NxNWJZMmdXNnpudS1fTC1xeVY0MC1fNDNjUmpQcU5SZm9HSk5hQVVqOWlGRENUaTBGSVNPS3RpS0Y5X2ltQTBxa2dZS1hKczNKNHhSWFBUNDBSWl9QRjg4?oc=5",
       "fuente": "Señal Colombia",
       "fecha": "2026-12-11T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Siete paisajes de Suramérica iluminan las noches de Monserrate en ‘Navidad Andina’",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONXhEMW5iZ3ZWZEVkY1RaOEk0UFF3STFKRW94U1hXVERtdFZwMmR5SHpFTExDcjFQek41bFcxZTA4RjVOOUdvZjNDbjNNX1FFWGVKUS0yUlloWFRlcHVFM1F2b19UNi11ZDFlVnh3T3JZWmdORXNHSlA2UE5hclk3T2RWbU93eHIwekFWMWN1b3Rhc3kyLUpudFNPN09wa3RpNG9jbVlVeU9OVG44VGZKMzR3?oc=5",
-      "fuente": "Instituto Distrital de Turismo",
-      "fecha": "2026-12-10T22:09:25.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -190,14 +198,6 @@
       "fuente": "Minuto30",
       "fecha": "2026-12-09T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El Cuerpo Oficial de Bomberos de Manizales se capacitó en rescate de alta montaña: “Una formación exigente, en condiciones reales”",
-      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVXViRWZYdERqNVN4Rkp1NkFsSFpUbmdpenU5Y0xoZDVLbUVJcVV6cjlEaG83dkxJN1JuXzQ2cllJUFd6blNpbTRwaloycWFBQmF6cURMdDUwV0VIdS1CUmdLVjlJZEhJQ0hwTWRxeGVvQUdfa2RyeHFWV2ViWHJXQWVyN0lZMEN3UzhSQUdFMVo2U1dfWk9MRkRiQXRBLXk1Wk1zVzdvaXFOVC1PcHFCTUJsWjdwVGFpQVNVTy1qYkNtWmI4Vzc4cUdKY2pRWnF6MFNEOGdrT3NVRUFRbVlqZ1VFS1Z1RGZTMTJVNHFMaXhRSzg2RXVRVFhqX1c2SnV60gGbAkFVX3lxTE4zSEJQTl9SWjhkZ3MxNTRWS2FManV0VkQ0V2VQYjVpVlRlVUdZV01UeXNaQmxTOVk2TloyYi0wd2ZJUGR3UkxCVUk5Q25FLXAzZHctQ3pnNWdMSGxxTDBDQ1BBYmZ2bjIxRzBIWllYTDlBWlRiVjBsMXdDZDRJVE5vbjZqVklWV19PMkl4emc4el8zLU4xR0RseFZ6WFhFbzBjd3NwMk85NlRNRk5iSzd3dEFmS3RudWt6ZjI2WVRJWWNKUmZ2TnM2eUVtUmVqQzczblE1bXJ2RGVKbVlDdWprZEpPVFNDellCUWZ2VGN0YXdzUFJZVkFlNjlnQnUzRnBzWExFejBpR0l6SmJTNWFJcTZUbFlvcVNoYzQ?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
