@@ -1,40 +1,40 @@
 {
-  "actualizado": "2026-12-23T20:42:10-05:00",
+  "actualizado": "2026-12-24T03:22:54-05:00",
   "clima": {
     "ahora": {
-      "temp": 20.3,
-      "humedad": 72,
+      "temp": 17.4,
+      "humedad": 74,
       "lluvia": 0,
-      "codigo": 3,
-      "viento": 3.5
+      "codigo": 0,
+      "viento": 1.4
     },
     "dias": [
       {
-        "fecha": "2026-12-23",
-        "max": 27.3,
-        "min": 17.4,
-        "lluvia": 49,
-        "codigo": 3
-      },
-      {
         "fecha": "2026-12-24",
-        "max": 28,
-        "min": 16.2,
-        "lluvia": 35,
+        "max": 28.2,
+        "min": 16.4,
+        "lluvia": 29,
         "codigo": 51
       },
       {
         "fecha": "2026-12-25",
-        "max": 27.1,
-        "min": 16.9,
-        "lluvia": 89,
-        "codigo": 81
+        "max": 26.6,
+        "min": 17.1,
+        "lluvia": 78,
+        "codigo": 95
       },
       {
         "fecha": "2026-12-26",
-        "max": 25,
-        "min": 16.3,
-        "lluvia": 75,
+        "max": 24.5,
+        "min": 16.1,
+        "lluvia": 76,
+        "codigo": 51
+      },
+      {
+        "fecha": "2026-12-27",
+        "max": 26.5,
+        "min": 17,
+        "lluvia": 79,
         "codigo": 53
       }
     ]
@@ -65,14 +65,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Aerolíneas fortalecen la conectividad aérea del Eje Cafetero con nuevas rutas y más frecuencias",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEszVEpPbHZGX01rSjlnOWJhY2tLQ2dxVzFYS05NSU1sQWd4b3R3V00zTnZUZkRrZndtS1h4X1lCWkRiUThzY1VwVXdlSjIxVTE4Z3BsZEN1aTVEYWhoenFOVWJTMHUxRjEwRFQ3TWNwUjBQOTdpbTczSEtLXzd0dUplUXcwLUNTNklpaEFSQ0NsUnVwaXBGTExKZjI3SGtWVVQtQ21JVEY0Qy1vZUEzZ3RxX1hSMmhBSnhEWUhRQ3RkcV9WYlkyN2t30gHeAUFVX3lxTFA2MkZjb2pMNnJqUjlwYVVEbTRCc285dzAybFJqTy1PTXFCZm5PaXhsTGdxLVBpQXBXUEFpaTNYODB1cno3Zndndm1wWk9EbUl2dWNlYlQtelMxRkxKR2RPbnhMRnB2WXdrX2NhYUlLT3lEaTZZY2UzeS1jeFJHM2RDUHo2VGtpald0WmlyUEVnaGMxaWJiZWM5akNsSGJVVmhUM19qZ2wzZW5udUw4cnlvVTJueVgzMl9oNHdKcDVzMnAwYVhhSkR3U3FGT2dTRmh0bW95QXJKTUZTRkRWZw?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-22T14:23:42.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "Caldas presenta cuatro campañas para proteger el Parque Nacional Natural Los Nevados",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVM3NUlLanNXY1pyRXdETV8wclpZY0RaYmlNN0o1UUs1VXBtM19IcmZ3aGgwdTUxZzlUTFBSVUtRQUZwSW1UV1ptNllTWUVabFN1UVppVFRHTGtVNXVIc0c0Q1lodXEwaEdUclE1eHhUMEpDa0NubEpDUlZuMGMyUEhsMXktcEo0Z2thS2FEdW54ZDd4Sk9SN1lRM3lEdVNxeHlUMTBYRzVsa1FaQUdveGg5bmNoQQ?oc=5",
       "fuente": "BC Noticias Manizales",
@@ -94,6 +86,14 @@
       "fuente": "La Patria",
       "fecha": "2026-12-19T18:02:46.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Turismo en el Eje Cafetero busca reactivarse para fin de año",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTdLeDV3TVZSS25xYW1ZLXBWX21MZElvOWNtdGhxRmFNSlpEQUJYWklRQXVGa091cGExdGNwUTU2MHJJUG5zUDh0RU9sY1VLR0JYVll0RVFoNjlKN0gzY2V4bmR6ZEw5T1VhcDVrUFRndmRDY2hmYnJtUVk1cG1DcUtHbk9JampmN3kyVTI0X1dZXzZTNWNhaUdndjhDZ9IBqAFBVV95cUxONVJ1aW1ldjZVWERpNklIS01qWEpyZnRDSFJGOV9uWTE2MWxJdnQxYW9tcmdCMUVXckdHd29UWTJPcGFnenZqZFZpZGlzLXZGNW53ZGh4MjdDa3IxMWVGZVNURzQ1R1hLZHh3cDBXdG9xR0JmM1dja0xPbFlQM1JuazJjRFBRZFlVNlJXa2dTUUY5aGRucnlGUkI4Z29EdWxmUWtBNFB5a3M?oc=5",
+      "fuente": "Diario Occidente",
+      "fecha": "2026-12-19T13:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -129,11 +129,19 @@
       "idioma": "es"
     },
     {
-      "titulo": "El municipio del Eje Cafetero que es ideal para los amantes de los lugares poco explorados, un destino con tradición",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEJIZ3V2akVBN1Y0TmhBeHlvVUpfcWR6dkN6ZFlUWTRYSnc1RC1pZEFKZldadHNBdXZJYVZtaUpzSFYxcWE1bGd6X0Y4MzhUOVR2eThKVExfb3JZYjBNMTdVOVk3dHd4dVBQLXQzZ2dINmtMdnotMFpvTEN6NWMxbkRycWk5NWZfelNuVUFGWVZxMzlNOU1WME1nNS1BRlRqb2xsV2VhaG1tYVFacTJVUW83dUJnaEVsbjBMNUUzdXJnRHZUSWZOdEI4NjN0dnFLYnhfZzdwU3FSWS00Ul9XS05FbGtDbktQMGMxVnFxR3M0U0lFLXc?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-14T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
+      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
+      "fuente": "Risaraldahoy.com",
+      "fecha": "2026-12-15T02:38:36.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El agua que baja de los nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUERSZGV3YTRkdDJtbE1CM0NYUS1Vc0lrdkRoOV9mdlg4Vk0yNDAxZW1jd1hfVkh2T2NDMUkySkZ4ZzRUaTRHdzFLdjBaSl9NSHRiNnRJa2Z5LTdDdDcxLUd5LXRnLTBuc0hWbVJ4Q2VMRlpTV0JXVGdaN3ZKV2R5NlRMQU9UZHRRZmhQZ0V1d3pNLU5X?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-12T00:33:22.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -222,14 +230,6 @@
       "fuente": "Caracol Radio",
       "fecha": "2026-12-01T08:00:00.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Ciudad del Eje Cafetero tendrá cierres viales por desfiles y actividades navideñas: conozca las vías alternas",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1NTOHNKTjJGTHJVVDlhdlJJRXY1UVYtVnlULXRLYjItWDNhRHU1NmpzVFdoMkkwVk1UZGYzY3lrZ1dlU0tUeEhKZUc4TkRyYVRlblN1YUh5RlVUMnNXXzZRYmlXcDZGOWRfd3JMelRVQXZiUDk4STh4UzVCTE5YTnhadnZwaW5QaXZ5MTZOVFFmcHdIMlVsVWw5WHBjSmpoRW1vNE5TOEFGY1U2T0VFYjBfV3RORGI5Sk1PTA?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-01T08:00:00.000Z",
-      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     }
   ]
