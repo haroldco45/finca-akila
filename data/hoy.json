@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-23T16:06:58-05:00",
+  "actualizado": "2026-12-23T20:42:10-05:00",
   "clima": {
     "ahora": {
-      "temp": 27,
-      "humedad": 49,
+      "temp": 20.3,
+      "humedad": 72,
       "lluvia": 0,
-      "codigo": 2,
-      "viento": 3.9
+      "codigo": 3,
+      "viento": 3.5
     },
     "dias": [
       {
         "fecha": "2026-12-23",
-        "max": 28,
+        "max": 27.3,
         "min": 17.4,
         "lluvia": 49,
         "codigo": 3
       },
       {
         "fecha": "2026-12-24",
-        "max": 28.4,
-        "min": 17,
-        "lluvia": 50,
+        "max": 28,
+        "min": 16.2,
+        "lluvia": 35,
         "codigo": 51
       },
       {
         "fecha": "2026-12-25",
-        "max": 26.9,
-        "min": 16.5,
-        "lluvia": 93,
-        "codigo": 80
+        "max": 27.1,
+        "min": 16.9,
+        "lluvia": 89,
+        "codigo": 81
       },
       {
         "fecha": "2026-12-26",
-        "max": 25.4,
-        "min": 16.9,
-        "lluvia": 78,
+        "max": 25,
+        "min": 16.3,
+        "lluvia": 75,
         "codigo": 53
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Parques y UNGRD refuerzan respuesta ante emergencias",
+      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVBJLUJMeUowNFp3TjY4NVozbmlLYlFDOGltSWlkY0dqYVYwblM4dk1VMHBjYUVNdHVDZ3BiRzFXZWcwdl9EenlNMndxbnp5ZnJvcExhOTFxd1Nla3FXTlFHVmRxSlBXbENHTm9EZDR4SHgycW9VNDJsRVBRUWptVXRsNFFEemdYei1pbUQxQ1BiTXBkR1lDeW1yLU5Mbk02VzFnZg?oc=5",
+      "fuente": "Parques Nacionales Naturales de Colombia",
+      "fecha": "2026-12-23T23:31:09.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "El Quindío reporta que más del 97 % de su oferta turística opera con normalidad y proyecta una ocupación de entre el 75 % y el 80 % para fin de año.🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUGh1QWdfa29vdEhVNktLX0xyUXJtTHFrcGhNVldWODM3TDluTUd3Rmt5N1o1eEpBY1BSTU16MkJfMXlDSnpwODRmMkI1ekNpNUNQamtmcmVwdHI5ZkxRQ3RmWHkwQkVHUTFTZWNzeVY2NmU1QXdKd1BKdGZRODdDeWxLaEQwSHJ3T0wwbUZIUGxULXpnOTdTVXhXR3YxbEhVcHBXTXhYdk1LN3NvWjZoWkpOZGNsN1E4ZnhUcDhUZ25Yb1NXeDBXbzd4NjZidkZwOTU2ZmVWM3BvR21abVFObEx6U1dITzdpc2d4c0VCSlZ0Z2F3N0E?oc=5",
@@ -57,19 +65,19 @@
       "idioma": "es"
     },
     {
+      "titulo": "Aerolíneas fortalecen la conectividad aérea del Eje Cafetero con nuevas rutas y más frecuencias",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEszVEpPbHZGX01rSjlnOWJhY2tLQ2dxVzFYS05NSU1sQWd4b3R3V00zTnZUZkRrZndtS1h4X1lCWkRiUThzY1VwVXdlSjIxVTE4Z3BsZEN1aTVEYWhoenFOVWJTMHUxRjEwRFQ3TWNwUjBQOTdpbTczSEtLXzd0dUplUXcwLUNTNklpaEFSQ0NsUnVwaXBGTExKZjI3SGtWVVQtQ21JVEY0Qy1vZUEzZ3RxX1hSMmhBSnhEWUhRQ3RkcV9WYlkyN2t30gHeAUFVX3lxTFA2MkZjb2pMNnJqUjlwYVVEbTRCc285dzAybFJqTy1PTXFCZm5PaXhsTGdxLVBpQXBXUEFpaTNYODB1cno3Zndndm1wWk9EbUl2dWNlYlQtelMxRkxKR2RPbnhMRnB2WXdrX2NhYUlLT3lEaTZZY2UzeS1jeFJHM2RDUHo2VGtpald0WmlyUEVnaGMxaWJiZWM5akNsSGJVVmhUM19qZ2wzZW5udUw4cnlvVTJueVgzMl9oNHdKcDVzMnAwYVhhSkR3U3FGT2dTRmh0bW95QXJKTUZTRkRWZw?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-22T14:23:42.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "Caldas presenta cuatro campañas para proteger el Parque Nacional Natural Los Nevados",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVM3NUlLanNXY1pyRXdETV8wclpZY0RaYmlNN0o1UUs1VXBtM19IcmZ3aGgwdTUxZzlUTFBSVUtRQUZwSW1UV1ptNllTWUVabFN1UVppVFRHTGtVNXVIc0c0Q1lodXEwaEdUclE1eHhUMEpDa0NubEpDUlZuMGMyUEhsMXktcEo0Z2thS2FEdW54ZDd4Sk9SN1lRM3lEdVNxeHlUMTBYRzVsa1FaQUdveGg5bmNoQQ?oc=5",
       "fuente": "BC Noticias Manizales",
       "fecha": "2026-12-22T12:54:07.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Jóvenes de siete países culminan intercambio internacional sobre turismo sostenible y desarrollo comunitario",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVmtwZ0ItendhVjJhNDZYTFlPNThOSk9MckN6Wk5MX3cwaXNGSEZjcnlhVW56UUNqSFVkU2p5RzBsMjUycVotWmZiVWs5WlZlT3JNUi1WcEJGYVJqX0hFS0NPbUZucUVEYXdidFVGX0NhRXRFYzRqN3F1akUwTm1WQktfY3VrNWRWTHhDNUhhZGIwZWdFVlBsWXpFNlRzLUhWczZISWdyQ1ZvUERKcHZid1JQSWZNQXZCcVN2NVVBSzkzb2czMTNZWHpNcUdUZkVCWjVLYjc4aWw1SXM?oc=5",
-      "fuente": "OIM Colombia",
-      "fecha": "2026-12-21T19:48:51.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -97,10 +105,18 @@
       "idioma": "es"
     },
     {
-      "titulo": "Este fue el pueblo colombiano que se metió entre los más importantes del mundo y no está en Antioquia",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEhfcXFWcEk2XzhUbFhwbC1kbDAtUUNSTHhyTUc4ZGpQMUZoRlJxMzRyQU0tel9kQ2hJOEZGdXk0TE85N0k1cVA4ZzItQlFRQmpvTk52NFVwSVk1RzNTM3JPLTlFSFpyQ0gxTTZCc2lvcV9tTUFsRUNjeWpwSXlrdDh6VlhCNFJ6bXBIX25BV1ZFM1ppWHJYdVQ4eVh0Tm1QLXRfMTBGR0dpWl9jdHBGQkE1LTA3ckNOdXRfaVptMFVOVHk5Ni1oVQ?oc=5",
-      "fuente": "Las2orillas",
-      "fecha": "2026-12-17T20:04:13.000Z",
+      "titulo": "Obras en las vías de municipios del Eje Cafetero tendrán una pausa durante la temporada turística",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzlLZW9uYVVmNndpQ0J0d05TVF9YVzNjaDJyZlY5XzFGWXZMZ3pqWHYxNGlzSHpDanoxQWpmaGZyelhYNjAwYU95MWo3aldVNkVQS0VhMll0dGdvNVctT1RsYzFOYlVDSlhSMGhWM29sMjc4WWx5Mm5nWUpyYXN6RVotbHAwVjVweGttRTlIYUF3ZC02ZV9kNEprM25FTkRETDVKUUJ1TlNiX0R0QjVQd1dtLUtGZw?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-18T14:49:57.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Gobernación suspenderá las obras en las vías de Filandia y Buenavista durante la temporada",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGtVZjQ5dnRFSFpNakJsUXE2RnMydVdjc2dscS04WWhISDRmVjhtZXdsZEw5QUx2b0hHZ3ZSdS04N3hibE5VZlZFeTlGTENHWDQ2aTluNHZUN2JvU01MSEVmTldKMVBmcWtkQmZhQmk4azdOR3J1SllHTV9CMkFoYmFOWVE3OUtGRjF4YWh3WWtPMTNNR0ZsdklXU3N2ajROSnlnWVZaMU9xUlV0WXJSZ04zY09HeDMxUzdNT2N6ZllpcUVsN015Vg?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-12-18T05:01:50.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -118,14 +134,6 @@
       "fuente": "Revista Semana",
       "fecha": "2026-12-14T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El agua que baja de los nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUERSZGV3YTRkdDJtbE1CM0NYUS1Vc0lrdkRoOV9mdlg4Vk0yNDAxZW1jd1hfVkh2T2NDMUkySkZ4ZzRUaTRHdzFLdjBaSl9NSHRiNnRJa2Z5LTdDdDcxLUd5LXRnLTBuc0hWbVJ4Q2VMRlpTV0JXVGdaN3ZKV2R5NlRMQU9UZHRRZmhQZ0V1d3pNLU5X?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-12T00:33:22.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -220,14 +228,6 @@
       "titulo": "Ciudad del Eje Cafetero tendrá cierres viales por desfiles y actividades navideñas: conozca las vías alternas",
       "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1NTOHNKTjJGTHJVVDlhdlJJRXY1UVYtVnlULXRLYjItWDNhRHU1NmpzVFdoMkkwVk1UZGYzY3lrZ1dlU0tUeEhKZUc4TkRyYVRlblN1YUh5RlVUMnNXXzZRYmlXcDZGOWRfd3JMelRVQXZiUDk4STh4UzVCTE5YTnhadnZwaW5QaXZ5MTZOVFFmcHdIMlVsVWw5WHBjSmpoRW1vNE5TOEFGY1U2T0VFYjBfV3RORGI5Sk1PTA?oc=5",
       "fuente": "La Patria",
-      "fecha": "2026-12-01T08:00:00.000Z",
-      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Ciudadanos cuestionan el regreso de las cabalgatas a Ibagué",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWllUUG44a2dzTkZfWXZWdE11MTdyc194eWhtY0FNNDRIeG9TYmd4ZExqekttTWE2aDBLa2FqZDFpc0ZaSU41bW5oTDhKX2h4dklrbDhyZGZKUmxrMkR2UWNWbzZHVTFlOW1ZRjZLVkpKbFlnOVdZMVlYbzU0clpWUkZRWkVyTjRUcUlsZ3ZUZHQ?oc=5",
-      "fuente": "El Olfato",
       "fecha": "2026-12-01T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
