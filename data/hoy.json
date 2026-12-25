@@ -1,59 +1,59 @@
 {
-  "actualizado": "2026-12-24T16:04:16-05:00",
+  "actualizado": "2026-12-24T20:33:49-05:00",
   "clima": {
     "ahora": {
-      "temp": 28.3,
-      "humedad": 40,
+      "temp": 20.4,
+      "humedad": 65,
       "lluvia": 0,
       "codigo": 1,
-      "viento": 2.8
+      "viento": 2.9
     },
     "dias": [
       {
         "fecha": "2026-12-24",
-        "max": 29.1,
+        "max": 28.2,
         "min": 17,
-        "lluvia": 46,
+        "lluvia": 41,
         "codigo": 51
       },
       {
         "fecha": "2026-12-25",
-        "max": 26.6,
-        "min": 17.4,
-        "lluvia": 96,
-        "codigo": 81
+        "max": 27.2,
+        "min": 16.8,
+        "lluvia": 94,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-26",
-        "max": 25.5,
-        "min": 16.7,
-        "lluvia": 85,
-        "codigo": 53
+        "max": 26.2,
+        "min": 15,
+        "lluvia": 74,
+        "codigo": 51
       },
       {
         "fecha": "2026-12-27",
-        "max": 26.2,
-        "min": 17.2,
-        "lluvia": 69,
-        "codigo": 53
+        "max": 26,
+        "min": 17,
+        "lluvia": 73,
+        "codigo": 55
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Esta Navidad, disfruta tus Parques Nacionales Naturales",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZ2QzdKU3Z3a1lVSGZWdEczU0Q1blFNejU4Smh5YlpaVTFsYnN3VHdRSHJyTTctYUg5X3llcjllNG80XzZtNl9aQ2hkTWQxYWZBRHZhNDUtSnMxTXJ0eTY4SXU3SXJJc0MyOUhhYjA3VF9kY3NXdWV0aWlQaFRVYnZlVWNHMGt1YW0xM2dOcGh6T3ZVYVVYRExVM1d3WHNobnpRdjVwWFh2ZkxZdC0zcV9MWQ?oc=5",
+      "fuente": "Parques Nacionales Naturales de Colombia",
+      "fecha": "2026-12-24T22:16:04.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "El Gobierno Nacional invitó a visitar el Eje Cafetero para apoyar la reactivación tras el terremoto",
       "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmRfRlAzcEU3ZzFQSHlkbTFRSE1Qb2FrdzFHbkx4cW1BdFFzN29wZnhlem95NmRhNmdMUkl2eGtkUkkzS1Q4TmMtclpSSXpseHFVRVVZbE5lbm9tQnVwUmM4cmE3R0ZTLVNsVURWdlRMbmJzWDI3Ym1qcnU2dFgzYjB4SWVjUUNWOFB1MFpudmpWNmJ3encyY3hTemRBSjVMZjFnR2hGbjFQUDZSaHdfc0JPcFlhSjhKMUVoeUhYdWl0LUZEbEZ0Z1AxZGw5a1nSAeMBQVVfeXFMTVZTX0Q1WDNrdTZEbkZCdHMySnNiWHpSZTU3OEZXUmpxUk5MWUU5aTJHNnVNLVdwSVlERkg1MFBMLXBVYk85LXNsN0hwSHhNTmR3aDNqM21uTlp5WTF1OWkwU25UTWVlMkxXQ2twODlnYndfbXluVmphNHp1Vm1fVHRwa3RpUFNqSEIta1lJNDVqVjZJRHExM0ZhNm1naEVHV0h1LXowbXp2TlJWcHJYMTZSWmxNTVY4VFdrUG10YU00a0pXVmMxejdCekN2ZXlMeHdsWWdrbHQ5U3NBWE41X2VRdjQ?oc=5",
       "fuente": "Caracol Radio",
       "fecha": "2026-12-24T20:28:32.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Esta Navidad, disfruta tus Parques Nacionales Naturales",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZ2QzdKU3Z3a1lVSGZWdEczU0Q1blFNejU4Smh5YlpaVTFsYnN3VHdRSHJyTTctYUg5X3llcjllNG80XzZtNl9aQ2hkTWQxYWZBRHZhNDUtSnMxTXJ0eTY4SXU3SXJJc0MyOUhhYjA3VF9kY3NXdWV0aWlQaFRVYnZlVWNHMGt1YW0xM2dOcGh6T3ZVYVVYRExVM1d3WHNobnpRdjVwWFh2ZkxZdC0zcV9MWQ?oc=5",
-      "fuente": "Parques Nacionales Naturales de Colombia",
-      "fecha": "2026-12-24T18:15:22.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -97,6 +97,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
+      "fuente": "Tolima Online",
+      "fecha": "2026-12-22T14:26:07.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Caldas presenta cuatro campañas para proteger el Parque Nacional Natural Los Nevados",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVM3NUlLanNXY1pyRXdETV8wclpZY0RaYmlNN0o1UUs1VXBtM19IcmZ3aGgwdTUxZzlUTFBSVUtRQUZwSW1UV1ptNllTWUVabFN1UVppVFRHTGtVNXVIc0c0Q1lodXEwaEdUclE1eHhUMEpDa0NubEpDUlZuMGMyUEhsMXktcEo0Z2thS2FEdW54ZDd4Sk9SN1lRM3lEdVNxeHlUMTBYRzVsa1FaQUdveGg5bmNoQQ?oc=5",
       "fuente": "BC Noticias Manizales",
@@ -121,14 +129,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Gobernación suspenderá las obras en las vías de Filandia y Buenavista durante la temporada",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGtVZjQ5dnRFSFpNakJsUXE2RnMydVdjc2dscS04WWhISDRmVjhtZXdsZEw5QUx2b0hHZ3ZSdS04N3hibE5VZlZFeTlGTENHWDQ2aTluNHZUN2JvU01MSEVmTldKMVBmcWtkQmZhQmk4azdOR3J1SllHTV9CMkFoYmFOWVE3OUtGRjF4YWh3WWtPMTNNR0ZsdklXU3N2ajROSnlnWVZaMU9xUlV0WXJSZ04zY09HeDMxUzdNT2N6ZllpcUVsN015Vg?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-12-18T05:01:50.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "Por temporada turística, suspenderán obras viales en Filandia y Buenavista en el Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHlOZnkyVDE0YU0tSkRLbHFSYXRKYUJ4dXdUdjlIV1dpekdrNVBJLTVlS0JDSUxVdnE5WjNJaUlVZDFXaHFxR3J4VWNqeUpZWm5zM2VfblNqaGh3RDVYdmJXb2h6bG5FODZISjR6RjN5eDcwLTJkRzlWWVh6Qlk5LXZvTkZneFZTWExXc2xUcG1SQk8wNGpRdVFPenYwS0NRSm1Edmh6aW1qMjFmbGxHWmgtYUloYlFtdk5iUXE3UdIB0wFBVV95cUxNVVBoZjRjZUpPV1dURi1WMTQzVXNLb3RnZmlmbG1WcU00MVFMUFkzamtLTlF0TkhfTHg1eE9qOGgzaW5YR3JBYk9qQUJEYzFpYktZWmVBTVB2ZmlyelNBaG1YOXhlRGQ2VGppSFVWd1phZW04MnJ5SGl5a3BsZHlGRzBrejBhVnBtYzA0Q3VKdWNiSGphTlVqWDN2OUJnRmRpbWd4cDY2d25FNFRUZUhqWThBblh3VkI5d016T0ZjOXpzTUd0em51XzJhNkVDbU8xYjF3?oc=5",
       "fuente": "Caracol Radio",
@@ -142,14 +142,6 @@
       "fuente": "El Tiempo",
       "fecha": "2026-12-15T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
-      "fuente": "Risaraldahoy.com",
-      "fecha": "2026-12-15T02:38:36.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -230,6 +222,14 @@
       "fuente": "Facebook",
       "fecha": "2026-12-02T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Personas con varias propiedades beneficiadas con subsidio de arrendamiento por terremoto en Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb2FrNzM2WlI3cWpib2Z2UjlnaEF6T2djRVpoMGRXbExOSWJrWFFjQm5sWGF6S0Jqc0xNM2JBQlpTczJVSk5IaFFORm1vbXNrYlhwS2NxOENSRFBOaVpiRmxzUmFVWWlWZlBpWWNRcEVEQmFhS09MdFI4NWw1WmlNd0trbnZIMWNERWVRaUhLNzcxc193NUQ0R1VqSnNQdkc5Qk5XY0kyTDhrOGNwU0tybk5pWkREOGxFRFJKM2I2REdzbWhTdndMdjIta9IB3wFBVV95cUxPSkNVenkyempmUU1MUlpycW9vYzBBQl9jZVlTcEY4RWFWVWZTLTlQOGphMVZLTjdzenJvbFhXbF9IbWRQTW1xN1J1d0FBaTFPTGVBUElSa1cwRnQ0bUVOSVg3Qlh4UENSbHpqYXRHZzY3SEUyaXppbEpXYkp2TmE0S3BqaUxlT1ZqM2NoSWRKRkt2b1dBeW9rQy1xa2JXWlNsUFptRG9UQjFqMGVpQnllVnlpRnR1LTFBVGtoREhwaThFc0w5d2hvYVV4T1M0cGRmZE8taWJaTGtzSjV2RktR?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-01T08:00:00.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     }
   ]
