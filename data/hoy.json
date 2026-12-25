@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-24T20:33:49-05:00",
+  "actualizado": "2026-12-25T03:39:24-05:00",
   "clima": {
     "ahora": {
-      "temp": 20.4,
-      "humedad": 65,
+      "temp": 18.1,
+      "humedad": 78,
       "lluvia": 0,
       "codigo": 1,
-      "viento": 2.9
+      "viento": 0.8
     },
     "dias": [
       {
-        "fecha": "2026-12-24",
-        "max": 28.2,
-        "min": 17,
-        "lluvia": 41,
-        "codigo": 51
-      },
-      {
         "fecha": "2026-12-25",
-        "max": 27.2,
-        "min": 16.8,
-        "lluvia": 94,
+        "max": 27.9,
+        "min": 16.9,
+        "lluvia": 79,
         "codigo": 53
       },
       {
         "fecha": "2026-12-26",
-        "max": 26.2,
-        "min": 15,
-        "lluvia": 74,
-        "codigo": 51
+        "max": 26.3,
+        "min": 16.7,
+        "lluvia": 75,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-27",
-        "max": 26,
-        "min": 17,
-        "lluvia": 73,
-        "codigo": 55
+        "max": 26.2,
+        "min": 16.9,
+        "lluvia": 75,
+        "codigo": 53
+      },
+      {
+        "fecha": "2026-12-28",
+        "max": 25.6,
+        "min": 17.1,
+        "lluvia": 49,
+        "codigo": 51
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "5 pueblos del Eje Cafetero para visitar en fin de año: desde fiestas hasta naturaleza y relajación",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSW9ELW1OQWpxeWY1Nlg2am9ZM0pqT1B3dEo0bkJVN1JQVWVjcXVvaWZmNnNWQl91MVlaUEFhbWx2Y0V6cENlUWdSdVY5VkowRGJjUEY1OFh3MWY2Qlk2MUZMRU1COHIzUEJDLU5xd1E5bHFoQ2ZCOW9xdFZlR1JnMEF0N2U3alcwR1M0ZllEdWZISG5lWkVJOFVOZVhUUDBWY2hWNjBHRnN4YmtiZ0JfNEZmV1Zfb0NXS1dGQ3k1eHhkYm9GYjd0cmEwazbSAeABQVVfeXFMTklDUkhmSUdOTjdINi1uSXE5TWxabDR6UG5PcmN1ME5nU0hJVjBxVnA4VEpRcHprZW1LX0UyU084c2ZyR1M2YjRSSEhGc3B6Q0Rfb2p4ZEdKRURuVjQ0bmVYZjhQQ2R0QV85WDI5NkRMUkhhWV9GZDl1eGtIeTQycjVLSFA5QUxZZ2VJQXBic19xZGtzN3A0ZDlxQUxkMElJNXl1VGdXWjBpV1hVMlhQcFd3aHJzYnBGc003UktPQW9OdU9KbVFORkdlRGJUVHR5bFg0VkxmU21od0ZEcHB3OW0?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-25T01:23:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
     {
       "titulo": "Esta Navidad, disfruta tus Parques Nacionales Naturales",
       "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZ2QzdKU3Z3a1lVSGZWdEczU0Q1blFNejU4Smh5YlpaVTFsYnN3VHdRSHJyTTctYUg5X3llcjllNG80XzZtNl9aQ2hkTWQxYWZBRHZhNDUtSnMxTXJ0eTY4SXU3SXJJc0MyOUhhYjA3VF9kY3NXdWV0aWlQaFRVYnZlVWNHMGt1YW0xM2dOcGh6T3ZVYVVYRExVM1d3WHNobnpRdjVwWFh2ZkxZdC0zcV9MWQ?oc=5",
@@ -49,26 +57,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "El Gobierno Nacional invitó a visitar el Eje Cafetero para apoyar la reactivación tras el terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmRfRlAzcEU3ZzFQSHlkbTFRSE1Qb2FrdzFHbkx4cW1BdFFzN29wZnhlem95NmRhNmdMUkl2eGtkUkkzS1Q4TmMtclpSSXpseHFVRVVZbE5lbm9tQnVwUmM4cmE3R0ZTLVNsVURWdlRMbmJzWDI3Ym1qcnU2dFgzYjB4SWVjUUNWOFB1MFpudmpWNmJ3encyY3hTemRBSjVMZjFnR2hGbjFQUDZSaHdfc0JPcFlhSjhKMUVoeUhYdWl0LUZEbEZ0Z1AxZGw5a1nSAeMBQVVfeXFMTVZTX0Q1WDNrdTZEbkZCdHMySnNiWHpSZTU3OEZXUmpxUk5MWUU5aTJHNnVNLVdwSVlERkg1MFBMLXBVYk85LXNsN0hwSHhNTmR3aDNqM21uTlp5WTF1OWkwU25UTWVlMkxXQ2twODlnYndfbXluVmphNHp1Vm1fVHRwa3RpUFNqSEIta1lJNDVqVjZJRHExM0ZhNm1naEVHV0h1LXowbXp2TlJWcHJYMTZSWmxNTVY4VFdrUG10YU00a0pXVmMxejdCekN2ZXlMeHdsWWdrbHQ5U3NBWE41X2VRdjQ?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-24T20:28:32.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
       "titulo": "Parques y UNGRD refuerzan respuesta ante emergencias",
       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVBJLUJMeUowNFp3TjY4NVozbmlLYlFDOGltSWlkY0dqYVYwblM4dk1VMHBjYUVNdHVDZ3BiRzFXZWcwdl9EenlNMndxbnp5ZnJvcExhOTFxd1Nla3FXTlFHVmRxSlBXbENHTm9EZDR4SHgycW9VNDJsRVBRUWptVXRsNFFEemdYei1pbUQxQ1BiTXBkR1lDeW1yLU5Mbk02VzFnZg?oc=5",
       "fuente": "Parques Nacionales Naturales de Colombia",
       "fecha": "2026-12-23T23:31:09.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Vía Manizales - Murillo: pico y placa para la próxima semana, 28 de diciembre del 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ01CMWd5YlJfYkhPY1F6bHBGTWJkMDZ1SUxXUVVPdFVoeDNfMHdpTXJjYVNUTFB6dUtWZ19TaGZ4Y3M0LUFDcEpEWG0xakE0WTJCcEJ6NnNOU2Y0d0lmMU9QMkFsUm8wQV9ReHVDMlpxRmVDQmVBNzR6OHFsVjN6OUFHTHR1cXpOV04yLV9QZHFrV2JWSFRjS2pISXFySjd4MVFzZnVnaVB0MHNEUkdN?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-23T18:43:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -97,14 +89,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
-      "fuente": "Tolima Online",
-      "fecha": "2026-12-22T14:26:07.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
       "titulo": "Caldas presenta cuatro campañas para proteger el Parque Nacional Natural Los Nevados",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVM3NUlLanNXY1pyRXdETV8wclpZY0RaYmlNN0o1UUs1VXBtM19IcmZ3aGgwdTUxZzlUTFBSVUtRQUZwSW1UV1ptNllTWUVabFN1UVppVFRHTGtVNXVIc0c0Q1lodXEwaEdUclE1eHhUMEpDa0NubEpDUlZuMGMyUEhsMXktcEo0Z2thS2FEdW54ZDd4Sk9SN1lRM3lEdVNxeHlUMTBYRzVsa1FaQUdveGg5bmNoQQ?oc=5",
       "fuente": "BC Noticias Manizales",
@@ -118,6 +102,14 @@
       "fuente": "El Espectador",
       "fecha": "2026-12-19T20:00:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "¿Sube a Los Nevados en diciembre o en Ferias? Cambia el pico y placa y cuatro animales le enseñan a cuidarlos",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZ2TW9ENjJLTERmNHVydHBPSGRtQWlYSF9FeGZFQndvZTByLW5pd2t6VlhSQ0hIa280LXlOa2gtcVZuSTVUU0pvcEc3eW5mY1RBNHhTX0VjUThZcHdTQWM1M2thV25Bd0kwRkdZdWJuYWtNdy1jRzVySHpFZHFzTmlaLTQ5X283WjgwQnMtbEZPYjYwbGFyWnMyWjF0b1AydkI5WkRfRkJVUEkzbV9KMWtpV0RMU184?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-19T18:02:46.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -142,6 +134,14 @@
       "fuente": "El Tiempo",
       "fecha": "2026-12-15T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
+      "fuente": "Risaraldahoy.com",
+      "fecha": "2026-12-15T02:38:36.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
