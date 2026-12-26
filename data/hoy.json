@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-26T03:14:54-05:00",
+  "actualizado": "2026-12-26T10:04:56-05:00",
   "clima": {
     "ahora": {
-      "temp": 16,
-      "humedad": 87,
-      "lluvia": 0,
-      "codigo": 45,
-      "viento": 2.5
+      "temp": 23.1,
+      "humedad": 66,
+      "lluvia": 0.05,
+      "codigo": 51,
+      "viento": 7.6
     },
     "dias": [
       {
         "fecha": "2026-12-26",
-        "max": 26.9,
-        "min": 16,
-        "lluvia": 82,
+        "max": 25.2,
+        "min": 17,
+        "lluvia": 100,
         "codigo": 53
       },
       {
         "fecha": "2026-12-27",
-        "max": 25.6,
-        "min": 17.1,
-        "lluvia": 88,
+        "max": 25.3,
+        "min": 17.2,
+        "lluvia": 76,
         "codigo": 53
       },
       {
         "fecha": "2026-12-28",
-        "max": 25.3,
-        "min": 17.5,
-        "lluvia": 75,
-        "codigo": 55
+        "max": 24.9,
+        "min": 17.1,
+        "lluvia": 92,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-29",
-        "max": 24.5,
-        "min": 17.4,
-        "lluvia": 82,
-        "codigo": 51
+        "max": 25.1,
+        "min": 17.1,
+        "lluvia": 84,
+        "codigo": 80
       }
     ]
   },
@@ -49,18 +49,18 @@
       "idioma": "es"
     },
     {
+      "titulo": "Gobernación del Tolima da apertura al Parque Nacional Natural Los Nevados a partir del 21 de diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWVkzY0dGV0FpekNGUkxjZzRtRm5JNXliVEJCREZiTTZqRElxZ0pXNk51T2V5ZXFSLWhBcENuVTZkOW40N2NWTEFKUEJuNmxwOWhvYk51UnBFVUtYaDZ4UmxNSHowWERhM3BZX1c2Qk84RmctNm9GUm9jRk94M05NTDJWb0tsekxvelVDVmZyQ0pYU1ljalpheXpwRnhSZDdQWGpJMDNhdDQ2UndMTndWclhxa1dmVGJqaW8wWUdFRVQ1a3htd0V3?oc=5",
+      "fuente": "Tolima Online",
+      "fecha": "2026-12-25T23:32:18.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "El Gobierno llamó a viajar al Eje Cafetero para impulsar la recuperación tras el terremoto y reactivar el turismo regional",
       "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNejVHcGh2Q1NubWFPbFBXOEY2QkdITUtQeW9raWVLM3N5eG9fMGNLMTRmYlpIaUEyYjEya2lhdlNUMjNfcUNtbVJnWmFUbVZwSkctTGhQN3JVWFRtRHk0QUdRZmZ4SmF6dWlneWYyRWV2NW14VjBxb3dGTVVvWEQ3eVU1cVprRkpsYVVTdmo2cmE5YS1WN3NtMEUtV2hXSG1kUFhpcWw0TW9oME0weUVjYmJhSGI1eHVsZUtoUTF1bE9wbWY3UHVkbU05ZlBRMHlXUlBYeG8taVFGUVlyemJVWVQwQjQyc3BlNGdVTEEydm5rZHV6RUJmNXNOWdIBlgJBVV95cUxQRjljVkphY0pYUW5rTHlLWGdpNmFBRk9uUXoxTGFSMXc0Ymx1TFphQWtqT1diTndFZDFpTWd5dFM1bTJTYmVDLWJ6cEktVUU1VmNGYkhZQlhnUHNmUnV0X1VYNHdhYnhwSzRMX0owWGhRNnFsbXRlOWNHT0U0N2kwRlhNSkVSREdObnI5SlVqWENpNktnYXRXeHR0UnlLTThiTVdNRm9PRUdHWWFwUWNrNkpvQXdpRnRkaGRmQkhFUEticHdROXFDM212TUdtcU1uWG9aU1VsRmhoS3dyVERlWGo2bE13MWdfV1VsZUlFaThOcHZCMFdPYlpPb21MSE5VZWV3djlfall6UVBzTW91bFRxUlpuUQ?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-25T23:04:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "5 pueblos del Eje Cafetero para visitar en fin de año: desde fiestas hasta naturaleza y relajación",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSW9ELW1OQWpxeWY1Nlg2am9ZM0pqT1B3dEo0bkJVN1JQVWVjcXVvaWZmNnNWQl91MVlaUEFhbWx2Y0V6cENlUWdSdVY5VkowRGJjUEY1OFh3MWY2Qlk2MUZMRU1COHIzUEJDLU5xd1E5bHFoQ2ZCOW9xdFZlR1JnMEF0N2U3alcwR1M0ZllEdWZISG5lWkVJOFVOZVhUUDBWY2hWNjBHRnN4YmtiZ0JfNEZmV1Zfb0NXS1dGQ3k1eHhkYm9GYjd0cmEwazbSAeABQVVfeXFMTklDUkhmSUdOTjdINi1uSXE5TWxabDR6UG5PcmN1ME5nU0hJVjBxVnA4VEpRcHprZW1LX0UyU084c2ZyR1M2YjRSSEhGc3B6Q0Rfb2p4ZEdKRURuVjQ0bmVYZjhQQ2R0QV85WDI5NkRMUkhhWV9GZDl1eGtIeTQycjVLSFA5QUxZZ2VJQXBic19xZGtzN3A0ZDlxQUxkMElJNXl1VGdXWjBpV1hVMlhQcFd3aHJzYnBGc003UktPQW9OdU9KbVFORkdlRGJUVHR5bFg0VkxmU21od0ZEcHB3OW0?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-25T02:04:45.000Z",
       "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
@@ -70,6 +70,14 @@
       "fuente": "Parques Nacionales Naturales de Colombia",
       "fecha": "2026-12-24T22:16:04.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Gobierno Nacional invitó a visitar el Eje Cafetero para apoyar la reactivación tras el terremoto",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmRfRlAzcEU3ZzFQSHlkbTFRSE1Qb2FrdzFHbkx4cW1BdFFzN29wZnhlem95NmRhNmdMUkl2eGtkUkkzS1Q4TmMtclpSSXpseHFVRVVZbE5lbm9tQnVwUmM4cmE3R0ZTLVNsVURWdlRMbmJzWDI3Ym1qcnU2dFgzYjB4SWVjUUNWOFB1MFpudmpWNmJ3encyY3hTemRBSjVMZjFnR2hGbjFQUDZSaHdfc0JPcFlhSjhKMUVoeUhYdWl0LUZEbEZ0Z1AxZGw5a1nSAeMBQVVfeXFMTVZTX0Q1WDNrdTZEbkZCdHMySnNiWHpSZTU3OEZXUmpxUk5MWUU5aTJHNnVNLVdwSVlERkg1MFBMLXBVYk85LXNsN0hwSHhNTmR3aDNqM21uTlp5WTF1OWkwU25UTWVlMkxXQ2twODlnYndfbXluVmphNHp1Vm1fVHRwa3RpUFNqSEIta1lJNDVqVjZJRHExM0ZhNm1naEVHV0h1LXowbXp2TlJWcHJYMTZSWmxNTVY4VFdrUG10YU00a0pXVmMxejdCekN2ZXlMeHdsWWdrbHQ5U3NBWE41X2VRdjQ?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-24T20:28:32.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -85,14 +93,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVBJLUJMeUowNFp3TjY4NVozbmlLYlFDOGltSWlkY0dqYVYwblM4dk1VMHBjYUVNdHVDZ3BiRzFXZWcwdl9EenlNMndxbnp5ZnJvcExhOTFxd1Nla3FXTlFHVmRxSlBXbENHTm9EZDR4SHgycW9VNDJsRVBRUWptVXRsNFFEemdYei1pbUQxQ1BiTXBkR1lDeW1yLU5Mbk02VzFnZg?oc=5",
       "fuente": "Parques Nacionales Naturales de Colombia",
       "fecha": "2026-12-23T23:31:09.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
-      "fuente": "Tolima Online",
-      "fecha": "2026-12-23T00:39:17.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -140,7 +140,7 @@
       "titulo": "Por temporada turística, suspenderán obras viales en Filandia y Buenavista en el Quindío",
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHlOZnkyVDE0YU0tSkRLbHFSYXRKYUJ4dXdUdjlIV1dpekdrNVBJLTVlS0JDSUxVdnE5WjNJaUlVZDFXaHFxR3J4VWNqeUpZWm5zM2VfblNqaGh3RDVYdmJXb2h6bG5FODZISjR6RjN5eDcwLTJkRzlWWVh6Qlk5LXZvTkZneFZTWExXc2xUcG1SQk8wNGpRdVFPenYwS0NRSm1Edmh6aW1qMjFmbGxHWmgtYUloYlFtdk5iUXE3UdIB0wFBVV95cUxNVVBoZjRjZUpPV1dURi1WMTQzVXNLb3RnZmlmbG1WcU00MVFMUFkzamtLTlF0TkhfTHg1eE9qOGgzaW5YR3JBYk9qQUJEYzFpYktZWmVBTVB2ZmlyelNBaG1YOXhlRGQ2VGppSFVWd1phZW04MnJ5SGl5a3BsZHlGRzBrejBhVnBtYzA0Q3VKdWNiSGphTlVqWDN2OUJnRmRpbWd4cDY2d25FNFRUZUhqWThBblh3VkI5d016T0ZjOXpzTUd0em51XzJhNkVDbU8xYjF3?oc=5",
       "fuente": "Caracol Radio",
-      "fecha": "2026-12-17T18:38:50.000Z",
+      "fecha": "2026-12-17T08:00:00.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
