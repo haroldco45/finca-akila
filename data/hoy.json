@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-25T20:31:39-05:00",
+  "actualizado": "2026-12-26T03:14:54-05:00",
   "clima": {
     "ahora": {
-      "temp": 20.4,
-      "humedad": 75,
+      "temp": 16,
+      "humedad": 87,
       "lluvia": 0,
-      "codigo": 1,
-      "viento": 0.4
+      "codigo": 45,
+      "viento": 2.5
     },
     "dias": [
       {
-        "fecha": "2026-12-25",
-        "max": 28.2,
-        "min": 17.5,
-        "lluvia": 67,
+        "fecha": "2026-12-26",
+        "max": 26.9,
+        "min": 16,
+        "lluvia": 82,
         "codigo": 53
       },
       {
-        "fecha": "2026-12-26",
-        "max": 26.5,
-        "min": 15.7,
-        "lluvia": 82,
-        "codigo": 55
-      },
-      {
         "fecha": "2026-12-27",
-        "max": 25.8,
+        "max": 25.6,
         "min": 17.1,
-        "lluvia": 74,
+        "lluvia": 88,
         "codigo": 53
       },
       {
         "fecha": "2026-12-28",
-        "max": 24.2,
-        "min": 17.3,
-        "lluvia": 65,
-        "codigo": 80
+        "max": 25.3,
+        "min": 17.5,
+        "lluvia": 75,
+        "codigo": 55
+      },
+      {
+        "fecha": "2026-12-29",
+        "max": 24.5,
+        "min": 17.4,
+        "lluvia": 82,
+        "codigo": 51
       }
     ]
   },
@@ -54,14 +54,6 @@
       "fuente": "Infobae",
       "fecha": "2026-12-25T23:04:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Así es la propuesta de tener un peaje ambiental en la vía Manizales-Murillo. Corpocaldas busca ampliar áreas protegidas de Caldas. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR3RJU3RWMWtLb3JKY0t6ZTVmQTFLSk5uOFBocVN2eHpha3JrMmVLTUZjbXIxRkhjbEg0cGJ5d2ItNUs0QkNjaTliN3VzVUtkQ29PMWY0YXNJcnBJSV9qa1E2dUhPWG92UXZnNUpScGE0emlFZkpTd180YkRPOTc1b0UzMWQxRk5kX29RUjkwNGt2UkVCTkNLQ3NEa3JGU3VpSHdlZkxkUnVwdWlRZ2d4WnNtOGpUSVFsUm1ReDU4UHBwQzZxcWZPaFRCUEJkNERxUF94NXlXTnFaZ1Nmd2Jrd3VyQkF5OVpoSU1vbHFwajM?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-25T16:00:25.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -93,6 +85,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVBJLUJMeUowNFp3TjY4NVozbmlLYlFDOGltSWlkY0dqYVYwblM4dk1VMHBjYUVNdHVDZ3BiRzFXZWcwdl9EenlNMndxbnp5ZnJvcExhOTFxd1Nla3FXTlFHVmRxSlBXbENHTm9EZDR4SHgycW9VNDJsRVBRUWptVXRsNFFEemdYei1pbUQxQ1BiTXBkR1lDeW1yLU5Mbk02VzFnZg?oc=5",
       "fuente": "Parques Nacionales Naturales de Colombia",
       "fecha": "2026-12-23T23:31:09.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
+      "fuente": "Tolima Online",
+      "fecha": "2026-12-23T00:39:17.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -129,10 +129,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Obras en las vías de municipios del Eje Cafetero tendrán una pausa durante la temporada turística",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzlLZW9uYVVmNndpQ0J0d05TVF9YVzNjaDJyZlY5XzFGWXZMZ3pqWHYxNGlzSHpDanoxQWpmaGZyelhYNjAwYU95MWo3aldVNkVQS0VhMll0dGdvNVctT1RsYzFOYlVDSlhSMGhWM29sMjc4WWx5Mm5nWUpyYXN6RVotbHAwVjVweGttRTlIYUF3ZC02ZV9kNEprM25FTkRETDVKUUJ1TlNiX0R0QjVQd1dtLUtGZw?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-18T14:49:57.000Z",
+      "titulo": "César Duque registra los cambios del Quindío a través de la fotografía",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSU5lZDZzczkzbDJNY3hMMUJnYUtBM0pQOWREZVVrTDlvMjlxLTBhdmZQSnU1SXotWDN1dlpEZ1V0TlBmbmxQZDZvZnpPVDVfN2V3eEtxSXNNbTk1eUhPbFlXUlFJdE9HT2JucHE0QmVXR2RVZ0FLUlFkOTV4OU5MdW8yRDFVVnE1R0VVMmJJTXNaYlItOHg5M1VpcWJ6M0ZQa0dBbFdHRnN4anBtYzlKZ21BYWNMSXVtNUNwcWx6Z04?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-12-19T06:16:56.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -193,6 +193,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Este martes hay pico y placa ambiental en la vía Manizales-Murillo para proteger el Parque Nacional Natural Los Nevados. Conozca los horarios, placas autorizadas y restricciones. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX29IcERvUUNmRlluOUMtMFFtUVFBYkx1V2dxamZpSkxnQ1lnSk44VWN6U0kwVkxKb3hpcmxRNHkyZ0lfaHlyYzZyWmhrOGlDX2REWW45aE82M3ZzcXBZM0w4ejhKRVhac25HWVh0c0NGX3NuWGRRQnhMMmxoa1RqXzdsQkpta3RybnFBdlA4enNZeVVkckFiUVlQSFVud1J5Q093YkE0UmYtSFNnOEZ5R19HdzhSek9KWUg1czJCTlg2bDgza19BMWlBclR4VHBQSnF5NVV6VnlURU5SZFhpNXhSdTZKYURK?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-08T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "Eje Cafetero en diciembre: alumbrados artesanales, novenas y tradición para viajar en familia",
       "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRjlfNWl6S2tKLU82TWVLd2YxaXBvWElkTFZTSUVMRXBKZGRYbHBRSGR0c3ZNZmJlT29zT3F0YVNDbEFQNVV1ZjNSOFFTQ2VCYy05WUE3QUloQXFYM1VKOEtPZEoxQ2JvbEpObUtoYVBBa3FQV1RFazZmSWFJLWxtdjUzNW9DdjYwQVhES3U1SmhGcVVYVzNvbUhWWjVYUWZWQ2F4c2VocWxqVEl6ZVJFYVBnRGZUdUZBRVkyM0xsYlRMQzZvaWh5ddIB1gFBVV95cUxQZlU1a3JreG1hQi1Za2tlS2dyenU3SjVrSFlVMDFzdmM3TjlCTzMzUU45LVJnZjJSM3N2VVM5a1lHNll4WE9VQ1Q4ZlV2ZTZVWWMtN0c3QUNSRVJHNm5hT2Y4UFhUYm9QX1h0QWVhRnFXU0lmRmh3Qm1qZUo4Q3g3T2pyajJtOWpSaUxYcUhjSHVoQXZUVHQwalhyZzloSU1zVTJ4b1Z1NDczaEVlMm52dFhveXJjWGVweXBpNllST002MW8tR3FJSWRneGkydnBIM1YxM2NR?oc=5",
       "fuente": "Blu Radio",
@@ -222,14 +230,6 @@
       "fuente": "Facebook",
       "fecha": "2026-12-02T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Turismo de naturaleza en el Caribe colombiano: el Tayrona gana protagonismo como destino de experiencias auténticas para fin de año",
-      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcWdCcU45R1dsMFhXc0docUhyUTN2RnJaZ0hxVkR1SWpTUVBLM0oySjNFeFplWnZRemM2RUMyTmFKb2VvZlZmZklRVmUzRElQVWRpMTRKdWtTX3h1VjNtRFl4Y0ZxeXowbTNHRXhsUDhmOWRRdlMxRy1haE9DMEIyY3BiNEZhMXR2TUs5blJHNWFlQzlFTzZfM3BCWGhKYU9qZjJDdFIybVhIUFZqV1NnWWZmdEZDMFZtNWVXamZKOWpsVzh3NGF5enBrZ3E0RGJPazgxbmJ5T1U2VG1tNWcxdUw1dEQ4dTVyWUE0b2pEcktGRXJUMzduUlRmLTZRclZzdk1EWtIBnwJBVV95cUxNLVlSQUpudGNEOWV6OENvS25LdmZ6VkNwOEtWbjlCT0lTWFMzYTdIa2RVMDl6S0tnSjZZU2RMWFF4QkpFNjMwV1VFNktTN0VJMXE0RVJUeGlfeU4xcGZqSTV0R1I4M1VJbmJyRUJQXzd0OUpJaS1YbWZzMnZwdHh0aTM3RzFvZ01zeGFSNW0tNVppcllhb01OWld5QlVNREZyYmcwa3AxVlBIOE4wRTNTMU5CMXJhcHhJbWZjVUhxYzRibXhnYmVvb0tPUmxwZUFjSXg3V0QwdUVwUTM1TmttcTVrN0JQNlh1UDlUY2NBbVUyNi0xXzZGMWFfRWdZaFRVT0FqOElzVlhwQkJpMUgwSzZacmZGakJYSEJ0RWlxaw?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-02T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     }
   ]
