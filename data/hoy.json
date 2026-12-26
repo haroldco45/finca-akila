@@ -1,45 +1,61 @@
 {
-  "actualizado": "2026-12-25T16:27:01-05:00",
+  "actualizado": "2026-12-25T20:31:39-05:00",
   "clima": {
     "ahora": {
-      "temp": 24.7,
-      "humedad": 58,
-      "lluvia": 0.05,
-      "codigo": 51,
-      "viento": 7.3
+      "temp": 20.4,
+      "humedad": 75,
+      "lluvia": 0,
+      "codigo": 1,
+      "viento": 0.4
     },
     "dias": [
       {
         "fecha": "2026-12-25",
         "max": 28.2,
-        "min": 17.6,
-        "lluvia": 64,
+        "min": 17.5,
+        "lluvia": 67,
         "codigo": 53
       },
       {
         "fecha": "2026-12-26",
-        "max": 26.2,
-        "min": 16.9,
-        "lluvia": 75,
-        "codigo": 53
+        "max": 26.5,
+        "min": 15.7,
+        "lluvia": 82,
+        "codigo": 55
       },
       {
         "fecha": "2026-12-27",
-        "max": 26.5,
-        "min": 17,
-        "lluvia": 87,
-        "codigo": 51
+        "max": 25.8,
+        "min": 17.1,
+        "lluvia": 74,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-28",
-        "max": 23.9,
-        "min": 17.5,
-        "lluvia": 63,
-        "codigo": 51
+        "max": 24.2,
+        "min": 17.3,
+        "lluvia": 65,
+        "codigo": 80
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Eje Cafetero en moto por La Línea: la ruta épica a Filandia y el Valle de Cocora",
+      "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjh2WDB4dHViVjJYVTB2ZEhjVlNublJOeDQ2bnIwc1BzbUtORlIxaWYwQjlRTXJTcHo1V1lib0xaNzAxbVhxUk5fX1JzRkFuV3ZIdl9OeTZkeDFrdHRaWXRDR01aMlRhM3pRR1dMMjhqbGREVmFnNFVqdk1GYkU2dkJUbm9UQTg?oc=5",
+      "fuente": "SoyMotero.net",
+      "fecha": "2026-12-26T00:14:35.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Gobierno llamó a viajar al Eje Cafetero para impulsar la recuperación tras el terremoto y reactivar el turismo regional",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNejVHcGh2Q1NubWFPbFBXOEY2QkdITUtQeW9raWVLM3N5eG9fMGNLMTRmYlpIaUEyYjEya2lhdlNUMjNfcUNtbVJnWmFUbVZwSkctTGhQN3JVWFRtRHk0QUdRZmZ4SmF6dWlneWYyRWV2NW14VjBxb3dGTVVvWEQ3eVU1cVprRkpsYVVTdmo2cmE5YS1WN3NtMEUtV2hXSG1kUFhpcWw0TW9oME0weUVjYmJhSGI1eHVsZUtoUTF1bE9wbWY3UHVkbU05ZlBRMHlXUlBYeG8taVFGUVlyemJVWVQwQjQyc3BlNGdVTEEydm5rZHV6RUJmNXNOWdIBlgJBVV95cUxQRjljVkphY0pYUW5rTHlLWGdpNmFBRk9uUXoxTGFSMXc0Ymx1TFphQWtqT1diTndFZDFpTWd5dFM1bTJTYmVDLWJ6cEktVUU1VmNGYkhZQlhnUHNmUnV0X1VYNHdhYnhwSzRMX0owWGhRNnFsbXRlOWNHT0U0N2kwRlhNSkVSREdObnI5SlVqWENpNktnYXRXeHR0UnlLTThiTVdNRm9PRUdHWWFwUWNrNkpvQXdpRnRkaGRmQkhFUEticHdROXFDM212TUdtcU1uWG9aU1VsRmhoS3dyVERlWGo2bE13MWdfV1VsZUlFaThOcHZCMFdPYlpPb21MSE5VZWV3djlfall6UVBzTW91bFRxUlpuUQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-25T23:04:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
     {
       "titulo": "Así es la propuesta de tener un peaje ambiental en la vía Manizales-Murillo. Corpocaldas busca ampliar áreas protegidas de Caldas. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR3RJU3RWMWtLb3JKY0t6ZTVmQTFLSk5uOFBocVN2eHpha3JrMmVLTUZjbXIxRkhjbEg0cGJ5d2ItNUs0QkNjaTliN3VzVUtkQ29PMWY0YXNJcnBJSV9qa1E2dUhPWG92UXZnNUpScGE0emlFZkpTd180YkRPOTc1b0UzMWQxRk5kX29RUjkwNGt2UkVCTkNLQ3NEa3JGU3VpSHdlZkxkUnVwdWlRZ2d4WnNtOGpUSVFsUm1ReDU4UHBwQzZxcWZPaFRCUEJkNERxUF94NXlXTnFaZ1Nmd2Jrd3VyQkF5OVpoSU1vbHFwajM?oc=5",
@@ -78,22 +94,6 @@
       "fuente": "Parques Nacionales Naturales de Colombia",
       "fecha": "2026-12-23T23:31:09.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Turismo responsable en el Parque Nacional Natural Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORm14ZndZZ0VCZkFDY2dfeW1oTV84OFVLS1pnaGJ5SjV0MFRHTk5ILS1tRUZBTEl0SzUwSGRvVWVQODFrdDRIOFJjRWh5eTVGYURsQTBJdW1MbXhReFlvMG04SEFCdU5kUWIzdjZoMmpIa0cyS1dlVWd0bHZjWnVDVzRyY2VWSGUwM0lMbVdyTFE?oc=5",
-      "fuente": "Tolima Online",
-      "fecha": "2026-12-23T00:39:17.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El Quindío reporta que más del 97 % de su oferta turística opera con normalidad y proyecta una ocupación de entre el 75 % y el 80 % para fin de año.🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUGh1QWdfa29vdEhVNktLX0xyUXJtTHFrcGhNVldWODM3TDluTUd3Rmt5N1o1eEpBY1BSTU16MkJfMXlDSnpwODRmMkI1ekNpNUNQamtmcmVwdHI5ZkxRQ3RmWHkwQkVHUTFTZWNzeVY2NmU1QXdKd1BKdGZRODdDeWxLaEQwSHJ3T0wwbUZIUGxULXpnOTdTVXhXR3YxbEhVcHBXTXhYdk1LN3NvWjZoWkpOZGNsN1E4ZnhUcDhUZ25Yb1NXeDBXbzd4NjZidkZwOTU2ZmVWM3BvR21abVFObEx6U1dITzdpc2d4c0VCSlZ0Z2F3N0E?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-22T23:42:20.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
@@ -225,11 +225,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Personas con varias propiedades beneficiadas con subsidio de arrendamiento por terremoto en Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb2FrNzM2WlI3cWpib2Z2UjlnaEF6T2djRVpoMGRXbExOSWJrWFFjQm5sWGF6S0Jqc0xNM2JBQlpTczJVSk5IaFFORm1vbXNrYlhwS2NxOENSRFBOaVpiRmxzUmFVWWlWZlBpWWNRcEVEQmFhS09MdFI4NWw1WmlNd0trbnZIMWNERWVRaUhLNzcxc193NUQ0R1VqSnNQdkc5Qk5XY0kyTDhrOGNwU0tybk5pWkREOGxFRFJKM2I2REdzbWhTdndMdjIta9IB3wFBVV95cUxPSkNVenkyempmUU1MUlpycW9vYzBBQl9jZVlTcEY4RWFWVWZTLTlQOGphMVZLTjdzenJvbFhXbF9IbWRQTW1xN1J1d0FBaTFPTGVBUElSa1cwRnQ0bUVOSVg3Qlh4UENSbHpqYXRHZzY3SEUyaXppbEpXYkp2TmE0S3BqaUxlT1ZqM2NoSWRKRkt2b1dBeW9rQy1xa2JXWlNsUFptRG9UQjFqMGVpQnllVnlpRnR1LTFBVGtoREhwaThFc0w5d2hvYVV4T1M0cGRmZE8taWJaTGtzSjV2RktR?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-01T08:00:00.000Z",
-      "tema": "Filandia Quindío",
+      "titulo": "Turismo de naturaleza en el Caribe colombiano: el Tayrona gana protagonismo como destino de experiencias auténticas para fin de año",
+      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcWdCcU45R1dsMFhXc0docUhyUTN2RnJaZ0hxVkR1SWpTUVBLM0oySjNFeFplWnZRemM2RUMyTmFKb2VvZlZmZklRVmUzRElQVWRpMTRKdWtTX3h1VjNtRFl4Y0ZxeXowbTNHRXhsUDhmOWRRdlMxRy1haE9DMEIyY3BiNEZhMXR2TUs5blJHNWFlQzlFTzZfM3BCWGhKYU9qZjJDdFIybVhIUFZqV1NnWWZmdEZDMFZtNWVXamZKOWpsVzh3NGF5enBrZ3E0RGJPazgxbmJ5T1U2VG1tNWcxdUw1dEQ4dTVyWUE0b2pEcktGRXJUMzduUlRmLTZRclZzdk1EWtIBnwJBVV95cUxNLVlSQUpudGNEOWV6OENvS25LdmZ6VkNwOEtWbjlCT0lTWFMzYTdIa2RVMDl6S0tnSjZZU2RMWFF4QkpFNjMwV1VFNktTN0VJMXE0RVJUeGlfeU4xcGZqSTV0R1I4M1VJbmJyRUJQXzd0OUpJaS1YbWZzMnZwdHh0aTM3RzFvZ01zeGFSNW0tNVppcllhb01OWld5QlVNREZyYmcwa3AxVlBIOE4wRTNTMU5CMXJhcHhJbWZjVUhxYzRibXhnYmVvb0tPUmxwZUFjSXg3V0QwdUVwUTM1TmttcTVrN0JQNlh1UDlUY2NBbVUyNi0xXzZGMWFfRWdZaFRVT0FqOElzVlhwQkJpMUgwSzZacmZGakJYSEJ0RWlxaw?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-02T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     }
   ]
