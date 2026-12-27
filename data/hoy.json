@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-26T18:25:25-05:00",
+  "actualizado": "2026-12-26T21:44:40-05:00",
   "clima": {
     "ahora": {
-      "temp": 24.5,
-      "humedad": 60,
-      "lluvia": 0.05,
-      "codigo": 51,
-      "viento": 8.5
+      "temp": 19.5,
+      "humedad": 80,
+      "lluvia": 0,
+      "codigo": 2,
+      "viento": 1.3
     },
     "dias": [
       {
         "fecha": "2026-12-26",
-        "max": 25.2,
+        "max": 26.4,
         "min": 17,
-        "lluvia": 100,
-        "codigo": 53
+        "lluvia": 78,
+        "codigo": 51
       },
       {
         "fecha": "2026-12-27",
-        "max": 25.3,
-        "min": 17.2,
-        "lluvia": 76,
+        "max": 27.3,
+        "min": 17.5,
+        "lluvia": 71,
         "codigo": 53
       },
       {
         "fecha": "2026-12-28",
-        "max": 24.9,
-        "min": 17.1,
-        "lluvia": 92,
-        "codigo": 53
+        "max": 23.6,
+        "min": 17.4,
+        "lluvia": 93,
+        "codigo": 80
       },
       {
         "fecha": "2026-12-29",
-        "max": 25.1,
-        "min": 17.1,
-        "lluvia": 84,
-        "codigo": 80
+        "max": 25.2,
+        "min": 17,
+        "lluvia": 86,
+        "codigo": 95
       }
     ]
   },
@@ -201,14 +201,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "«Es una vil mentira»: alcalde de Filandia desmiente un desplante del presidente a los alcaldes del Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczI5MkVZNmJpdGR4SzV6b28tN3B3MV9rQUltVXdBMUVyc01CNEtOZ2tFaDlxTHExM3lDaDFScVVzSFpjbV8yWWQxeGEwa2FycElhSzdLY1hCR3A3NVk5V0pKd1VicDBVSVZqMnpTYjJGY1d3OVAzb3kzbTZzSEQ2THdqS0tMNERBa3h6UzVFRHNoY2VCZy1UTnR3WVJvaGJQdWtRWk13UEdrTFIyZEdIYkhWazJ2ckh3Yk1pXzh1RlFra0lIazRncDZhRTJ3UG81Yll3?oc=5",
-      "fuente": "Minuto30",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "Este martes hay pico y placa ambiental en la vía Manizales-Murillo para proteger el Parque Nacional Natural Los Nevados. Conozca los horarios, placas autorizadas y restricciones. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX29IcERvUUNmRlluOUMtMFFtUVFBYkx1V2dxamZpSkxnQ1lnSk44VWN6U0kwVkxKb3hpcmxRNHkyZ0lfaHlyYzZyWmhrOGlDX2REWW45aE82M3ZzcXBZM0w4ejhKRVhac25HWVh0c0NGX3NuWGRRQnhMMmxoa1RqXzdsQkpta3RybnFBdlA4enNZeVVkckFiUVlQSFVud1J5Q093YkE0UmYtSFNnOEZ5R19HdzhSek9KWUg1czJCTlg2bDgza19BMWlBclR4VHBQSnF5NVV6VnlURU5SZFhpNXhSdTZKYURK?oc=5",
       "fuente": "Facebook",
@@ -230,6 +222,14 @@
       "fuente": "Facebook",
       "fecha": "2026-12-03T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-03T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     }
   ]
