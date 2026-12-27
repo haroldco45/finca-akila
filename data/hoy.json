@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-26T21:44:40-05:00",
+  "actualizado": "2026-12-27T04:52:19-05:00",
   "clima": {
     "ahora": {
-      "temp": 19.5,
-      "humedad": 80,
+      "temp": 18,
+      "humedad": 95,
       "lluvia": 0,
-      "codigo": 2,
-      "viento": 1.3
+      "codigo": 1,
+      "viento": 0.8
     },
     "dias": [
       {
-        "fecha": "2026-12-26",
-        "max": 26.4,
-        "min": 17,
-        "lluvia": 78,
-        "codigo": 51
-      },
-      {
         "fecha": "2026-12-27",
         "max": 27.3,
-        "min": 17.5,
-        "lluvia": 71,
-        "codigo": 53
-      },
-      {
-        "fecha": "2026-12-28",
-        "max": 23.6,
-        "min": 17.4,
-        "lluvia": 93,
+        "min": 17.9,
+        "lluvia": 51,
         "codigo": 80
       },
       {
+        "fecha": "2026-12-28",
+        "max": 24.9,
+        "min": 17.8,
+        "lluvia": 98,
+        "codigo": 53
+      },
+      {
         "fecha": "2026-12-29",
-        "max": 25.2,
-        "min": 17,
-        "lluvia": 86,
+        "max": 24.9,
+        "min": 16.9,
+        "lluvia": 76,
         "codigo": 95
+      },
+      {
+        "fecha": "2026-12-30",
+        "max": 25.2,
+        "min": 16.7,
+        "lluvia": 86,
+        "codigo": 53
       }
     ]
   },
@@ -54,14 +54,6 @@
       "fuente": "SoyMotero.net",
       "fecha": "2026-12-26T00:14:35.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Gobernación del Tolima da apertura al Parque Nacional Natural Los Nevados a partir del 21 de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWVkzY0dGV0FpekNGUkxjZzRtRm5JNXliVEJCREZiTTZqRElxZ0pXNk51T2V5ZXFSLWhBcENuVTZkOW40N2NWTEFKUEJuNmxwOWhvYk51UnBFVUtYaDZ4UmxNSHowWERhM3BZX1c2Qk84RmctNm9GUm9jRk94M05NTDJWb0tsekxvelVDVmZyQ0pYU1ljalpheXpwRnhSZDdQWGpJMDNhdDQ2UndMTndWclhxa1dmVGJqaW8wWUdFRVQ1a3htd0V3?oc=5",
-      "fuente": "Tolima Online",
-      "fecha": "2026-12-25T23:32:18.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -166,6 +158,14 @@
       "fuente": "El Tiempo",
       "fecha": "2026-12-15T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
+      "fuente": "Risaraldahoy.com",
+      "fecha": "2026-12-15T02:38:36.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
