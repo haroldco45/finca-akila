@@ -1,40 +1,40 @@
 {
-  "actualizado": "2026-12-27T16:15:55-05:00",
+  "actualizado": "2026-12-27T20:29:15-05:00",
   "clima": {
     "ahora": {
-      "temp": 23.4,
-      "humedad": 73,
-      "lluvia": 0.03,
-      "codigo": 51,
-      "viento": 2.8
+      "temp": 19.9,
+      "humedad": 86,
+      "lluvia": 0,
+      "codigo": 1,
+      "viento": 0.5
     },
     "dias": [
       {
         "fecha": "2026-12-27",
         "max": 27.8,
         "min": 17.7,
-        "lluvia": 78,
+        "lluvia": 74,
         "codigo": 55
       },
       {
         "fecha": "2026-12-28",
         "max": 25.4,
         "min": 17.9,
-        "lluvia": 99,
+        "lluvia": 92,
         "codigo": 53
       },
       {
         "fecha": "2026-12-29",
         "max": 26.1,
         "min": 17.3,
-        "lluvia": 88,
+        "lluvia": 86,
         "codigo": 95
       },
       {
         "fecha": "2026-12-30",
         "max": 25.8,
         "min": 17,
-        "lluvia": 88,
+        "lluvia": 80,
         "codigo": 81
       }
     ]
@@ -161,19 +161,19 @@
       "idioma": "es"
     },
     {
+      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
+      "fuente": "Risaraldahoy.com",
+      "fecha": "2026-12-15T02:38:36.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "El municipio del Eje Cafetero que es ideal para los amantes de los lugares poco explorados, un destino con tradición",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEJIZ3V2akVBN1Y0TmhBeHlvVUpfcWR6dkN6ZFlUWTRYSnc1RC1pZEFKZldadHNBdXZJYVZtaUpzSFYxcWE1bGd6X0Y4MzhUOVR2eThKVExfb3JZYjBNMTdVOVk3dHd4dVBQLXQzZ2dINmtMdnotMFpvTEN6NWMxbkRycWk5NWZfelNuVUFGWVZxMzlNOU1WME1nNS1BRlRqb2xsV2VhaG1tYVFacTJVUW83dUJnaEVsbjBMNUUzdXJnRHZUSWZOdEI4NjN0dnFLYnhfZzdwU3FSWS00Ul9XS05FbGtDbktQMGMxVnFxR3M0U0lFLXc?oc=5",
       "fuente": "Revista Semana",
       "fecha": "2026-12-14T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El agua que baja de los nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUERSZGV3YTRkdDJtbE1CM0NYUS1Vc0lrdkRoOV9mdlg4Vk0yNDAxZW1jd1hfVkh2T2NDMUkySkZ4ZzRUaTRHdzFLdjBaSl9NSHRiNnRJa2Z5LTdDdDcxLUd5LXRnLTBuc0hWbVJ4Q2VMRlpTV0JXVGdaN3ZKV2R5NlRMQU9UZHRRZmhQZ0V1d3pNLU5X?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-12T00:33:22.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
