@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-27T20:29:15-05:00",
+  "actualizado": "2026-12-28T03:46:21-05:00",
   "clima": {
     "ahora": {
-      "temp": 19.9,
-      "humedad": 86,
-      "lluvia": 0,
-      "codigo": 1,
-      "viento": 0.5
+      "temp": 18.9,
+      "humedad": 88,
+      "lluvia": 0.05,
+      "codigo": 51,
+      "viento": 0.7
     },
     "dias": [
       {
-        "fecha": "2026-12-27",
-        "max": 27.8,
-        "min": 17.7,
-        "lluvia": 74,
-        "codigo": 55
-      },
-      {
         "fecha": "2026-12-28",
-        "max": 25.4,
-        "min": 17.9,
-        "lluvia": 92,
-        "codigo": 53
+        "max": 25.9,
+        "min": 18.2,
+        "lluvia": 82,
+        "codigo": 81
       },
       {
         "fecha": "2026-12-29",
-        "max": 26.1,
-        "min": 17.3,
-        "lluvia": 86,
+        "max": 27.7,
+        "min": 17.6,
+        "lluvia": 81,
         "codigo": 95
       },
       {
         "fecha": "2026-12-30",
-        "max": 25.8,
-        "min": 17,
-        "lluvia": 80,
-        "codigo": 81
+        "max": 25,
+        "min": 17.2,
+        "lluvia": 82,
+        "codigo": 80
+      },
+      {
+        "fecha": "2026-12-31",
+        "max": 25.4,
+        "min": 16.6,
+        "lluvia": 92,
+        "codigo": 53
       }
     ]
   },
@@ -49,28 +49,12 @@
       "idioma": "en"
     },
     {
-      "titulo": "#LoMásLeído\nEl Servicio Geológico identificó ocho municipios del Quindío que podrían verse afectados por ceniza y material piroclástico ante una eventual erupción del volcán 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQXzdBNDZWVFZhdUp6LUFSclg3b1JtZ3VJNnhyUlozUWFSUENISE16eHNLbG9hUTlVOXVyV0tvRHRWN05taDU2TW8wREFkQWNUOVNCcG9YT1BxQlB2MXhSY2pJdXRRdkh1YTA5YWhKQ0xhT3BFTk52WHNDb0NLU1ZWNktKMTdYWGFqMFhYRTBJVW9TN3JoZjNrWXVRNlNvYUwzMUpmdmEzV2JLQ3pEZ0wyQm1hRDZmdEV5ZHVhNk02eVFXNF9IN0V6LVhBc09TaVBVRjhVMGpSdXFYNlVUME1GNkZYeUVGTTNQMk1WNEV4U05OVjFDalphUHd6N21KZ2FrQXZn?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-27T00:30:14.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "The Coffee Route in Quindio, Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MdG5VYklySV9Hc3c1VUJyZXpxNUxMR3l6MEgtYjd0cV9iMHVTRGdUMFUzck5aWXNjNk1WSTFENXVIcm1DM1V4Ty0ta3RuaFBKRFBBTTJUdERzZjdTcXh1MzZJTWl6S1hHcER4Slg2ek1aOXc?oc=5",
       "fuente": "ColombiaOne.com",
       "fecha": "2026-12-26T16:01:00.000Z",
       "tema": "Filandia Colombia travel",
       "idioma": "en"
-    },
-    {
-      "titulo": "Eje Cafetero en moto por La Línea: la ruta épica a Filandia y el Valle de Cocora",
-      "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjh2WDB4dHViVjJYVTB2ZEhjVlNublJOeDQ2bnIwc1BzbUtORlIxaWYwQjlRTXJTcHo1V1lib0xaNzAxbVhxUk5fX1JzRkFuV3ZIdl9OeTZkeDFrdHRaWXRDR01aMlRhM3pRR1dMMjhqbGREVmFnNFVqdk1GYkU2dkJUbm9UQTg?oc=5",
-      "fuente": "SoyMotero.net",
-      "fecha": "2026-12-26T00:14:35.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
     },
     {
       "titulo": "Gobernación del Tolima da apertura al Parque Nacional Natural Los Nevados a partir del 21 de diciembre",
@@ -137,35 +121,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "César Duque registra los cambios del Quindío a través de la fotografía",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSU5lZDZzczkzbDJNY3hMMUJnYUtBM0pQOWREZVVrTDlvMjlxLTBhdmZQSnU1SXotWDN1dlpEZ1V0TlBmbmxQZDZvZnpPVDVfN2V3eEtxSXNNbTk1eUhPbFlXUlFJdE9HT2JucHE0QmVXR2RVZ0FLUlFkOTV4OU5MdW8yRDFVVnE1R0VVMmJJTXNaYlItOHg5M1VpcWJ6M0ZQa0dBbFdHRnN4anBtYzlKZ21BYWNMSXVtNUNwcWx6Z04?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-12-19T06:16:56.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Por temporada turística, suspenderán obras viales en Filandia y Buenavista en el Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHlOZnkyVDE0YU0tSkRLbHFSYXRKYUJ4dXdUdjlIV1dpekdrNVBJLTVlS0JDSUxVdnE5WjNJaUlVZDFXaHFxR3J4VWNqeUpZWm5zM2VfblNqaGh3RDVYdmJXb2h6bG5FODZISjR6RjN5eDcwLTJkRzlWWVh6Qlk5LXZvTkZneFZTWExXc2xUcG1SQk8wNGpRdVFPenYwS0NRSm1Edmh6aW1qMjFmbGxHWmgtYUloYlFtdk5iUXE3UdIB0wFBVV95cUxNVVBoZjRjZUpPV1dURi1WMTQzVXNLb3RnZmlmbG1WcU00MVFMUFkzamtLTlF0TkhfTHg1eE9qOGgzaW5YR3JBYk9qQUJEYzFpYktZWmVBTVB2ZmlyelNBaG1YOXhlRGQ2VGppSFVWd1phZW04MnJ5SGl5a3BsZHlGRzBrejBhVnBtYzA0Q3VKdWNiSGphTlVqWDN2OUJnRmRpbWd4cDY2d25FNFRUZUhqWThBblh3VkI5d016T0ZjOXpzTUd0em51XzJhNkVDbU8xYjF3?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-17T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "El reto del Eje Cafetero para atraer turistas en esta temporada de Navidad tras el terremoto de 7,4",
       "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnBMem5Nb0VvcHJkSDM0bzhTWFo4RFNhODY5dmZRNVN5ZE9Rak43bU1qMkVWS0lUVHl0MHgyX2FMQ09QS2RzWVFFY2RFVWgtVWI4QzkzRUxTT3hBZFZHOHlGLUhHdlgzR2l0WXIwUmtqMlFjS05CSC10SEF2VlprdTBRT2s5OVIyLWc1S2ZJMFhDSkZpNjExN3k5WXM5d2c2aWhrY053NzdoTTVYVTU2T0FldDZfeFlSWUJEYnA1ak5xWnlQVW56Q2JSV0xhV3hEcG5nWkVZd0xxMnJQQnRWLXlVUmkwb2NVRFHSAe8BQVVfeXFMUEdpTURzSGlMZFEwTFhWU29iTmthTlhnNGdRWlVFZ0VLX0czZVNjOEM5M3JuaVZ3QjRpR29RWFI4djFHQVp1bkZzRW1WV2ZvRkxSWldCM29ncXJBSUdYX3RhTU9uUzQ2TXBSa2dhdTU5MURUeDktb20xcEUxVzFndC1pdHdlZlk4cms4a25fMWowSmxENXF6UlJJa0FYVnNXYy1rbjhaNmFMY3RNSTRJSWoxWC0zTGVuYWRReG0xYkdHWGFPZEpRaVF3VFI1Q05vcmw5YWRIc0p4SG9IcXZONS00NHVlR3pKaTFXbktUZ2c?oc=5",
       "fuente": "El Tiempo",
       "fecha": "2026-12-15T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La CARDER participó del simulacro regional de incendios forestales en el PNN Los Nevados",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z1eGVRdTM2WVJMVkNhbkpaTWdEdm1EMHhvVUN1M3RUb21xWENKZklfWEZHUk5yS2lTQVpXMzNkYTVNLU95bkdDV0gxdXI4cFJ3eWhrUGd2bTFzZGpDTVlLcG5TMEZVVzdKSnJDTjFoLWlxX2pFR2NMNE5VMDQyYlo1WTVEX1BRaXhYQkx6QjdJRkJwaVh6U05weTRQOWhBamt3cEk0ckhHZHZvNF9BQkk0T0M?oc=5",
-      "fuente": "Risaraldahoy.com",
-      "fecha": "2026-12-15T02:38:36.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -185,14 +145,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "En su libro el fotógrafo César Duque busca preservar la memoria de Filandia y contribuir a la recuperación de su turismo",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHpBSDc3MjJZYlZhR2laTEhkNTlTbW8yQzBUWTFyMGppbjQzTE10UkRwbEQ3YTJISzR0RVJVeVZVYUE5dmhieTBHeDN0RElNZUFmR3lBUzNITzRSMDZxUWR3R0gxV2NMYWctN3ZIT2RRbGVfWElkVFF3N0tESUNVZGtId2dUVWxCVmhrWVlSNy12SEdqZmdNRHl2LW4wR2hUb2NIV21LZ3F0UjFtdkE2MjBrR0NCajVGc3JfUWNvaWNsWjNzaHdLMDI0eG83MGRNdjFHSm41M0JyN3BrRzhrRGFsQ194SjduZ3ZaZ2JmZ3RHZw?oc=5",
-      "fuente": "El Quindiano",
-      "fecha": "2026-12-10T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "\"Me niego a creer que solamente seamos toros y caballos\": la idea de Tatán Mejía para la Feria de Manizales",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanJYYzhmTkJvSG0yWjNlNGhXNHdYSTdEc19SdHB3dHlYLXY4MkFTS21hTlR4SExNSzI2V0piaGVHUGVCc3pnMWt2MDB4b3VVZ0xHRWlteVhvTl9nX2E5c3FBZGF3UFh6RlJFRC1McVhNNTY0ZVhueG43dzQwNl84LU5FN0ZkdG1SbGdESFB5VnVYc2puemZVeVRCRmR0dm1lRjRobldaeGlKQmFMQUVWN3pyWFdEZVRnN2I3ZVNfY2prdw?oc=5",
       "fuente": "La Patria",
@@ -206,6 +158,14 @@
       "fuente": "Revista Semana",
       "fecha": "2026-12-10T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Cuerpo Oficial de Bomberos de Manizales se capacitó en rescate de alta montaña: “Una formación exigente, en condiciones reales”",
+      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVXViRWZYdERqNVN4Rkp1NkFsSFpUbmdpenU5Y0xoZDVLbUVJcVV6cjlEaG83dkxJN1JuXzQ2cllJUFd6blNpbTRwaloycWFBQmF6cURMdDUwV0VIdS1CUmdLVjlJZEhJQ0hwTWRxeGVvQUdfa2RyeHFWV2ViWHJXQWVyN0lZMEN3UzhSQUdFMVo2U1dfWk9MRkRiQXRBLXk1Wk1zVzdvaXFOVC1PcHFCTUJsWjdwVGFpQVNVTy1qYkNtWmI4Vzc4cUdKY2pRWnF6MFNEOGdrT3NVRUFRbVlqZ1VFS1Z1RGZTMTJVNHFMaXhRSzg2RXVRVFhqX1c2SnV60gGbAkFVX3lxTE4zSEJQTl9SWjhkZ3MxNTRWS2FManV0VkQ0V2VQYjVpVlRlVUdZV01UeXNaQmxTOVk2TloyYi0wd2ZJUGR3UkxCVUk5Q25FLXAzZHctQ3pnNWdMSGxxTDBDQ1BBYmZ2bjIxRzBIWllYTDlBWlRiVjBsMXdDZDRJVE5vbjZqVklWV19PMkl4emc4el8zLU4xR0RseFZ6WFhFbzBjd3NwMk85NlRNRk5iSzd3dEFmS3RudWt6ZjI2WVRJWWNKUmZ2TnM2eUVtUmVqQzczblE1bXJ2RGVKbVlDdWprZEpPVFNDellCUWZ2VGN0YXdzUFJZVkFlNjlnQnUzRnBzWExFejBpR0l6SmJTNWFJcTZUbFlvcVNoYzQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -229,6 +189,30 @@
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmVuX0FTOGtWOXBzNEgtUndmSEc1NXFpUlNuOV9rY2M5S0gwVzhOMmc2eTNZNWNha3k0WmtaaVpDNHZab2lGU1MtQzExVFh0UFBqVGN4NVZySWYzZE0yaENpQXI2eWE1VWh4X1ZOeDV4NThGZUllWVlnNUk3R2hjTFRMNGdjM1RqVU03OWphcTZSTDVLR0s2MlJnbW1JUlBOV2VKN1poT1FXSTNuY2dQRHVURkJrSmFkN21NWmJ6NkZFczhBSElvQ004V3oycW1XMW5MQzduRGFLVThXWVRneC1JcUpRX2xG?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-12-03T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
+      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-03T08:00:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Dosquebradas tendrá cierres viales por desfiles, cabalgatas y actividades navideñas en los primeros 12 días de diciembre. Conozca las vías alternas. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVEplaW5SWmZENlp4M09uVjZYY0VqaWVRTnV4ZWF2V2I2d242eDk1SExONXZJdTVuRTZteVFpVzYzbjFUMlJONkNsU1J3Mmh3LThEMFpLWENVbm85UnUxYmZBYS0yN0dGSTNxRW9NRzJ1LWlYTTkxMzUxdDFlM1E2WWRKcWpVUEtzWXFEdldFRzJaeXZyRE02TnVraTJ5bTVxQ0FxSENqUHJmWHFOaEI4NWhQdW9oNzlrZE10cWVDMkh6TE16THNCMk9Dc0dCNGxOOV9FcXBCd2FEbE5ZdUtGLXp0bThyMHdvMEs3NUNiMA?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-02T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Ciudad del Eje Cafetero tendrá cierres viales por desfiles y actividades navideñas: conozca las vías alternas",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1NTOHNKTjJGTHJVVDlhdlJJRXY1UVYtVnlULXRLYjItWDNhRHU1NmpzVFdoMkkwVk1UZGYzY3lrZ1dlU0tUeEhKZUc4TkRyYVRlblN1YUh5RlVUMnNXXzZRYmlXcDZGOWRfd3JMelRVQXZiUDk4STh4UzVCTE5YTnhadnZwaW5QaXZ5MTZOVFFmcHdIMlVsVWw5WHBjSmpoRW1vNE5TOEFGY1U2T0VFYjBfV3RORGI5Sk1PTA?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-01T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
       "idioma": "es"
     }
