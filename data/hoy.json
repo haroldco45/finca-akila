@@ -1,45 +1,61 @@
 {
-  "actualizado": "2026-12-29T05:30:01-05:00",
+  "actualizado": "2026-12-29T13:15:56-05:00",
   "clima": {
     "ahora": {
-      "temp": 17.4,
-      "humedad": 76,
+      "temp": 27.8,
+      "humedad": 52,
       "lluvia": 0,
-      "codigo": 1,
-      "viento": 1.5
+      "codigo": 3,
+      "viento": 6.8
     },
     "dias": [
       {
         "fecha": "2026-12-29",
-        "max": 28.9,
-        "min": 17,
-        "lluvia": 47,
+        "max": 27.9,
+        "min": 18.7,
+        "lluvia": 55,
         "codigo": 55
       },
       {
         "fecha": "2026-12-30",
-        "max": 25.4,
-        "min": 17.9,
-        "lluvia": 96,
-        "codigo": 55
-      },
-      {
-        "fecha": "2026-12-31",
-        "max": 25.6,
-        "min": 17.4,
-        "lluvia": 86,
+        "max": 26.8,
+        "min": 18,
+        "lluvia": 92,
         "codigo": 53
       },
       {
+        "fecha": "2026-12-31",
+        "max": 26,
+        "min": 17.3,
+        "lluvia": 84,
+        "codigo": 80
+      },
+      {
         "fecha": "2027-01-01",
-        "max": 24.9,
-        "min": 16.6,
-        "lluvia": 76,
+        "max": 24.4,
+        "min": 17,
+        "lluvia": 79,
         "codigo": 53
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Patria Milagro invita a descubrir la riqueza biodiversa de los Parques Nacionales en vacaciones",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQWF3X0pPY1VPY0tzb1BvazgtcU5hV0ZwRk5iOGhiRXJSMHRoNXh5bVZ6Z2w1RzVvaTFKWWJuVm1qU3VzR0pMZTdfQWZCalJPdVdvQ1o5M19WTFlwamQ4X1RTMDVPRkZiQnl6VEs3Vkd2NndhUXk0ZlZqaGJuR2ZJbEtzdlR6aDRJeXc3ZGNrWmtvTUxNR1l4aDBuN3NLTDE3WlpxWXJMV0FsNmV6ZXQtWlBKVlZxeXBLZExwNDR6X04xbGozQkE?oc=5",
+      "fuente": "Ministerio de Ambiente y Desarrollo Sostenible",
+      "fecha": "2026-12-29T12:39:33.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El municipio del Eje Cafetero que cautiva por su arquitectura y bellos paisajes, un destino perfecto para el descanso",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZG5ncEJvUVBjT1U5b3Y1RWJzaXJLM0RSVHJLYW1ZRmVBT0o0YWdPczdIT2xZNE94RGxtdTI2S2dNdVFqMHduUEFTUXdpTHlBTkRmMkJCbVgxSGU2UXFMcHJ0b2FXbXlNRUZrUFluQzZWLTZSdTFpeVE4Sml1NGVrdC12ek5NcUZfeXN6ZW5BOHVhVHBsUjFuX3lVd1BMYU1zb0xUNTF1a2FBU19JX0VNVk5kRnBCejA4aC16dWV1Zk5KNHIxTWtlQ2NDSUhyT3J6bW9kZnBZYk1TUHlyWFBZZFYyekZLcDNWdHZ3U09abG5tbm52cThj?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-29T00:01:53.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
     {
       "titulo": "El pueblo del Quindío reconocido entre los mejores del mundo: conquista con sus balcones coloridos y paisajes cafeteros",
       "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaTAydTBvUlJSYXpSSXpubGx1ZmtROVBZVU9QZ2RtaHRGNDd1Q0x3TXJWVmNaMjZKYmNvQS1ERDhZNEZsZlRSM1ZycVVndXVTYlVvdE9rRWF4aExzYVdoN1ZEY0plU2haVDllcDdOVUNtTTVyQnBDLXFYUmVpWTZFeEJHSUg5c1ZjV19veTRObVFERjRScm5IZ3laMGdTRVpDMWl6NTNVTWRCMjNYOEhodlBjci1LbjhpOWE3MzlLYzlwX1VWN3FDWTV1ZDFVWWhtLXAtamZGRVpfcGJmTmpXZUU1ZVJHcW1OU25xckZydHRmWUpVZnByNDNR?oc=5",
@@ -65,11 +81,27 @@
       "idioma": "en"
     },
     {
+      "titulo": "Gobernación del Tolima da apertura al Parque Nacional Natural Los Nevados a partir del 21 de diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWVkzY0dGV0FpekNGUkxjZzRtRm5JNXliVEJCREZiTTZqRElxZ0pXNk51T2V5ZXFSLWhBcENuVTZkOW40N2NWTEFKUEJuNmxwOWhvYk51UnBFVUtYaDZ4UmxNSHowWERhM3BZX1c2Qk84RmctNm9GUm9jRk94M05NTDJWb0tsekxvelVDVmZyQ0pYU1ljalpheXpwRnhSZDdQWGpJMDNhdDQ2UndMTndWclhxa1dmVGJqaW8wWUdFRVQ1a3htd0V3?oc=5",
+      "fuente": "Tolima Online",
+      "fecha": "2026-12-25T23:32:18.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "El Gobierno llamó a viajar al Eje Cafetero para impulsar la recuperación tras el terremoto y reactivar el turismo regional",
       "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNejVHcGh2Q1NubWFPbFBXOEY2QkdITUtQeW9raWVLM3N5eG9fMGNLMTRmYlpIaUEyYjEya2lhdlNUMjNfcUNtbVJnWmFUbVZwSkctTGhQN3JVWFRtRHk0QUdRZmZ4SmF6dWlneWYyRWV2NW14VjBxb3dGTVVvWEQ3eVU1cVprRkpsYVVTdmo2cmE5YS1WN3NtMEUtV2hXSG1kUFhpcWw0TW9oME0weUVjYmJhSGI1eHVsZUtoUTF1bE9wbWY3UHVkbU05ZlBRMHlXUlBYeG8taVFGUVlyemJVWVQwQjQyc3BlNGdVTEEydm5rZHV6RUJmNXNOWdIBlgJBVV95cUxQRjljVkphY0pYUW5rTHlLWGdpNmFBRk9uUXoxTGFSMXc0Ymx1TFphQWtqT1diTndFZDFpTWd5dFM1bTJTYmVDLWJ6cEktVUU1VmNGYkhZQlhnUHNmUnV0X1VYNHdhYnhwSzRMX0owWGhRNnFsbXRlOWNHT0U0N2kwRlhNSkVSREdObnI5SlVqWENpNktnYXRXeHR0UnlLTThiTVdNRm9PRUdHWWFwUWNrNkpvQXdpRnRkaGRmQkhFUEticHdROXFDM212TUdtcU1uWG9aU1VsRmhoS3dyVERlWGo2bE13MWdfV1VsZUlFaThOcHZCMFdPYlpPb21MSE5VZWV3djlfall6UVBzTW91bFRxUlpuUQ?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-25T23:04:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Esta Navidad, disfruta tus Parques Nacionales Naturales",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZ2QzdKU3Z3a1lVSGZWdEczU0Q1blFNejU4Smh5YlpaVTFsYnN3VHdRSHJyTTctYUg5X3llcjllNG80XzZtNl9aQ2hkTWQxYWZBRHZhNDUtSnMxTXJ0eTY4SXU3SXJJc0MyOUhhYjA3VF9kY3NXdWV0aWlQaFRVYnZlVWNHMGt1YW0xM2dOcGh6T3ZVYVVYRExVM1d3WHNobnpRdjVwWFh2ZkxZdC0zcV9MWQ?oc=5",
+      "fuente": "Parques Nacionales Naturales de Colombia",
+      "fecha": "2026-12-24T22:16:04.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -81,11 +113,19 @@
       "idioma": "es"
     },
     {
-      "titulo": "Alquímico: bar cartagenero entre los mejores del mundo por su hospitalidad",
-      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVRrV3pmd1ltUFBpUXpLUHZmY0hlTGVFcEVuNlZXRXE3aFhseElMX1l0NGNueXRqV21TV1U4TXQ2WEVTbHJwZWx5ZTc5QkV6bHlnWmhxWEdBN2h0WjhybHI1ZnFvVHpFR25pN2dkSFhsQ3p5aEVjcFNpWGZJV2g5SUNpRy1YRnpWR282UWliYVJoR2hlbHhic0pUY2dCUE9obW5mTDVSYw?oc=5",
-      "fuente": "Zona Cero",
-      "fecha": "2026-12-22T13:26:31.000Z",
-      "tema": "Filandia Quindío",
+      "titulo": "Parques y UNGRD refuerzan respuesta ante emergencias",
+      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVBJLUJMeUowNFp3TjY4NVozbmlLYlFDOGltSWlkY0dqYVYwblM4dk1VMHBjYUVNdHVDZ3BiRzFXZWcwdl9EenlNMndxbnp5ZnJvcExhOTFxd1Nla3FXTlFHVmRxSlBXbENHTm9EZDR4SHgycW9VNDJsRVBRUWptVXRsNFFEemdYei1pbUQxQ1BiTXBkR1lDeW1yLU5Mbk02VzFnZg?oc=5",
+      "fuente": "Parques Nacionales Naturales de Colombia",
+      "fecha": "2026-12-23T23:31:09.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Caldas presenta cuatro campañas para proteger el Parque Nacional Natural Los Nevados",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVM3NUlLanNXY1pyRXdETV8wclpZY0RaYmlNN0o1UUs1VXBtM19IcmZ3aGgwdTUxZzlUTFBSVUtRQUZwSW1UV1ptNllTWUVabFN1UVppVFRHTGtVNXVIc0c0Q1lodXEwaEdUclE1eHhUMEpDa0NubEpDUlZuMGMyUEhsMXktcEo0Z2thS2FEdW54ZDd4Sk9SN1lRM3lEdVNxeHlUMTBYRzVsa1FaQUdveGg5bmNoQQ?oc=5",
+      "fuente": "BC Noticias Manizales",
+      "fecha": "2026-12-22T12:54:07.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -94,6 +134,14 @@
       "fuente": "El Espectador",
       "fecha": "2026-12-19T20:00:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "¿Sube a Los Nevados en diciembre o en Ferias? Cambia el pico y placa y cuatro animales le enseñan a cuidarlos",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZ2TW9ENjJLTERmNHVydHBPSGRtQWlYSF9FeGZFQndvZTByLW5pd2t6VlhSQ0hIa280LXlOa2gtcVZuSTVUU0pvcEc3eW5mY1RBNHhTX0VjUThZcHdTQWM1M2thV25Bd0kwRkdZdWJuYWtNdy1jRzVySHpFZHFzTmlaLTQ5X283WjgwQnMtbEZPYjYwbGFyWnMyWjF0b1AydkI5WkRfRkJVUEkzbV9KMWtpV0RMU184?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-19T18:02:46.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -145,6 +193,22 @@
       "idioma": "es"
     },
     {
+      "titulo": "#LoMásLeído\nEl Servicio Geológico identificó ocho municipios del Quindío que podrían verse afectados por ceniza y material piroclástico ante una eventual erupción del volcán🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOTZGYWdyNTRpSHllS09JYktPbjZFQVNNdVBiWlhtQzVVNm1DWDVZb0M2Q2hJSnNIWkhKNlBycGx2c2FmaFdDanMtbDlORi04dkZBSTluZGlydmUxaGFxSnhkYVZiWEtrb0MzSGpBWE9ZUmZZcHRQOUtia0Jmbmx5X2ZtRENDYjZQVlJ4M2ZOWmdUYkxrQV96d25MZlJJN2QyNGMyak9fVGduU0tVTVNrcmE2eEdLVlF3eVI2VTNBSkJBS3AwMDRtb1k3N3ZUcWgyeVZkVmMtZEFNVFNiY25sX05XUjlpU0tZTnh2UUdheXozaktrUWRENnVxNDF4ckhva3kw?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-12T08:00:00.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Cinco destinos de montaña para visitar en Colombia | Señal Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQQ253NlRFeFdVeERZMmVncTVoRWFBMXZkdXlkUW1FblVXT2Vva3dUTHFtX3JGa1EtSEFtLU5pXzlKdTQ5bmIyeUt4dHFpZWxRaWx4ak1Gd2xWSGh1RUU4RWFobU5PendlZGdFSU5TZjg4NGpQV2lz0gF7QVVfeXFMT3B3YjFnVWVEajJ3dldCczNQb0R0Z0hmX2tiQ0NxNWJZMmdXNnpudS1fTC1xeVY0MC1fNDNjUmpQcU5SZm9HSk5hQVVqOWlGRENUaTBGSVNPS3RpS0Y5X2ltQTBxa2dZS1hKczNKNHhSWFBUNDBSWl9QRjg4?oc=5",
+      "fuente": "Señal Colombia",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
       "titulo": "En su libro el fotógrafo César Duque busca preservar la memoria de Filandia y contribuir a la recuperación de su turismo",
       "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHpBSDc3MjJZYlZhR2laTEhkNTlTbW8yQzBUWTFyMGppbjQzTE10UkRwbEQ3YTJISzR0RVJVeVZVYUE5dmhieTBHeDN0RElNZUFmR3lBUzNITzRSMDZxUWR3R0gxV2NMYWctN3ZIT2RRbGVfWElkVFF3N0tESUNVZGtId2dUVWxCVmhrWVlSNy12SEdqZmdNRHl2LW4wR2hUb2NIV21LZ3F0UjFtdkE2MjBrR0NCajVGc3JfUWNvaWNsWjNzaHdLMDI0eG83MGRNdjFHSm41M0JyN3BrRzhrRGFsQ194SjduZ3ZaZ2JmZ3RHZw?oc=5",
       "fuente": "El Quindiano",
@@ -153,35 +217,19 @@
       "idioma": "es"
     },
     {
+      "titulo": "\"Me niego a creer que solamente seamos toros y caballos\": la idea de Tatán Mejía para la Feria de Manizales",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanJYYzhmTkJvSG0yWjNlNGhXNHdYSTdEc19SdHB3dHlYLXY4MkFTS21hTlR4SExNSzI2V0piaGVHUGVCc3pnMWt2MDB4b3VVZ0xHRWlteVhvTl9nX2E5c3FBZGF3UFh6RlJFRC1McVhNNTY0ZVhueG43dzQwNl84LU5FN0ZkdG1SbGdESFB5VnVYc2puemZVeVRCRmR0dm1lRjRobldaeGlKQmFMQUVWN3pyWFdEZVRnN2I3ZVNfY2prdw?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-10T08:00:00.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "El pequeño pueblo del Eje Cafetero que enamora por sus bellos paisajes y es ideal para los deportes extremos",
       "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaWUxQ0lwZEpoYVB5ZmdCT3UyRXhxWnE3V2hUdU1WekhlZjN0MExSZ2VwVGRYZEN2alA1Z0NvTWdQU0gxUThDOXo1Q2FUN3dPTms0V29LMF9oeDBjUkJPVGdXN1JaRUtBcEg4RmlFdUxFeF9iU3c2OXRHaXFUV3Y5X1dIYTJfRjFEcXpwd2tFVUhCempvdHlEUUpFT1E3UWdTYWotS0JzVm5OUE1XNFVkNGtEcVFIT0p1TC1yZEhYR0QzT1k2TEZqb3FiSHM2eUI0TENmdk9ldWxkUVlLQVZINjhKR3BXWjBJWEc1dA?oc=5",
       "fuente": "Revista Semana",
       "fecha": "2026-12-10T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Eje Cafetero en diciembre: alumbrados artesanales, novenas y tradición para viajar en familia",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRjlfNWl6S2tKLU82TWVLd2YxaXBvWElkTFZTSUVMRXBKZGRYbHBRSGR0c3ZNZmJlT29zT3F0YVNDbEFQNVV1ZjNSOFFTQ2VCYy05WUE3QUloQXFYM1VKOEtPZEoxQ2JvbEpObUtoYVBBa3FQV1RFazZmSWFJLWxtdjUzNW9DdjYwQVhES3U1SmhGcVVYVzNvbUhWWjVYUWZWQ2F4c2VocWxqVEl6ZVJFYVBnRGZUdUZBRVkyM0xsYlRMQzZvaWh5ddIB1gFBVV95cUxQZlU1a3JreG1hQi1Za2tlS2dyenU3SjVrSFlVMDFzdmM3TjlCTzMzUU45LVJnZjJSM3N2VVM5a1lHNll4WE9VQ1Q4ZlV2ZTZVWWMtN0c3QUNSRVJHNm5hT2Y4UFhUYm9QX1h0QWVhRnFXU0lmRmh3Qm1qZUo4Q3g3T2pyajJtOWpSaUxYcUhjSHVoQXZUVHQwalhyZzloSU1zVTJ4b1Z1NDczaEVlMm52dFhveXJjWGVweXBpNllST002MW8tR3FJSWRneGkydnBIM1YxM2NR?oc=5",
-      "fuente": "Blu Radio",
-      "fecha": "2026-12-07T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Comprar café en Colombia ya no será igual: Café Quindío y Avianca Lifemiles mueven sus fichas para cambiar el futuro del Eje Cafetero",
-      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNlJRZk43ek1KMGZUclJaUm5nTElMUDR3NkRlbnFsZ00weG1TQ1dSWi1GZGV4eE5tSFV5QktlRmV6bDVPcGYtTl9IRTlxeGJvakEzZWVQUDhIREpHbGl4WGl2NlVLWWJubDRaakZxMUZ4TmJldk5BdW8ySjZKSmlDZHFRQjhGOWxtUmNjMTdUVk9QS3VDRXRlYVZIbC1XQ2Y5VVpIajFHM0oweXRWV2lzdVJsYzF6amRqdG9xcTBmSkw0cmh0ZTQ5WjM1X3hQUlpEbmZ0ZWdGbEhjRS1mejBFV3NJekN2MF9mR3RNWmloRW9ULUJ5ZzJkOUNKdUpwblRpRmF0WXNfc25xRVc5Ujl6azZ3?oc=5",
-      "fuente": "RED+ Noticias",
-      "fecha": "2026-12-03T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Personas con varias propiedades beneficiadas con subsidio de arrendamiento por terremoto en Quindío",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb2FrNzM2WlI3cWpib2Z2UjlnaEF6T2djRVpoMGRXbExOSWJrWFFjQm5sWGF6S0Jqc0xNM2JBQlpTczJVSk5IaFFORm1vbXNrYlhwS2NxOENSRFBOaVpiRmxzUmFVWWlWZlBpWWNRcEVEQmFhS09MdFI4NWw1WmlNd0trbnZIMWNERWVRaUhLNzcxc193NUQ0R1VqSnNQdkc5Qk5XY0kyTDhrOGNwU0tybk5pWkREOGxFRFJKM2I2REdzbWhTdndMdjIta9IB3wFBVV95cUxPSkNVenkyempmUU1MUlpycW9vYzBBQl9jZVlTcEY4RWFWVWZTLTlQOGphMVZLTjdzenJvbFhXbF9IbWRQTW1xN1J1d0FBaTFPTGVBUElSa1cwRnQ0bUVOSVg3Qlh4UENSbHpqYXRHZzY3SEUyaXppbEpXYkp2TmE0S3BqaUxlT1ZqM2NoSWRKRkt2b1dBeW9rQy1xa2JXWlNsUFptRG9UQjFqMGVpQnllVnlpRnR1LTFBVGtoREhwaThFc0w5d2hvYVV4T1M0cGRmZE8taWJaTGtzSjV2RktR?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-01T08:00:00.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     }
   ]
