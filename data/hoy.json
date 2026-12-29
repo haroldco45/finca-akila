@@ -1,59 +1,75 @@
 {
-  "actualizado": "2026-12-28T14:49:07-05:00",
+  "actualizado": "2026-12-28T21:46:53-05:00",
   "clima": {
     "ahora": {
-      "temp": 26.1,
-      "humedad": 54,
+      "temp": 19.7,
+      "humedad": 84,
       "lluvia": 0,
       "codigo": 3,
-      "viento": 1.8
+      "viento": 2.8
     },
     "dias": [
       {
         "fecha": "2026-12-28",
         "max": 26.4,
         "min": 16.4,
-        "lluvia": 78,
-        "codigo": 53
+        "lluvia": 63,
+        "codigo": 55
       },
       {
         "fecha": "2026-12-29",
-        "max": 28.3,
-        "min": 17,
+        "max": 28,
+        "min": 17.9,
         "lluvia": 84,
-        "codigo": 81
+        "codigo": 55
       },
       {
         "fecha": "2026-12-30",
-        "max": 26.4,
-        "min": 17.2,
-        "lluvia": 80,
-        "codigo": 81
+        "max": 25.7,
+        "min": 17.3,
+        "lluvia": 94,
+        "codigo": 80
       },
       {
         "fecha": "2026-12-31",
-        "max": 25.1,
-        "min": 16.7,
-        "lluvia": 92,
-        "codigo": 80
+        "max": 24.2,
+        "min": 16.8,
+        "lluvia": 78,
+        "codigo": 81
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Vea recomendaciones y pico y placa en Los Nevados.🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWNDdTB5SU1BYW5lWTJpb2VNbV9aZXhEVWhDY19uOHB5TkxqS0FzNTBFUFRWNzhLX01EblI0QURrOG5TdDV2WmNGVmJybE1CRWFYQ1BGS3NEckc4RXlyeVBjdUFZR1hZcklUYy1JaXNOSm1QU0s1bUlfdm42UVZvVy05RGdmRngtUmEwYW9KN3dCdDY0d2pHQWREb3RQWlE4T1R4UFFzckpzZ2U0aGx3bjd6aEpHMlN4cXNvZUcyOVc3WktRZ2JfWG00REV1a3g5cXRzTUp2WDhQWU9VNkctWXlWSQ?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-29T01:20:37.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El municipio del Eje Cafetero que cautiva por su arquitectura y bellos paisajes, un destino perfecto para el descanso",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZG5ncEJvUVBjT1U5b3Y1RWJzaXJLM0RSVHJLYW1ZRmVBT0o0YWdPczdIT2xZNE94RGxtdTI2S2dNdVFqMHduUEFTUXdpTHlBTkRmMkJCbVgxSGU2UXFMcHJ0b2FXbXlNRUZrUFluQzZWLTZSdTFpeVE4Sml1NGVrdC12ek5NcUZfeXN6ZW5BOHVhVHBsUjFuX3lVd1BMYU1zb0xUNTF1a2FBU19JX0VNVk5kRnBCejA4aC16dWV1Zk5KNHIxTWtlQ2NDSUhyT3J6bW9kZnBZYk1TUHlyWFBZZFYyekZLcDNWdHZ3U09abG5tbm52cThj?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-29T00:01:53.000Z",
+      "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Niño llegó a su pico: Caldas pide alistar a sus 27 municipios y cuidar Los Nevados de los incendios",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdlZTQzJDczhaLVNYMnF0WjNock51aDlwR3VPXzNiYlJYZkdITkRvaVVuR0lWSFlpUTB5VnJvb1BBeGY5eG5icGlPMGRRUDVnVzBfSVBFMGFyUTVGT05hemhfQ19OSU9zMVRYUnJYdkhtbE1KaUlDMThCVG1wdTBfZUY3NEh1dXZOTUNlMVJmMUszSk9Nak0wNkwteHFTWUo5YldCWVlWLXoxMnd1a3pVZDREUW9Ua1ljaFM0eUpPaw?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-28T20:03:35.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
     {
       "titulo": "El pueblo del Quindío reconocido entre los mejores del mundo: conquista con sus balcones coloridos y paisajes cafeteros",
       "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaTAydTBvUlJSYXpSSXpubGx1ZmtROVBZVU9QZ2RtaHRGNDd1Q0x3TXJWVmNaMjZKYmNvQS1ERDhZNEZsZlRSM1ZycVVndXVTYlVvdE9rRWF4aExzYVdoN1ZEY0plU2haVDllcDdOVUNtTTVyQnBDLXFYUmVpWTZFeEJHSUg5c1ZjV19veTRObVFERjRScm5IZ3laMGdTRVpDMWl6NTNVTWRCMjNYOEhodlBjci1LbjhpOWE3MzlLYzlwX1VWN3FDWTV1ZDFVWWhtLXAtamZGRVpfcGJmTmpXZUU1ZVJHcW1OU25xckZydHRmWUpVZnByNDNR?oc=5",
       "fuente": "Revista Semana",
       "fecha": "2026-12-28T15:46:47.000Z",
       "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El tesoro escondido al pie del Nevado del Ruiz que conquistó el turismo mundial y enamora con sus termales",
-      "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeDEwWkxDUzNQYnh4UkpEWFdkaXNhX0RpWXFReXlRSlF1UEV3MzRNZnpiNEVJNHE0V0Y5MHpIUS1qdHJ2cnctRlYyYTdHVm5PU2NZUmlEMnh0Ynk5LW5aRzdCdFFQY0JLUW9MUkw1SlZVN2R5RXNFX2Z3bjhLYnBHUGhjZjgxMVJHZnFjNUtZWkFFb2RiSmZLSF93THlFbUhHRWxoZThSTEYwb2l6Ukt3d3NvSFlTSFFQWWpiNmNvT2ZSZzQ4VDJfaXg1SDgzMnE5V1B4U1BhMzNSUEhXc2p0UnozWWpqLUZETzBFdTUxcnpBNm52Z1pURHRrU0VkOXh2Nmc?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-28T12:13:06.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -113,19 +129,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "El Quindío reporta que más del 97 % de su oferta turística opera con normalidad y proyecta una ocupación de entre el 75 % y el 80 % para fin de año.🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUGh1QWdfa29vdEhVNktLX0xyUXJtTHFrcGhNVldWODM3TDluTUd3Rmt5N1o1eEpBY1BSTU16MkJfMXlDSnpwODRmMkI1ekNpNUNQamtmcmVwdHI5ZkxRQ3RmWHkwQkVHUTFTZWNzeVY2NmU1QXdKd1BKdGZRODdDeWxLaEQwSHJ3T0wwbUZIUGxULXpnOTdTVXhXR3YxbEhVcHBXTXhYdk1LN3NvWjZoWkpOZGNsN1E4ZnhUcDhUZ25Yb1NXeDBXbzd4NjZidkZwOTU2ZmVWM3BvR21abVFObEx6U1dITzdpc2d4c0VCSlZ0Z2F3N0E?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-22T23:42:20.000Z",
+      "titulo": "El 97 % de la oferta turística de un departamento del Eje Cafetero opera con normalidad tras el terremoto",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUlJKXzIySDZGNFV1Qk5FRG1xSDl4VjhEcjJ1VHNHcmw0ajNmbGt5dWZyc3hBdlotc0htM0lvcUFVaUNqc2J1em5TV0FoNnd0SkV1R0c1MUR4Tm5xNWpHdEdTaGZQbFJSeXRBWHlrNTFDalQ4U25qQUxKQmVUNVZ3d21sQnNfN3FKOTd4MV9nLXJPVWs3bnRYTVFCLXFNMnFWNWMxUlpkN3hGQld3VkpQZjVlc3J2eE93dU9DUzdVRXk?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-22T15:38:15.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Alquímico: bar cartagenero entre los mejores del mundo por su hospitalidad",
-      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVRrV3pmd1ltUFBpUXpLUHZmY0hlTGVFcEVuNlZXRXE3aFhseElMX1l0NGNueXRqV21TV1U4TXQ2WEVTbHJwZWx5ZTc5QkV6bHlnWmhxWEdBN2h0WjhybHI1ZnFvVHpFR25pN2dkSFhsQ3p5aEVjcFNpWGZJV2g5SUNpRy1YRnpWR282UWliYVJoR2hlbHhic0pUY2dCUE9obW5mTDVSYw?oc=5",
-      "fuente": "Zona Cero",
-      "fecha": "2026-12-22T13:26:31.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -169,6 +177,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Consacá, entre los mejores destinos rurales del mundo en 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0t2NWR3aG5rbXJpTnd5d2hWMWp3amZqUGcwcEw3Z2hoby1pcGppTGNacGRhazFVakFHTDZxeTJSVXFvQzZ0ck5uU3F3ZG5sZ2cwbnBOX3g0UUNnUnZ6WFJOVnZrWVZIS3dkUXBMRUlISlQwSm5rSUU0di1oQkZpdkI5NmJtNDBoQzVOTGZtMFVwM29UWlNuX0stQQ?oc=5",
+      "fuente": "Revista Diners Colombia",
+      "fecha": "2026-12-15T19:00:00.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
       "titulo": "El reto del Eje Cafetero para atraer turistas en esta temporada de Navidad tras el terremoto de 7,4",
       "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnBMem5Nb0VvcHJkSDM0bzhTWFo4RFNhODY5dmZRNVN5ZE9Rak43bU1qMkVWS0lUVHl0MHgyX2FMQ09QS2RzWVFFY2RFVWgtVWI4QzkzRUxTT3hBZFZHOHlGLUhHdlgzR2l0WXIwUmtqMlFjS05CSC10SEF2VlprdTBRT2s5OVIyLWc1S2ZJMFhDSkZpNjExN3k5WXM5d2c2aWhrY053NzdoTTVYVTU2T0FldDZfeFlSWUJEYnA1ak5xWnlQVW56Q2JSV0xhV3hEcG5nWkVZd0xxMnJQQnRWLXlVUmkwb2NVRFHSAe8BQVVfeXFMUEdpTURzSGlMZFEwTFhWU29iTmthTlhnNGdRWlVFZ0VLX0czZVNjOEM5M3JuaVZ3QjRpR29RWFI4djFHQVp1bkZzRW1WV2ZvRkxSWldCM29ncXJBSUdYX3RhTU9uUzQ2TXBSa2dhdTU5MURUeDktb20xcEUxVzFndC1pdHdlZlk4cms4a25fMWowSmxENXF6UlJJa0FYVnNXYy1rbjhaNmFMY3RNSTRJSWoxWC0zTGVuYWRReG0xYkdHWGFPZEpRaVF3VFI1Q05vcmw5YWRIc0p4SG9IcXZONS00NHVlR3pKaTFXbktUZ2c?oc=5",
       "fuente": "El Tiempo",
@@ -193,14 +209,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Vía Manizales-Murillo: pico y placa para este fin de semana 12 y 13 de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2MtS3RuUGRjMlRFV3g2X3UxMEE0ZElSYWRYanBzSG9idERVY2JlV09ONWstWnBYdXpTenFKd2xoRDdkNTEyX19ISGpBN1V1RVlPeTl3NmpMMTZmc2w4VkhBSzJsYWVzT0w2QlJtUXpXSkdIZS1FTEhNblFRc1VWVm1ha2RVTFM4SHpsOUtTa2dOWGFudDhsbjRKMFdsQjIzWFVZbEJfb1E5eXc?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
       "titulo": "En su libro el fotógrafo César Duque busca preservar la memoria de Filandia y contribuir a la recuperación de su turismo",
       "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHpBSDc3MjJZYlZhR2laTEhkNTlTbW8yQzBUWTFyMGppbjQzTE10UkRwbEQ3YTJISzR0RVJVeVZVYUE5dmhieTBHeDN0RElNZUFmR3lBUzNITzRSMDZxUWR3R0gxV2NMYWctN3ZIT2RRbGVfWElkVFF3N0tESUNVZGtId2dUVWxCVmhrWVlSNy12SEdqZmdNRHl2LW4wR2hUb2NIV21LZ3F0UjFtdkE2MjBrR0NCajVGc3JfUWNvaWNsWjNzaHdLMDI0eG83MGRNdjFHSm41M0JyN3BrRzhrRGFsQ194SjduZ3ZaZ2JmZ3RHZw?oc=5",
       "fuente": "El Quindiano",
@@ -214,14 +222,6 @@
       "fuente": "La Patria",
       "fecha": "2026-12-10T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El pequeño pueblo del Eje Cafetero que enamora por sus bellos paisajes y es ideal para los deportes extremos",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaWUxQ0lwZEpoYVB5ZmdCT3UyRXhxWnE3V2hUdU1WekhlZjN0MExSZ2VwVGRYZEN2alA1Z0NvTWdQU0gxUThDOXo1Q2FUN3dPTms0V29LMF9oeDBjUkJPVGdXN1JaRUtBcEg4RmlFdUxFeF9iU3c2OXRHaXFUV3Y5X1dIYTJfRjFEcXpwd2tFVUhCempvdHlEUUpFT1E3UWdTYWotS0JzVm5OUE1XNFVkNGtEcVFIT0p1TC1yZEhYR0QzT1k2TEZqb3FiSHM2eUI0TENmdk9ldWxkUVlLQVZINjhKR3BXWjBJWEc1dA?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-10T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
     {
