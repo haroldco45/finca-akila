@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-29T13:15:56-05:00",
+  "actualizado": "2026-12-29T18:52:15-05:00",
   "clima": {
     "ahora": {
-      "temp": 27.8,
-      "humedad": 52,
+      "temp": 21.4,
+      "humedad": 80,
       "lluvia": 0,
       "codigo": 3,
-      "viento": 6.8
+      "viento": 2.3
     },
     "dias": [
       {
         "fecha": "2026-12-29",
-        "max": 27.9,
+        "max": 28.4,
         "min": 18.7,
-        "lluvia": 55,
-        "codigo": 55
+        "lluvia": 45,
+        "codigo": 53
       },
       {
         "fecha": "2026-12-30",
         "max": 26.8,
-        "min": 18,
-        "lluvia": 92,
-        "codigo": 53
+        "min": 18.2,
+        "lluvia": 84,
+        "codigo": 55
       },
       {
         "fecha": "2026-12-31",
-        "max": 26,
+        "max": 25.1,
         "min": 17.3,
-        "lluvia": 84,
-        "codigo": 80
+        "lluvia": 94,
+        "codigo": 53
       },
       {
         "fecha": "2027-01-01",
-        "max": 24.4,
-        "min": 17,
-        "lluvia": 79,
-        "codigo": 53
+        "max": 24.5,
+        "min": 16.6,
+        "lluvia": 86,
+        "codigo": 80
       }
     ]
   },
@@ -54,6 +54,14 @@
       "fuente": "Revista Semana",
       "fecha": "2026-12-29T00:01:53.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Niño llegó a su pico: Caldas pide alistar a sus 27 municipios y cuidar Los Nevados de los incendios",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdlZTQzJDczhaLVNYMnF0WjNock51aDlwR3VPXzNiYlJYZkdITkRvaVVuR0lWSFlpUTB5VnJvb1BBeGY5eG5icGlPMGRRUDVnVzBfSVBFMGFyUTVGT05hemhfQ19OSU9zMVRYUnJYdkhtbE1KaUlDMThCVG1wdTBfZUY3NEh1dXZOTUNlMVJmMUszSk9Nak0wNkwteHFTWUo5YldCWVlWLXoxMnd1a3pVZDREUW9Ua1ljaFM0eUpPaw?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-28T20:03:35.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -132,16 +140,8 @@
       "titulo": "Cinco parques temáticos para visitar el Eje Cafetero: así impulsan el turismo",
       "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcm5SOHZWX1VEQnZ3NXo4QURmOTBlbGZobkJvZ20xYkc5bzVPeGF3N1Y4MlQ2NWJ6SEZYRlFRUXBZSlNJSFE2bk9mVy1DVXMxZUYxa0lnS2hsMWdlS2tGYld1WGJCUGdFVmx6UUpWVWtuR3FwZXk5QkIxZ05xdENQQTEwWkF0WjVJeW5tb25MaVM4RWxjejVFdlAtS0NrUzQyLXFGRHVIS3VrS3JJWW1HcFlSLVjSAcgBQVVfeXFMUHRhdl9VM0JBVkN2NEMzNFFJcHNQRHZPU25XMW11U2RSX3A0c0FETzU3NVNSQk9waVkwOXBCd09GdktUS2ozQmNseVRYMVNVclkzM2lrYXU1SmJUZU9zdVlWMVluQkdoM0xtNWVmZHJKNC12WU5nbU5aOE9JUTlVNEJsbzBRdG1Rell5M3lrT2RvQk5KSDJGaUlHNloyN3laX3lMdlR1SzRiNzBvbDlkZHRObVdMRUJUZTVOWGVIX2JLbUFWS3JXLTk?oc=5",
       "fuente": "El Espectador",
-      "fecha": "2026-12-19T20:00:00.000Z",
+      "fecha": "2026-12-19T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "¿Sube a Los Nevados en diciembre o en Ferias? Cambia el pico y placa y cuatro animales le enseñan a cuidarlos",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZ2TW9ENjJLTERmNHVydHBPSGRtQWlYSF9FeGZFQndvZTByLW5pd2t6VlhSQ0hIa280LXlOa2gtcVZuSTVUU0pvcEc3eW5mY1RBNHhTX0VjUThZcHdTQWM1M2thV25Bd0kwRkdZdWJuYWtNdy1jRzVySHpFZHFzTmlaLTQ5X283WjgwQnMtbEZPYjYwbGFyWnMyWjF0b1AydkI5WkRfRkJVUEkzbV9KMWtpV0RMU184?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-19T18:02:46.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -172,7 +172,7 @@
       "titulo": "Consacá, entre los mejores destinos rurales del mundo en 2026",
       "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0t2NWR3aG5rbXJpTnd5d2hWMWp3amZqUGcwcEw3Z2hoby1pcGppTGNacGRhazFVakFHTDZxeTJSVXFvQzZ0ck5uU3F3ZG5sZ2cwbnBOX3g0UUNnUnZ6WFJOVnZrWVZIS3dkUXBMRUlISlQwSm5rSUU0di1oQkZpdkI5NmJtNDBoQzVOTGZtMFVwM29UWlNuX0stQQ?oc=5",
       "fuente": "Revista Diners Colombia",
-      "fecha": "2026-12-15T19:00:00.000Z",
+      "fecha": "2026-12-15T08:00:00.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
