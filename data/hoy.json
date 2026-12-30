@@ -1,51 +1,59 @@
 {
-  "actualizado": "2026-12-30T08:02:52-05:00",
+  "actualizado": "2026-12-30T15:23:20-05:00",
   "clima": {
     "ahora": {
-      "temp": 20.8,
-      "humedad": 83,
-      "lluvia": 0,
-      "codigo": 2,
-      "viento": 1.9
+      "temp": 26.9,
+      "humedad": 55,
+      "lluvia": 0.15,
+      "codigo": 53,
+      "viento": 4.5
     },
     "dias": [
       {
         "fecha": "2026-12-30",
-        "max": 27.5,
+        "max": 28.6,
         "min": 18.4,
-        "lluvia": 58,
+        "lluvia": 61,
         "codigo": 53
       },
       {
         "fecha": "2026-12-31",
         "max": 25.9,
-        "min": 17.9,
-        "lluvia": 97,
-        "codigo": 80
+        "min": 17.8,
+        "lluvia": 96,
+        "codigo": 81
       },
       {
         "fecha": "2027-01-01",
-        "max": 23.3,
-        "min": 16.9,
-        "lluvia": 81,
-        "codigo": 80
+        "max": 23.5,
+        "min": 17.1,
+        "lluvia": 92,
+        "codigo": 81
       },
       {
         "fecha": "2027-01-02",
-        "max": 25.3,
-        "min": 16.6,
-        "lluvia": 77,
-        "codigo": 55
+        "max": 24.7,
+        "min": 16.5,
+        "lluvia": 65,
+        "codigo": 51
       }
     ]
   },
   "noticias": [
     {
-      "titulo": "Tarifas de los Parques Nacionales 2027: esto costará visitar el Tayrona, El Cocuy, Gorgona, los Nevados y otros destinos turísticos",
-      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObmI1c3NDVGhXYkdRUjl3X3pkSDhGNDJUaEN2cU03THZWYXhrQmNKakFNSFNPNlQ4LVBDVUxwQjJRWVAzVm81Z1V6NGJKWm1MQjRlbkNEeHlILWVBcXBqYTZkVy1OUnJCUVp5am50V1dmbXRpT2JCTmJzU1NwR1hQUlVodG1HX0M2Y25pSkdpRkFrWEdFWDZ1QWcyejdfVHNtSXYwempSOHVuNjJqa1lCS3d0MHJVeDBhelU3T183ay1LVk1qUEpiTzVmbmJBU095S29abUZjeWloelRtYUlkR1Z0X295ZUpGS3hhNDhueFJmZEltekxsSzd6R2fSAZcCQVVfeXFMTWlsZlA2bUhWdVNudlN4NUpSaFYxNmttVGh6bGtnWmdBTXRwSGphLTBfQnY3WF9nZ0Y4UTRiRG85VUJBOWRiOS1qX3RsWXg0TVZqT2M0eEo3MjhPelBOcFV4dTlvcF9tUWcyUWE1NkZfa0RjR1ptS3RVcDl4SGJyd0s0NXlMM3RoRUpwLWhPYUY1MlhMOWhtRVhrb3U1VUZCUjNtUm5VWXJibjNlS21lNWQ1ZnphWDVfMWgtQmlSOTdXTWRaeVZaZVg2dWRGdkJsUjd1NXRidWptem85V09CNGhyRlRtLWVBVXlUYW00M0ZlaXo5YVRlRGFHQTRxRjM0akc5R0hmSG9ZamVTMk9tclBRYjJTQ2Nv?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-30T02:41:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
+      "titulo": "Temblor de magnitud 2,4 en Filandia, Quindío, reporta el SGC hoy miércoles",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmF2dW1VSll2bTZkYzRTbHVMSGY5bEYyUExDWGkwZ18zSzR3ZGhEMVljT3ozcnQ0WW1CNGZWZktwSDBreTdFQ2NkZ2ZqRU1BS3NLS1NKdEl0MU1XWnV1SmRQeS1DT1hGc1Z5S3pxQVBzNnVGeElIcTROTW4wdWFhYkxsN3B0MF9RNHRDQ3FCcE5NRWJ4OEZvOVo2dWllTzNLVXhRSGRCVFFyVEw2c1F0Q1pvOHZ2dw?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-12-30T17:51:04.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Filandia pone al Quindío en el mapa mundial del turismo sostenible",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYzFvU01sU0pmU2c4VTdkcm4zalhOYnJ2ZFd5bTBQWG5XYk42S1V6OVZTcGFURE9kNHlIWEZLOEtUVUR0V3JvdjhMZ0JYem9pR0ZYYTRXQ05JYXpFaGloRlRNSGlUWmJWRmZmMGdEc19DT3dHb2xSektsZGE4UU0xeU5rb3d6d3JFZHBzVGRRNVpmaE1qcDRCZA?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-12-30T15:17:18.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -105,6 +113,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "5 pueblos del Eje Cafetero para visitar en fin de año: desde fiestas hasta naturaleza y relajación",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSW9ELW1OQWpxeWY1Nlg2am9ZM0pqT1B3dEo0bkJVN1JQVWVjcXVvaWZmNnNWQl91MVlaUEFhbWx2Y0V6cENlUWdSdVY5VkowRGJjUEY1OFh3MWY2Qlk2MUZMRU1COHIzUEJDLU5xd1E5bHFoQ2ZCOW9xdFZlR1JnMEF0N2U3alcwR1M0ZllEdWZISG5lWkVJOFVOZVhUUDBWY2hWNjBHRnN4YmtiZ0JfNEZmV1Zfb0NXS1dGQ3k1eHhkYm9GYjd0cmEwazbSAeABQVVfeXFMTklDUkhmSUdOTjdINi1uSXE5TWxabDR6UG5PcmN1ME5nU0hJVjBxVnA4VEpRcHprZW1LX0UyU084c2ZyR1M2YjRSSEhGc3B6Q0Rfb2p4ZEdKRURuVjQ0bmVYZjhQQ2R0QV85WDI5NkRMUkhhWV9GZDl1eGtIeTQycjVLSFA5QUxZZ2VJQXBic19xZGtzN3A0ZDlxQUxkMElJNXl1VGdXWjBpV1hVMlhQcFd3aHJzYnBGc003UktPQW9OdU9KbVFORkdlRGJUVHR5bFg0VkxmU21od0ZEcHB3OW0?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-25T01:23:00.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
       "titulo": "Esta Navidad, disfruta tus Parques Nacionales Naturales",
       "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZ2QzdKU3Z3a1lVSGZWdEczU0Q1blFNejU4Smh5YlpaVTFsYnN3VHdRSHJyTTctYUg5X3llcjllNG80XzZtNl9aQ2hkTWQxYWZBRHZhNDUtSnMxTXJ0eTY4SXU3SXJJc0MyOUhhYjA3VF9kY3NXdWV0aWlQaFRVYnZlVWNHMGt1YW0xM2dOcGh6T3ZVYVVYRExVM1d3WHNobnpRdjVwWFh2ZkxZdC0zcV9MWQ?oc=5",
       "fuente": "Parques Nacionales Naturales de Colombia",
@@ -113,11 +129,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "El Gobierno Nacional invitó a visitar el Eje Cafetero para apoyar la reactivación tras el terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmRfRlAzcEU3ZzFQSHlkbTFRSE1Qb2FrdzFHbkx4cW1BdFFzN29wZnhlem95NmRhNmdMUkl2eGtkUkkzS1Q4TmMtclpSSXpseHFVRVVZbE5lbm9tQnVwUmM4cmE3R0ZTLVNsVURWdlRMbmJzWDI3Ym1qcnU2dFgzYjB4SWVjUUNWOFB1MFpudmpWNmJ3encyY3hTemRBSjVMZjFnR2hGbjFQUDZSaHdfc0JPcFlhSjhKMUVoeUhYdWl0LUZEbEZ0Z1AxZGw5a1nSAeMBQVVfeXFMTVZTX0Q1WDNrdTZEbkZCdHMySnNiWHpSZTU3OEZXUmpxUk5MWUU5aTJHNnVNLVdwSVlERkg1MFBMLXBVYk85LXNsN0hwSHhNTmR3aDNqM21uTlp5WTF1OWkwU25UTWVlMkxXQ2twODlnYndfbXluVmphNHp1Vm1fVHRwa3RpUFNqSEIta1lJNDVqVjZJRHExM0ZhNm1naEVHV0h1LXowbXp2TlJWcHJYMTZSWmxNTVY4VFdrUG10YU00a0pXVmMxejdCekN2ZXlMeHdsWWdrbHQ5U3NBWE41X2VRdjQ?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-24T20:28:32.000Z",
-      "tema": "turismo Eje Cafetero",
+      "titulo": "Parques y UNGRD refuerzan respuesta ante emergencias",
+      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVBJLUJMeUowNFp3TjY4NVozbmlLYlFDOGltSWlkY0dqYVYwblM4dk1VMHBjYUVNdHVDZ3BiRzFXZWcwdl9EenlNMndxbnp5ZnJvcExhOTFxd1Nla3FXTlFHVmRxSlBXbENHTm9EZDR4SHgycW9VNDJsRVBRUWptVXRsNFFEemdYei1pbUQxQ1BiTXBkR1lDeW1yLU5Mbk02VzFnZg?oc=5",
+      "fuente": "Parques Nacionales Naturales de Colombia",
+      "fecha": "2026-12-23T23:31:09.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -177,27 +193,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "Consacá, entre los mejores destinos rurales del mundo en 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0t2NWR3aG5rbXJpTnd5d2hWMWp3amZqUGcwcEw3Z2hoby1pcGppTGNacGRhazFVakFHTDZxeTJSVXFvQzZ0ck5uU3F3ZG5sZ2cwbnBOX3g0UUNnUnZ6WFJOVnZrWVZIS3dkUXBMRUlISlQwSm5rSUU0di1oQkZpdkI5NmJtNDBoQzVOTGZtMFVwM29UWlNuX0stQQ?oc=5",
-      "fuente": "Revista Diners Colombia",
-      "fecha": "2026-12-15T08:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "El municipio del Eje Cafetero que es ideal para los amantes de los lugares poco explorados, un destino con tradición",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEJIZ3V2akVBN1Y0TmhBeHlvVUpfcWR6dkN6ZFlUWTRYSnc1RC1pZEFKZldadHNBdXZJYVZtaUpzSFYxcWE1bGd6X0Y4MzhUOVR2eThKVExfb3JZYjBNMTdVOVk3dHd4dVBQLXQzZ2dINmtMdnotMFpvTEN6NWMxbkRycWk5NWZfelNuVUFGWVZxMzlNOU1WME1nNS1BRlRqb2xsV2VhaG1tYVFacTJVUW83dUJnaEVsbjBMNUUzdXJnRHZUSWZOdEI4NjN0dnFLYnhfZzdwU3FSWS00Ul9XS05FbGtDbktQMGMxVnFxR3M0U0lFLXc?oc=5",
       "fuente": "Revista Semana",
       "fecha": "2026-12-14T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "#LoMásLeído\nEl Servicio Geológico identificó ocho municipios del Quindío que podrían verse afectados por ceniza y material piroclástico ante una eventual erupción del volcán🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOTZGYWdyNTRpSHllS09JYktPbjZFQVNNdVBiWlhtQzVVNm1DWDVZb0M2Q2hJSnNIWkhKNlBycGx2c2FmaFdDanMtbDlORi04dkZBSTluZGlydmUxaGFxSnhkYVZiWEtrb0MzSGpBWE9ZUmZZcHRQOUtia0Jmbmx5X2ZtRENDYjZQVlJ4M2ZOWmdUYkxrQV96d25MZlJJN2QyNGMyak9fVGduU0tVTVNrcmE2eEdLVlF3eVI2VTNBSkJBS3AwMDRtb1k3N3ZUcWgyeVZkVmMtZEFNVFNiY25sX05XUjlpU0tZTnh2UUdheXozaktrUWRENnVxNDF4ckhva3kw?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-12T08:00:00.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
