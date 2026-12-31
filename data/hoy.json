@@ -1,45 +1,53 @@
 {
-  "actualizado": "2026-12-30T20:14:44-05:00",
+  "actualizado": "2026-12-31T03:22:55-05:00",
   "clima": {
     "ahora": {
-      "temp": 20.9,
-      "humedad": 76,
-      "lluvia": 0,
-      "codigo": 3,
-      "viento": 1.9
+      "temp": 17.2,
+      "humedad": 87,
+      "lluvia": 0.08,
+      "codigo": 51,
+      "viento": 2.1
     },
     "dias": [
       {
-        "fecha": "2026-12-30",
-        "max": 28.6,
-        "min": 18.4,
-        "lluvia": 52,
-        "codigo": 53
-      },
-      {
         "fecha": "2026-12-31",
-        "max": 25.9,
-        "min": 17.9,
-        "lluvia": 89,
-        "codigo": 81
+        "max": 25.5,
+        "min": 16.9,
+        "lluvia": 84,
+        "codigo": 80
       },
       {
         "fecha": "2027-01-01",
-        "max": 23.5,
-        "min": 17.1,
-        "lluvia": 82,
+        "max": 24.5,
+        "min": 16.9,
+        "lluvia": 92,
         "codigo": 81
       },
       {
         "fecha": "2027-01-02",
-        "max": 24.7,
-        "min": 17,
-        "lluvia": 72,
+        "max": 25.4,
+        "min": 16.5,
+        "lluvia": 65,
+        "codigo": 51
+      },
+      {
+        "fecha": "2027-01-03",
+        "max": 25.4,
+        "min": 16.7,
+        "lluvia": 84,
         "codigo": 51
       }
     ]
   },
   "noticias": [
+    {
+      "titulo": "Construyen mirador turístico en el Eje Cafetero: tendrá 763 metros cuadrados y costará casi $1.400 millones",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWpwa1k5ejF4RVkwUVVZQjZzMnJ4a1dIcFpTSmhLU3N0TXk5OUJsZ3B2cUNtRlFmMVVBQk5RX2kyU2hvYWU1YldlSGhBdlJDZ2NtUEdUNzB5YnZObFgzUXpnWXF0M1pXcFduZGZHbkp1X2w5UzZQUDB4MkFJeFFUOU1WWDd2RGV0S3ZIb3JPZm1xR1JKd3hRSW5NQkhjRnVOQUFUYmJSVDdvaTZLajg2ZldEQS1uTFJJU2NoLUJ6SEk?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-30T20:07:41.000Z",
+      "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
     {
       "titulo": "Temblor de magnitud 2,4 en Filandia, Quindío, reporta el SGC hoy miércoles",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmF2dW1VSll2bTZkYzRTbHVMSGY5bEYyUExDWGkwZ18zSzR3ZGhEMVljT3ozcnQ0WW1CNGZWZktwSDBreTdFQ2NkZ2ZqRU1BS3NLS1NKdEl0MU1XWnV1SmRQeS1DT1hGc1Z5S3pxQVBzNnVGeElIcTROTW4wdWFhYkxsN3B0MF9RNHRDQ3FCcE5NRWJ4OEZvOVo2dWllTzNLVXhRSGRCVFFyVEw2c1F0Q1pvOHZ2dw?oc=5",
@@ -145,11 +153,11 @@
       "idioma": "es"
     },
     {
-      "titulo": "El 97 % de la oferta turística de un departamento del Eje Cafetero opera con normalidad tras el terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUlJKXzIySDZGNFV1Qk5FRG1xSDl4VjhEcjJ1VHNHcmw0ajNmbGt5dWZyc3hBdlotc0htM0lvcUFVaUNqc2J1em5TV0FoNnd0SkV1R0c1MUR4Tm5xNWpHdEdTaGZQbFJSeXRBWHlrNTFDalQ4U25qQUxKQmVUNVZ3d21sQnNfN3FKOTd4MV9nLXJPVWs3bnRYTVFCLXFNMnFWNWMxUlpkN3hGQld3VkpQZjVlc3J2eE93dU9DUzdVRXk?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-22T15:38:15.000Z",
-      "tema": "turismo Eje Cafetero",
+      "titulo": "En las vías de los municipios más turísticos del Quindío hay controles especiales de tránsito",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSTllZ0dlQ3dGdnY4d29tNWNrc0pCZlNlNHVYTUJNR1ZMLVJLSVdQd044LXVsWE1tTk1FcUVxTVpmV0JUWmRpU3UybFhVTGVaNXpXaVlqWDJXbUNIZVhGaUZueDZYSWxPYUtZaHRtbWxKVmlvY2xMcmhEYTdiZkJROFpOblAyc1UtYzd6dVI1aFc0VFlMTlRnTHBucTZRR3U1Ykg1Y1FZMFE1UjZuZy1RT1lPTzdlNEdVUjRLWUNEd1lXMnVrQ0tJ0gHbAUFVX3lxTE5nREExb0pyRGVEendMcmhKaFJfZHJCczFlVW9SbjA4bDJjRm1XNm5aVXotUnNNaklJaFpDX2pnRWttV3FMdDBzZXNPVmEtY0hmOUZ1NTNLT294ME5UdFVsRGViMXBjRFpXUVhJYlVDakZEU25XUG8tUXFRcUF3ZVFNT05OT1lnbE4yVzdsbC1OWThFX1VhZGViZkZSbTlpSjZMbUx0N3A2bE11azJuLWlYblFEMmxzODRVWEJRcHBUYW5FU19aZ0h0U3E0YUhCNEtuS3JvRVgtZFMtSQ?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-23T23:09:21.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
@@ -222,14 +230,6 @@
       "fuente": "La Patria",
       "fecha": "2026-12-10T08:00:00.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El pequeño pueblo del Eje Cafetero que enamora por sus bellos paisajes y es ideal para los deportes extremos",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaWUxQ0lwZEpoYVB5ZmdCT3UyRXhxWnE3V2hUdU1WekhlZjN0MExSZ2VwVGRYZEN2alA1Z0NvTWdQU0gxUThDOXo1Q2FUN3dPTms0V29LMF9oeDBjUkJPVGdXN1JaRUtBcEg4RmlFdUxFeF9iU3c2OXRHaXFUV3Y5X1dIYTJfRjFEcXpwd2tFVUhCempvdHlEUUpFT1E3UWdTYWotS0JzVm5OUE1XNFVkNGtEcVFIT0p1TC1yZEhYR0QzT1k2TEZqb3FiSHM2eUI0TENmdk9ldWxkUVlLQVZINjhKR3BXWjBJWEc1dA?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-10T08:00:00.000Z",
-      "tema": "turismo Eje Cafetero",
       "idioma": "es"
     }
   ]
