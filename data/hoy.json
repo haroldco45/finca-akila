@@ -1,40 +1,40 @@
 {
-  "actualizado": "2026-12-30T15:23:20-05:00",
+  "actualizado": "2026-12-30T20:14:44-05:00",
   "clima": {
     "ahora": {
-      "temp": 26.9,
-      "humedad": 55,
-      "lluvia": 0.15,
-      "codigo": 53,
-      "viento": 4.5
+      "temp": 20.9,
+      "humedad": 76,
+      "lluvia": 0,
+      "codigo": 3,
+      "viento": 1.9
     },
     "dias": [
       {
         "fecha": "2026-12-30",
         "max": 28.6,
         "min": 18.4,
-        "lluvia": 61,
+        "lluvia": 52,
         "codigo": 53
       },
       {
         "fecha": "2026-12-31",
         "max": 25.9,
-        "min": 17.8,
-        "lluvia": 96,
+        "min": 17.9,
+        "lluvia": 89,
         "codigo": 81
       },
       {
         "fecha": "2027-01-01",
         "max": 23.5,
         "min": 17.1,
-        "lluvia": 92,
+        "lluvia": 82,
         "codigo": 81
       },
       {
         "fecha": "2027-01-02",
         "max": 24.7,
-        "min": 16.5,
-        "lluvia": 65,
+        "min": 17,
+        "lluvia": 72,
         "codigo": 51
       }
     ]
@@ -53,6 +53,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYzFvU01sU0pmU2c4VTdkcm4zalhOYnJ2ZFd5bTBQWG5XYk42S1V6OVZTcGFURE9kNHlIWEZLOEtUVUR0V3JvdjhMZ0JYem9pR0ZYYTRXQ05JYXpFaGloRlRNSGlUWmJWRmZmMGdEc19DT3dHb2xSektsZGE4UU0xeU5rb3d6d3JFZHBzVGRRNVpmaE1qcDRCZA?oc=5",
       "fuente": "Crónica del Quindio",
       "fecha": "2026-12-30T15:17:18.000Z",
+      "tema": "Filandia Quindío",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Viajar al Quindío también reconstruye",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdldSMEFDbktVTnQxR1pGYUZ4V1pDOGpLZ0V6SU40NVIteVN4QzM4bU8xWVdTS1d6NU9KMHd6SG0xUktpSXFsNkxaZk4ydWU5VEVLelZYQkQwSjBkd3cyTmJzLXgwZ1B3WXFfdjhBc01lSThfd3ZFOWpWeDhaRWsyc21BSlU2RW5pN1JLUzhIMlVPSF9T0gGUAUFVX3lxTE52V1IwQUNuS1VOdDFHWkZhRnhXWkM4aktnRXpJTjQ1Ui15U3hDMzhtTzFZV1NLV3o1T0owd3pIbTFSS2lJcWw2TFpmTjJ1ZTlURUt6VlhCRDBKMGR3dzJOYnMteDBnUHdZcV92OEFzTWVJOF93dkU5alZ4OFpFazJzbUFKVTZFbmk3UktTOEgyVU9IX1M?oc=5",
+      "fuente": "El Espectador",
+      "fecha": "2026-12-30T15:00:00.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -166,14 +174,6 @@
       "fuente": "La Patria",
       "fecha": "2026-12-19T08:00:00.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "César Duque registra los cambios del Quindío a través de la fotografía",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSU5lZDZzczkzbDJNY3hMMUJnYUtBM0pQOWREZVVrTDlvMjlxLTBhdmZQSnU1SXotWDN1dlpEZ1V0TlBmbmxQZDZvZnpPVDVfN2V3eEtxSXNNbTk1eUhPbFlXUlFJdE9HT2JucHE0QmVXR2RVZ0FLUlFkOTV4OU5MdW8yRDFVVnE1R0VVMmJJTXNaYlItOHg5M1VpcWJ6M0ZQa0dBbFdHRnN4anBtYzlKZ21BYWNMSXVtNUNwcWx6Z04?oc=5",
-      "fuente": "Crónica del Quindio",
-      "fecha": "2026-12-19T06:16:56.000Z",
-      "tema": "Filandia Quindío",
       "idioma": "es"
     },
     {
