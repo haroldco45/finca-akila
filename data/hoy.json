@@ -1,41 +1,41 @@
 {
-  "actualizado": "2027-01-01T06:40:30-05:00",
+  "actualizado": "2027-01-01T14:31:10-05:00",
   "clima": {
     "ahora": {
-      "temp": 17.2,
-      "humedad": 91,
-      "lluvia": 0,
-      "codigo": 3,
-      "viento": 2.3
+      "temp": 24.1,
+      "humedad": 66,
+      "lluvia": 0.18,
+      "codigo": 53,
+      "viento": 7.2
     },
     "dias": [
       {
         "fecha": "2027-01-01",
         "max": 24.6,
-        "min": 16.1,
-        "lluvia": 85,
-        "codigo": 61
-      },
-      {
-        "fecha": "2027-01-02",
-        "max": 26.1,
-        "min": 17,
-        "lluvia": 89,
-        "codigo": 53
-      },
-      {
-        "fecha": "2027-01-03",
-        "max": 24.7,
-        "min": 16.9,
-        "lluvia": 92,
+        "min": 16.2,
+        "lluvia": 87,
         "codigo": 81
       },
       {
-        "fecha": "2027-01-04",
-        "max": 24.5,
-        "min": 16.7,
-        "lluvia": 84,
+        "fecha": "2027-01-02",
+        "max": 26,
+        "min": 17.2,
+        "lluvia": 98,
         "codigo": 80
+      },
+      {
+        "fecha": "2027-01-03",
+        "max": 24.8,
+        "min": 17.3,
+        "lluvia": 98,
+        "codigo": 55
+      },
+      {
+        "fecha": "2027-01-04",
+        "max": 24.4,
+        "min": 16.4,
+        "lluvia": 92,
+        "codigo": 95
       }
     ]
   },
@@ -65,18 +65,18 @@
       "idioma": "es"
     },
     {
-      "titulo": "Viajar al Quindío también reconstruye",
-      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdldSMEFDbktVTnQxR1pGYUZ4V1pDOGpLZ0V6SU40NVIteVN4QzM4bU8xWVdTS1d6NU9KMHd6SG0xUktpSXFsNkxaZk4ydWU5VEVLelZYQkQwSjBkd3cyTmJzLXgwZ1B3WXFfdjhBc01lSThfd3ZFOWpWeDhaRWsyc21BSlU2RW5pN1JLUzhIMlVPSF9T0gGUAUFVX3lxTE52V1IwQUNuS1VOdDFHWkZhRnhXWkM4aktnRXpJTjQ1Ui15U3hDMzhtTzFZV1NLV3o1T0owd3pIbTFSS2lJcWw2TFpmTjJ1ZTlURUt6VlhCRDBKMGR3dzJOYnMteDBnUHdZcV92OEFzTWVJOF93dkU5alZ4OFpFazJzbUFKVTZFbmk3UktTOEgyVU9IX1M?oc=5",
-      "fuente": "El Espectador",
-      "fecha": "2026-12-30T15:00:00.000Z",
-      "tema": "Filandia Quindío",
-      "idioma": "es"
-    },
-    {
       "titulo": "Tarifas de los Parques Nacionales 2027: esto costará visitar el Tayrona, El Cocuy, Gorgona, los Nevados y otros destinos turísticos",
       "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObmI1c3NDVGhXYkdRUjl3X3pkSDhGNDJUaEN2cU03THZWYXhrQmNKakFNSFNPNlQ4LVBDVUxwQjJRWVAzVm81Z1V6NGJKWm1MQjRlbkNEeHlILWVBcXBqYTZkVy1OUnJCUVp5am50V1dmbXRpT2JCTmJzU1NwR1hQUlVodG1HX0M2Y25pSkdpRkFrWEdFWDZ1QWcyejdfVHNtSXYwempSOHVuNjJqa1lCS3d0MHJVeDBhelU3T183ay1LVk1qUEpiTzVmbmJBU095S29abUZjeWloelRtYUlkR1Z0X295ZUpGS3hhNDhueFJmZEltekxsSzd6R2fSAZcCQVVfeXFMTWlsZlA2bUhWdVNudlN4NUpSaFYxNmttVGh6bGtnWmdBTXRwSGphLTBfQnY3WF9nZ0Y4UTRiRG85VUJBOWRiOS1qX3RsWXg0TVZqT2M0eEo3MjhPelBOcFV4dTlvcF9tUWcyUWE1NkZfa0RjR1ptS3RVcDl4SGJyd0s0NXlMM3RoRUpwLWhPYUY1MlhMOWhtRVhrb3U1VUZCUjNtUm5VWXJibjNlS21lNWQ1ZnphWDVfMWgtQmlSOTdXTWRaeVZaZVg2dWRGdkJsUjd1NXRidWptem85V09CNGhyRlRtLWVBVXlUYW00M0ZlaXo5YVRlRGFHQTRxRjM0akc5R0hmSG9ZamVTMk9tclBRYjJTQ2Nv?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-30T02:41:00.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
+      "idioma": "es"
+    },
+    {
+      "titulo": "En estas vacaciones descubra la riqueza biodiversa de los Parques Nacionales Naturales de Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVWpkQ01BZlJEVkw2MW51Mnp6UVFzcWN3bE9CSmRuT29LaVVkajVaWGY4OHYzNV9zZHAtcXhkcUNlejBNLXM4Wl9ZWVRPRjB5TGd5bV9BdDlDdUhsUzViS0ZoLTlQV0wtQ0FEazNXS01aR2VBdzQzcGRWY3pvODJ6c0RNUzFtak9obS1QTGpwVWYzRVQ5d0dFV0daRDRIRnQ3eG9xYXhGR3VqczhlczJGNk5tLWo2T1ZLR0xpb3A4S2FWLTVCRVFKVWlSdUQ5eTlyTnZqX1Y0ZTc?oc=5",
+      "fuente": "Confidencial Noticias - Colombia",
+      "fecha": "2026-12-29T12:40:44.000Z",
       "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
@@ -94,6 +94,14 @@
       "fuente": "Revista Semana",
       "fecha": "2026-12-29T00:01:53.000Z",
       "tema": "cabalgata Quindío OR cabalgatas Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El Niño llegó a su pico: Caldas pide alistar a sus 27 municipios y cuidar Los Nevados de los incendios",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdlZTQzJDczhaLVNYMnF0WjNock51aDlwR3VPXzNiYlJYZkdITkRvaVVuR0lWSFlpUTB5VnJvb1BBeGY5eG5icGlPMGRRUDVnVzBfSVBFMGFyUTVGT05hemhfQ19OSU9zMVRYUnJYdkhtbE1KaUlDMThCVG1wdTBfZUY3NEh1dXZOTUNlMVJmMUszSk9Nak0wNkwteHFTWUo5YldCWVlWLXoxMnd1a3pVZDREUW9Ua1ljaFM0eUpPaw?oc=5",
+      "fuente": "La Patria",
+      "fecha": "2026-12-28T20:03:35.000Z",
+      "tema": "Parque Nacional Natural Los Nevados",
       "idioma": "es"
     },
     {
@@ -129,18 +137,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Esta Navidad, disfruta tus Parques Nacionales Naturales",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZ2QzdKU3Z3a1lVSGZWdEczU0Q1blFNejU4Smh5YlpaVTFsYnN3VHdRSHJyTTctYUg5X3llcjllNG80XzZtNl9aQ2hkTWQxYWZBRHZhNDUtSnMxTXJ0eTY4SXU3SXJJc0MyOUhhYjA3VF9kY3NXdWV0aWlQaFRVYnZlVWNHMGt1YW0xM2dOcGh6T3ZVYVVYRExVM1d3WHNobnpRdjVwWFh2ZkxZdC0zcV9MWQ?oc=5",
-      "fuente": "Parques Nacionales Naturales de Colombia",
-      "fecha": "2026-12-24T22:16:04.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El Gobierno Nacional invitó a visitar el Eje Cafetero para apoyar la reactivación tras el terremoto",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmRfRlAzcEU3ZzFQSHlkbTFRSE1Qb2FrdzFHbkx4cW1BdFFzN29wZnhlem95NmRhNmdMUkl2eGtkUkkzS1Q4TmMtclpSSXpseHFVRVVZbE5lbm9tQnVwUmM4cmE3R0ZTLVNsVURWdlRMbmJzWDI3Ym1qcnU2dFgzYjB4SWVjUUNWOFB1MFpudmpWNmJ3encyY3hTemRBSjVMZjFnR2hGbjFQUDZSaHdfc0JPcFlhSjhKMUVoeUhYdWl0LUZEbEZ0Z1AxZGw5a1nSAeMBQVVfeXFMTVZTX0Q1WDNrdTZEbkZCdHMySnNiWHpSZTU3OEZXUmpxUk5MWUU5aTJHNnVNLVdwSVlERkg1MFBMLXBVYk85LXNsN0hwSHhNTmR3aDNqM21uTlp5WTF1OWkwU25UTWVlMkxXQ2twODlnYndfbXluVmphNHp1Vm1fVHRwa3RpUFNqSEIta1lJNDVqVjZJRHExM0ZhNm1naEVHV0h1LXowbXp2TlJWcHJYMTZSWmxNTVY4VFdrUG10YU00a0pXVmMxejdCekN2ZXlMeHdsWWdrbHQ5U3NBWE41X2VRdjQ?oc=5",
+      "titulo": "5 pueblos del Eje Cafetero para visitar en fin de año: desde fiestas hasta naturaleza y relajación",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSW9ELW1OQWpxeWY1Nlg2am9ZM0pqT1B3dEo0bkJVN1JQVWVjcXVvaWZmNnNWQl91MVlaUEFhbWx2Y0V6cENlUWdSdVY5VkowRGJjUEY1OFh3MWY2Qlk2MUZMRU1COHIzUEJDLU5xd1E5bHFoQ2ZCOW9xdFZlR1JnMEF0N2U3alcwR1M0ZllEdWZISG5lWkVJOFVOZVhUUDBWY2hWNjBHRnN4YmtiZ0JfNEZmV1Zfb0NXS1dGQ3k1eHhkYm9GYjd0cmEwazbSAeABQVVfeXFMTklDUkhmSUdOTjdINi1uSXE5TWxabDR6UG5PcmN1ME5nU0hJVjBxVnA4VEpRcHprZW1LX0UyU084c2ZyR1M2YjRSSEhGc3B6Q0Rfb2p4ZEdKRURuVjQ0bmVYZjhQQ2R0QV85WDI5NkRMUkhhWV9GZDl1eGtIeTQycjVLSFA5QUxZZ2VJQXBic19xZGtzN3A0ZDlxQUxkMElJNXl1VGdXWjBpV1hVMlhQcFd3aHJzYnBGc003UktPQW9OdU9KbVFORkdlRGJUVHR5bFg0VkxmU21od0ZEcHB3OW0?oc=5",
       "fuente": "Caracol Radio",
-      "fecha": "2026-12-24T20:28:32.000Z",
+      "fecha": "2026-12-25T01:23:00.000Z",
       "tema": "turismo Eje Cafetero",
       "idioma": "es"
     },
@@ -169,18 +169,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "¿Sube a Los Nevados en diciembre o en Ferias? Cambia el pico y placa y cuatro animales le enseñan a cuidarlos",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZ2TW9ENjJLTERmNHVydHBPSGRtQWlYSF9FeGZFQndvZTByLW5pd2t6VlhSQ0hIa280LXlOa2gtcVZuSTVUU0pvcEc3eW5mY1RBNHhTX0VjUThZcHdTQWM1M2thV25Bd0kwRkdZdWJuYWtNdy1jRzVySHpFZHFzTmlaLTQ5X283WjgwQnMtbEZPYjYwbGFyWnMyWjF0b1AydkI5WkRfRkJVUEkzbV9KMWtpV0RMU184?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-19T08:00:00.000Z",
-      "tema": "Parque Nacional Natural Los Nevados",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Obras en las vías de municipios del Eje Cafetero tendrán una pausa durante la temporada turística",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzlLZW9uYVVmNndpQ0J0d05TVF9YVzNjaDJyZlY5XzFGWXZMZ3pqWHYxNGlzSHpDanoxQWpmaGZyelhYNjAwYU95MWo3aldVNkVQS0VhMll0dGdvNVctT1RsYzFOYlVDSlhSMGhWM29sMjc4WWx5Mm5nWUpyYXN6RVotbHAwVjVweGttRTlIYUF3ZC02ZV9kNEprM25FTkRETDVKUUJ1TlNiX0R0QjVQd1dtLUtGZw?oc=5",
-      "fuente": "La Patria",
-      "fecha": "2026-12-18T14:49:57.000Z",
+      "titulo": "Gobernación suspenderá las obras en las vías de Filandia y Buenavista durante la temporada",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGtVZjQ5dnRFSFpNakJsUXE2RnMydVdjc2dscS04WWhISDRmVjhtZXdsZEw5QUx2b0hHZ3ZSdS04N3hibE5VZlZFeTlGTENHWDQ2aTluNHZUN2JvU01MSEVmTldKMVBmcWtkQmZhQmk4azdOR3J1SllHTV9CMkFoYmFOWVE3OUtGRjF4YWh3WWtPMTNNR0ZsdklXU3N2ajROSnlnWVZaMU9xUlV0WXJSZ04zY09HeDMxUzdNT2N6ZllpcUVsN015Vg?oc=5",
+      "fuente": "Crónica del Quindio",
+      "fecha": "2026-12-18T05:01:50.000Z",
       "tema": "Filandia Quindío",
       "idioma": "es"
     },
@@ -230,6 +222,14 @@
       "fuente": "Revista Semana",
       "fecha": "2026-12-10T08:00:00.000Z",
       "tema": "turismo Eje Cafetero",
+      "idioma": "es"
+    },
+    {
+      "titulo": "«Es una vil mentira»: alcalde de Filandia desmiente un desplante del presidente a los alcaldes del Quindío",
+      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczI5MkVZNmJpdGR4SzV6b28tN3B3MV9rQUltVXdBMUVyc01CNEtOZ2tFaDlxTHExM3lDaDFScVVzSFpjbV8yWWQxeGEwa2FycElhSzdLY1hCR3A3NVk5V0pKd1VicDBVSVZqMnpTYjJGY1d3OVAzb3kzbTZzSEQ2THdqS0tMNERBa3h6UzVFRHNoY2VCZy1UTnR3WVJvaGJQdWtRWk13UEdrTFIyZEdIYkhWazJ2ckh3Yk1pXzh1RlFra0lIazRncDZhRTJ3UG81Yll3?oc=5",
+      "fuente": "Minuto30",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "tema": "Filandia Quindío",
       "idioma": "es"
     }
   ]
